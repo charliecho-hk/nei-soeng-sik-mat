@@ -1,1 +1,132 @@
-{"entries":[{"author_dishes":[{"evidence_url":"https://www.threads.com/@thebigeatsister/post/Dgbg9euk8w2","name":"番茄沾麵"},{"evidence_url":"https://www.threads.com/@thebigeatsister/post/Dgbg9euk8w2","name":"炸腐皮蝦卷"}],"comments_read":0,"comments_total_known":0,"licence_no":"2263809576","name":"番茄師兄","negative":0,"neutral":0,"note":"Threads 帖互動接近 0，未見留言量；author_dishes 係帖主介紹，唔係留言推薦。","positive":0,"posts_with_comments":0,"recommended_dishes":[],"relevant_comments":0,"updated_at":"2026-12-27"},{"author_dishes":[{"evidence_url":"https://www.threads.com/@thebigeatsister/post/DhMzlpBE0mu","name":"蛋包飯"},{"evidence_url":"https://www.threads.com/@thebigeatsister/post/DhMzlpBE0mu","name":"雞皮餃子"}],"comments_read":0,"comments_total_known":0,"licence_no":"2263809637","name":"米青蛋包飯公司","negative":0,"neutral":0,"note":"Threads 帖 1 like，未見留言量；author_dishes 係帖主介紹，唔係留言推薦。","positive":0,"posts_with_comments":0,"recommended_dishes":[],"relevant_comments":0,"updated_at":"2026-12-27"},{"author_dishes":[],"comments_read":41,"comments_total_known":115,"licence_no":"2212810611","name":"甘牌燒鵝","negative":7,"neutral":2,"note":"唯一有留言量：100毛 IG 明星新聞帖（哥連法路稱全球最愛餐廳）顯示 115 則留言，唔登入實際讀到 41 則，相關 12 則（好評3／中立2／負評7），含糊 4 則同無關 25 則已剔走。留言者好多衝住新聞嚟，偏差大，唔代表食客口碑；未夠門檻唔出比例。FB reel 試掃記錄 17 則留言，未讀原文，唔計入。留言只提燒鵝／燒味大路字眼，冇具體菜式推薦；新聞帖唔當菜式介紹，author_dishes 留空。","positive":3,"posts_with_comments":1,"recommended_dishes":[],"relevant_comments":12,"updated_at":"2026-12-27"},{"author_dishes":[],"comments_read":0,"comments_total_known":0,"licence_no":"3818820734","name":"潮粵樓","negative":0,"neutral":0,"note":"餐廳自家宣傳帖，0 留言；宣傳帖唔當食評，author_dishes 留空。","positive":0,"posts_with_comments":0,"recommended_dishes":[],"relevant_comments":0,"updated_at":"2026-12-27"},{"author_dishes":[{"evidence_url":"https://www.facebook.com/bingying.chong/posts/pfbid0MyAynAkzuHk1DE3D8NdZSgNec8736MCepr2x8qodHsVC7qeBoabkk4HF3x1ahWmRl","name":"Smokey Baby Back Ribs"},{"evidence_url":"https://www.facebook.com/bingying.chong/posts/pfbid0MyAynAkzuHk1DE3D8NdZSgNec8736MCepr2x8qodHsVC7qeBoabkk4HF3x1ahWmRl","name":"龍蝦海膽薄餅"}],"comments_read":0,"comments_total_known":0,"licence_no":"2298806605","name":"M SQUARE","negative":0,"neutral":0,"note":"FB 帖 0 留言；author_dishes 係帖主介紹，唔係留言推薦。","positive":0,"posts_with_comments":0,"recommended_dishes":[],"relevant_comments":0,"updated_at":"2026-12-27"},{"author_dishes":[],"comments_read":0,"comments_total_known":0,"licence_no":"2218815991","name":"PASTEAKO","negative":0,"neutral":0,"note":"宣傳帖（廣告與否未核實），0 留言；宣傳帖唔當食評，author_dishes 留空。","positive":0,"posts_with_comments":0,"recommended_dishes":[],"relevant_comments":0,"updated_at":"2026-12-27"}],"rules":{"accumulation":"每日掃描掃到新帖時順手讀公開留言（唔登入讀到幾多計幾多，讀唔到標明），用帖 URL 去重，累積入對應 licence_no 嘅 entry；分店配對唔肯定嘅帖唔入任何一間分店。平台限流就停，唔密掃、唔繞過登入。","dish_rule":"菜式至少 3 人喺留言提過，先入「最多人推薦菜式」頭三（連提及人數同原帖證據）；未夠顯示「未夠數據」。帖主介紹菜式（author_dishes）同留言推薦菜式（recommended_dishes）分開記錄、分開標明，唔溝埋。","display_rule":"相關留言 >= 20 則而且來自 >= 2 帖，先顯示好評／中立／負評比例同樣本數；未夠門檻顯示「留言口碑：樣本不足（相關留言 X 則，來自 Y 帖）」，唔出比例扮評分。","min_posts_with_comments":2,"min_relevant_comments":20,"no_star_rating":true,"relevant_comments_only":"只計講食物、服務、排隊、價錢價值嘅留言；純 emoji、tag 朋友、問地址、作者自己回覆、廣告留言、含糊到判斷唔可靠嘅留言全部剔走，唔計入 relevant_comments。"},"sample_note":"基於公開帖留言抽樣，唔係全量食評。唔登入讀留言通常攞唔晒（例如 IG 帖顯示 115 則只讀到 41 則），初期絕大部分餐廳會係樣本不足，要靠每日掃描慢慢累積。明星／新聞帖留言偏差大，note 會標明來源帖性質。","updated_at":"2026-12-27"}
+{
+  "entries": [
+    {
+      "author_dishes": [
+        {
+          "evidence_url": "https://www.threads.com/@thebigeatsister/post/Dgbg9euk8w2",
+          "name": "番茄沾麵"
+        },
+        {
+          "evidence_url": "https://www.threads.com/@thebigeatsister/post/Dgbg9euk8w2",
+          "name": "炸腐皮蝦卷"
+        }
+      ],
+      "comments_read": 0,
+      "comments_total_known": 0,
+      "licence_no": "2263809576",
+      "name": "番茄師兄",
+      "negative": 0,
+      "neutral": 0,
+      "note": "Threads 帖互動接近 0，未見留言量；author_dishes 係帖主介紹，唔係留言推薦。",
+      "positive": 0,
+      "posts_with_comments": 0,
+      "recommended_dishes": [],
+      "relevant_comments": 0,
+      "updated_at": "2026-12-27"
+    },
+    {
+      "author_dishes": [
+        {
+          "evidence_url": "https://www.threads.com/@thebigeatsister/post/DhMzlpBE0mu",
+          "name": "蛋包飯"
+        },
+        {
+          "evidence_url": "https://www.threads.com/@thebigeatsister/post/DhMzlpBE0mu",
+          "name": "雞皮餃子"
+        }
+      ],
+      "comments_read": 0,
+      "comments_total_known": 0,
+      "licence_no": "2263809637",
+      "name": "米青蛋包飯公司",
+      "negative": 0,
+      "neutral": 0,
+      "note": "Threads 帖 1 like，未見留言量；author_dishes 係帖主介紹，唔係留言推薦。",
+      "positive": 0,
+      "posts_with_comments": 0,
+      "recommended_dishes": [],
+      "relevant_comments": 0,
+      "updated_at": "2026-12-27"
+    },
+    {
+      "author_dishes": [],
+      "comments_read": 51,
+      "comments_total_known": 127,
+      "licence_no": "2212810611",
+      "name": "甘牌燒鵝",
+      "negative": 11,
+      "neutral": 2,
+      "note": "來源係明星新聞帖（IG 100毛＋FB 力報潮，哥連法路推介），留言偏差大，唔代表食客全量口碑。IG顯示115則唔登入讀到41則；FB帖顯示12則，經Charlie連接Facebook後讀到10則主留言。相關留言16則未夠20則門檻，顯示樣本不足。",
+      "positive": 3,
+      "posts_with_comments": 2,
+      "recommended_dishes": [],
+      "relevant_comments": 16,
+      "updated_at": "2026-12-27"
+    },
+    {
+      "author_dishes": [],
+      "comments_read": 0,
+      "comments_total_known": 0,
+      "licence_no": "3818820734",
+      "name": "潮粵樓",
+      "negative": 0,
+      "neutral": 0,
+      "note": "餐廳自家宣傳帖，0 留言；宣傳帖唔當食評，author_dishes 留空。",
+      "positive": 0,
+      "posts_with_comments": 0,
+      "recommended_dishes": [],
+      "relevant_comments": 0,
+      "updated_at": "2026-12-27"
+    },
+    {
+      "author_dishes": [
+        {
+          "evidence_url": "https://www.facebook.com/bingying.chong/posts/pfbid0MyAynAkzuHk1DE3D8NdZSgNec8736MCepr2x8qodHsVC7qeBoabkk4HF3x1ahWmRl",
+          "name": "Smokey Baby Back Ribs"
+        },
+        {
+          "evidence_url": "https://www.facebook.com/bingying.chong/posts/pfbid0MyAynAkzuHk1DE3D8NdZSgNec8736MCepr2x8qodHsVC7qeBoabkk4HF3x1ahWmRl",
+          "name": "龍蝦海膽薄餅"
+        }
+      ],
+      "comments_read": 0,
+      "comments_total_known": 0,
+      "licence_no": "2298806605",
+      "name": "M SQUARE",
+      "negative": 0,
+      "neutral": 0,
+      "note": "FB 帖 0 留言；author_dishes 係帖主介紹，唔係留言推薦。",
+      "positive": 0,
+      "posts_with_comments": 0,
+      "recommended_dishes": [],
+      "relevant_comments": 0,
+      "updated_at": "2026-12-27"
+    },
+    {
+      "author_dishes": [],
+      "comments_read": 0,
+      "comments_total_known": 0,
+      "licence_no": "2218815991",
+      "name": "PASTEAKO",
+      "negative": 0,
+      "neutral": 0,
+      "note": "宣傳帖（廣告與否未核實），0 留言；宣傳帖唔當食評，author_dishes 留空。",
+      "positive": 0,
+      "posts_with_comments": 0,
+      "recommended_dishes": [],
+      "relevant_comments": 0,
+      "updated_at": "2026-12-27"
+    }
+  ],
+  "rules": {
+    "accumulation": "每日掃描掃到新帖時順手讀公開留言（唔登入讀到幾多計幾多，讀唔到標明），用帖 URL 去重，累積入對應 licence_no 嘅 entry；分店配對唔肯定嘅帖唔入任何一間分店。平台限流就停，唔密掃、唔繞過登入。",
+    "dish_rule": "菜式至少 3 人喺留言提過，先入「最多人推薦菜式」頭三（連提及人數同原帖證據）；未夠顯示「未夠數據」。帖主介紹菜式（author_dishes）同留言推薦菜式（recommended_dishes）分開記錄、分開標明，唔溝埋。",
+    "display_rule": "相關留言 >= 20 則而且來自 >= 2 帖，先顯示好評／中立／負評比例同樣本數；未夠門檻顯示「留言口碑：樣本不足（相關留言 X 則，來自 Y 帖）」，唔出比例扮評分。",
+    "min_posts_with_comments": 2,
+    "min_relevant_comments": 20,
+    "no_star_rating": true,
+    "relevant_comments_only": "只計講食物、服務、排隊、價錢價值嘅留言；純 emoji、tag 朋友、問地址、作者自己回覆、廣告留言、含糊到判斷唔可靠嘅留言全部剔走，唔計入 relevant_comments。"
+  },
+  "sample_note": "基於公開帖留言抽樣，唔係全量食評。唔登入讀留言通常攞唔晒（例如 IG 帖顯示 115 則只讀到 41 則），初期絕大部分餐廳會係樣本不足，要靠每日掃描慢慢累積。明星／新聞帖留言偏差大，note 會標明來源帖性質。",
+  "updated_at": "2026-12-27"
+}
