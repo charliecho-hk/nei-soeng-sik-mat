@@ -78,6 +78,12 @@
   .tag.grey{background:#f4eee4;color:var(--muted);border-color:var(--line);font-weight:500}
   .tag.permit{background:#eef6e9;color:#3d6b2f;border-color:#cfe3c2}
   .heat-line{font-size:.9rem;color:#8a4a16}
+  .rep-line{font-size:.88rem;color:#5c4a38;margin-top:3px}
+  .rep-bar{display:flex;height:9px;border-radius:999px;overflow:hidden;background:#eee2d2;
+    margin:5px 0 3px;max-width:340px}
+  .rep-bar .pos{background:#3d8b4f}.rep-bar .neu{background:#b8a894}.rep-bar .neg{background:#c0392b}
+  .dish-line{font-size:.88rem;color:#5c4a38;margin-top:2px}
+  .author-dish{font-size:.82rem;color:var(--muted);margin-top:2px}
   .rank-badge{flex:0 0 auto;width:38px;height:38px;border-radius:50%;display:flex;
     align-items:center;justify-content:center;font-weight:800;font-size:1rem;color:#fff;
     background:linear-gradient(145deg,#d98a4b,#b3541e);box-shadow:var(--shadow)}
@@ -117,7 +123,7 @@
     <p class="sub">全港持牌食肆搜尋＋社交平台公開帖熱度抽樣</p>
     <div class="notice">
       <strong>基於公開帖抽樣，唔係全量食評。</strong>
-      熱度只顯示近 7／30 日提及次數、樣本數同原帖連結，唔出好評比例；掃唔晒全個平台，會漏，唔好當完整排名。
+      熱度顯示近 7／30 日提及次數、樣本數同原帖連結；留言口碑唔出星星，相關留言夠 20 則而且來自至少 2 帖先顯示好評／中立／負評比例，未夠就寫樣本不足，初期多數都係樣本不足。掃唔晒全個平台，會漏，唔好當完整排名。
       <span id="updated">載入緊更新時間…</span>
     </div>
     <p class="caption">背景係插圖（香港大牌檔風格），唔係任何一間餐廳嘅實景相。</p>
@@ -127,6 +133,7 @@
 <main>
   <h2><span class="flame">🔥</span>本週熱推榜</h2>
   <p class="meta" id="heat-method"></p>
+  <p class="meta" id="rep-method"></p>
   <div class="panel" style="padding:12px 16px">
     <div class="filters">
       <div><label for="heat-district">按地區睇熱推</label>
@@ -211,6 +218,7 @@ const PALETTES = [
   ["#5d6d1e","#a3b86b"],["#8e44ad","#e67e22"],["#00695c","#26a69a"],["#ad1457","#f48fb1"]
 ];
 let restaurants = [], byLicence = new Map(), heatByLicence = new Map(), heatEntries = [];
+let repByLicence = new Map(), repLoaded = false, repMinComments = 20, repMinPosts = 2;
 let infoLabels = {}, filtered = [], shown = PAGE, activeChip = null;
 
 const $ = id => document.getElementById(id);
@@ -257,6 +265,38 @@ function heatLine(entry) {
   return "🔥 近7日 " + entry.mentions_7d + " 帖｜近30日 " + entry.mentions_30d +
     " 帖（樣本數 " + entry.posts.length + "）｜" + engText;
 }
+function reputationHtml(licenceNo) {
+  if (!repLoaded) return '<div class="rep-line">留言口碑：未有口碑數據（數據未載入）</div>';
+  const e = repByLicence.get(licenceNo);
+  if (!e) return '<div class="rep-line">留言口碑：樣本不足（相關留言 0 則，來自 0 帖）</div>';
+  if (e.relevant_comments >= repMinComments && e.posts_with_comments >= repMinPosts) {
+    const pct = n => Math.round(n / e.relevant_comments * 100);
+    return '<div class="rep-line">留言口碑（相關留言 ' + e.relevant_comments + ' 則，來自 ' +
+      e.posts_with_comments + ' 帖）：好評 ' + pct(e.positive) + '%｜中立 ' + pct(e.neutral) +
+      '%｜負評 ' + pct(e.negative) + '%' +
+      '<div class="rep-bar" aria-hidden="true">' +
+      '<span class="pos" style="width:' + pct(e.positive) + '%"></span>' +
+      '<span class="neu" style="width:' + pct(e.neutral) + '%"></span>' +
+      '<span class="neg" style="width:' + pct(e.negative) + '%"></span></div></div>';
+  }
+  return '<div class="rep-line">留言口碑：樣本不足（相關留言 ' + e.relevant_comments +
+    ' 則，來自 ' + e.posts_with_comments + ' 帖；夠 ' + repMinComments + ' 則同 ' +
+    repMinPosts + ' 帖先顯示比例）</div>';
+}
+function dishesHtml(licenceNo) {
+  const e = repLoaded ? repByLicence.get(licenceNo) : null;
+  const rec = e ? (e.recommended_dishes || []).filter(d => d.mentions >= 3)
+    .sort((a, b) => b.mentions - a.mentions).slice(0, 3) : [];
+  let html = '<div class="dish-line">最多人推薦菜式：' + (rec.length
+    ? rec.map(d => esc(d.name) + '（' + d.mentions + ' 人提過）').join('、')
+    : '未夠數據（菜式要至少 3 人喺留言提過先上榜）') + '</div>';
+  const author = e ? (e.author_dishes || []) : [];
+  if (author.length) {
+    html += '<div class="author-dish">帖主介紹：' +
+      author.map(d => esc(d.name)).join('、') + '（1 帖，未經留言驗證）</div>';
+  }
+  return html;
+}
 function cardHtml(r, rank) {
   const entry = heatByLicence.get(r.licence_no);
   const permits = [...new Set(r.info_codes.filter(c => PERMIT_TAGS[c]).map(c => PERMIT_TAGS[c]))];
@@ -273,7 +313,8 @@ function cardHtml(r, rank) {
     '<div><span class="tag">' + esc(r.district) + '</span>' +
     '<span class="tag grey">' + esc(r.licence_type) + "</span>" +
     permits.map(p => '<span class="tag permit">' + esc(p) + "</span>").join("") + "</div>" +
-    '<div class="heat-line">' + esc(heatLine(entry)) + "</div></div>" +
+    '<div class="heat-line">' + esc(heatLine(entry)) + "</div>" +
+    (rank ? reputationHtml(r.licence_no) + dishesHtml(r.licence_no) : "") + "</div>" +
     rankHtml + "</article>";
 }
 function renderHeat() {
@@ -382,6 +423,11 @@ function showDetail(licenceNo) {
     "<dt>菜式</dt><dd>未核實（底庫冇菜式欄位，要逐間查證先加）</dd>" +
     "<dt>價位</dt><dd>未核實</dd>" +
     "<dt>熱度（公開帖抽樣）</dt><dd>" + esc(heatLine(entry)) + "</dd>" +
+    "<dt>留言口碑（公開帖留言抽樣，唔係全量食評）</dt><dd>" + reputationHtml(licenceNo) +
+    dishesHtml(licenceNo) +
+    (repLoaded && repByLicence.get(licenceNo) && repByLicence.get(licenceNo).note
+      ? '<div class="author-dish">' + esc(repByLicence.get(licenceNo).note) + "</div>" : "") +
+    "</dd>" +
     (posts ? "<dt>原帖證據</dt><dd><ul>" + posts + "</ul></dd>" : "") +
     "</dl>" +
     '<p><button class="secondary" onclick="document.getElementById(\'detail\').hidden=true">關閉</button></p>';
@@ -395,11 +441,20 @@ async function init() {
     $("heat-district").insertAdjacentHTML("beforeend", '<option>' + esc(d) + "</option>");
   }
   try {
-    const [restRes, heatRes] = await Promise.all([
-      fetch("data/restaurants.json"), fetch("data/heat.json")]);
+    const [restRes, heatRes, repData] = await Promise.all([
+      fetch("data/restaurants.json"), fetch("data/heat.json"),
+      fetch("data/reputation.json").then(r => r.ok ? r.json() : null).catch(() => null)]);
     if (!restRes.ok || !heatRes.ok) throw new Error("data fetch failed");
     const restData = await restRes.json();
     const heatData = await heatRes.json();
+    if (repData && Array.isArray(repData.entries)) {
+      repLoaded = true;
+      repByLicence = new Map(repData.entries.map(e => [e.licence_no, e]));
+      if (repData.rules) {
+        repMinComments = repData.rules.min_relevant_comments || repMinComments;
+        repMinPosts = repData.rules.min_posts_with_comments || repMinPosts;
+      }
+    }
     restaurants = restData.restaurants;
     infoLabels = restData.info_code_labels || {};
     byLicence = new Map(restaurants.map(r => [r.licence_no, r]));
@@ -408,6 +463,12 @@ async function init() {
     $("updated").textContent = "餐廳底庫生成日期：" + restData.generated_date +
       "（" + restData.count + " 條）；熱度最後更新：" + heatData.updated_at + "。";
     $("heat-method").textContent = heatData.sample_note + " 排序方法：" + heatData.ranking_method;
+    $("rep-method").textContent = repLoaded
+      ? "留言口碑點計：只計講食物、服務、排隊、價錢價值嘅公開帖留言，唔出星星；" +
+        "相關留言夠 " + repMinComments + " 則而且來自至少 " + repMinPosts +
+        " 帖先顯示好評／中立／負評比例，未夠顯示樣本不足，初期多數都係樣本不足，要靠每日掃描慢慢累積。" +
+        "最多人推薦菜式要至少 3 人喺留言提過先上榜；帖主介紹菜式會分開標明，未經留言驗證。唔係全量食評。"
+      : "留言口碑：未有口碑數據。";
     const types = [...new Set(restaurants.map(r => r.licence_type))].sort();
     for (const t of types)
       $("licence").insertAdjacentHTML("beforeend", '<option>' + esc(t) + "</option>");
