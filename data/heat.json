@@ -1,0 +1,115 @@
+{
+  "entries": [
+    {
+      "licence_no": "2263809576",
+      "mentions_30d": 1,
+      "mentions_7d": 0,
+      "name": "番茄師兄",
+      "posts": [
+        {
+          "comments": null,
+          "date": "2026-12-02",
+          "label": null,
+          "likes": null,
+          "platform": "Threads",
+          "url": "https://www.threads.com/@thebigeatsister/post/Dgbg9euk8w2"
+        }
+      ]
+    },
+    {
+      "licence_no": "2263809637",
+      "mentions_30d": 1,
+      "mentions_7d": 1,
+      "name": "米青蛋包飯公司",
+      "posts": [
+        {
+          "comments": null,
+          "date": "2026-12-21",
+          "label": null,
+          "likes": 1,
+          "platform": "Threads",
+          "url": "https://www.threads.com/@thebigeatsister/post/DhMzlpBE0mu"
+        }
+      ]
+    },
+    {
+      "licence_no": "2212810611",
+      "mentions_30d": 2,
+      "mentions_7d": 0,
+      "name": "甘牌燒鵝",
+      "posts": [
+        {
+          "comments": 120,
+          "date": "2026-11-30",
+          "label": null,
+          "likes": 20000,
+          "platform": "Instagram",
+          "url": "https://www.instagram.com/p/DgXZDa8kmqB/"
+        },
+        {
+          "comments": 17,
+          "date": "2026-11-29",
+          "label": null,
+          "likes": 200,
+          "platform": "Facebook",
+          "url": "https://www.facebook.com/reel/1128707393386406/"
+        }
+      ]
+    },
+    {
+      "licence_no": "3818820734",
+      "mentions_30d": 1,
+      "mentions_7d": 0,
+      "name": "潮粵樓",
+      "posts": [
+        {
+          "comments": null,
+          "date": "2026-12-18",
+          "label": "餐廳自家宣傳",
+          "likes": null,
+          "platform": "Facebook",
+          "url": "https://www.facebook.com/cclou.hk/posts/pfbid0G6mjyT8CT3kMr2piViFfxRPgQ2kbKdF1gMevMadPAvhA6NwS4H1WyriVKw6qPndPl"
+        }
+      ]
+    },
+    {
+      "licence_no": "2298806605",
+      "mentions_30d": 1,
+      "mentions_7d": 0,
+      "name": "M SQUARE",
+      "posts": [
+        {
+          "comments": null,
+          "date": "2026-12-05",
+          "label": null,
+          "likes": 3,
+          "platform": "Facebook",
+          "url": "https://www.facebook.com/bingying.chong/posts/pfbid0MyAynAkzuHk1DE3D8NdZSgNec8736MCepr2x8qodHsVC7qeBoabkk4HF3x1ahWmRl"
+        }
+      ]
+    },
+    {
+      "licence_no": "2218815991",
+      "mentions_30d": 1,
+      "mentions_7d": 0,
+      "name": "PASTEAKO",
+      "posts": [
+        {
+          "comments": null,
+          "date": "2026-12-19",
+          "label": "宣傳帖（廣告與否未核實）",
+          "likes": 5,
+          "platform": "Facebook",
+          "url": "https://www.facebook.com/PMQHK/posts/pfbid0SuRJWMo1S4dXXqKynWcTA8TjQ77g6LEGbRTPDmayBsYNcM4szJGbTVrACMaPC6Qrl"
+        }
+      ]
+    }
+  ],
+  "ranking_method": "排序依次按：近30日提及次數、近7日提及次數、已知互動量（likes+comments，只計查到嘅數）、最近帖日期。互動量未知嘅帖顯示「未知」，唔當 0；排序時未知互動唔加分，所以排名可能低估嗰啲帖。唔出好評比例，唔扮精確分數。",
+  "sample_note": "基於公開帖抽樣，唔係全量食評。2026-12-27 試掃：Threads／IG／FB 每平台 2 個查詢、近 30 日、每查詢取 top 10，去重後 55 帖；以下只列高信心配對到指定牌照記錄嘅 6 間餐廳、7 帖。掃唔晒全個平台，會漏。",
+  "updated_at": "2026-12-27",
+  "windows": {
+    "last_30_days_from": "2026-11-28",
+    "last_7_days_from": "2026-12-21"
+  }
+}

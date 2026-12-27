@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>你想食乜｜香港持牌食肆搜尋</title>
+<style>
+  :root{--bg:#fff8f0;--card:#fff;--ink:#26221d;--muted:#6f675c;--line:#e8ddd0;--accent:#c2451e;--accent-soft:#fdeee6}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,"PingFang HK","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  header,main,footer{max-width:880px;margin:0 auto;padding:16px}
+  h1{margin:8px 0 4px;font-size:1.9rem}
+  h2{margin:28px 0 10px;font-size:1.25rem}
+  .sub{color:var(--muted);margin:0}
+  .notice{background:var(--accent-soft);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:14px 0;font-size:.92rem}
+  .filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
+  label{font-size:.85rem;color:var(--muted);display:block}
+  input,select{width:100%;padding:10px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:1rem;margin-top:4px}
+  select:disabled{background:#f3eee7;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0;cursor:pointer}
+  .card:hover{border-color:var(--accent)}
+  .name{font-weight:700;font-size:1.05rem}
+  .meta{color:var(--muted);font-size:.9rem}
+  .tag{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:1px 9px;font-size:.8rem;margin-right:6px}
+  .tag.grey{background:#f0ebe3;color:var(--muted)}
+  button{background:var(--accent);color:#fff;border:0;border-radius:10px;padding:11px 18px;font-size:1rem;cursor:pointer}
+  button.secondary{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+  #detail{background:var(--card);border:2px solid var(--accent);border-radius:14px;padding:16px;margin:16px 0}
+  #detail dt{color:var(--muted);font-size:.85rem;margin-top:10px}
+  #detail dd{margin:2px 0 0}
+  a{color:var(--accent)}
+  footer{color:var(--muted);font-size:.85rem;padding-bottom:32px}
+</style>
+</head>
+<body>
+<header>
+  <h1>你想食乜</h1>
+  <p class="sub">全港持牌食肆搜尋＋社交平台公開帖熱度抽樣</p>
+  <div class="notice">
+    <strong>基於公開帖抽樣，唔係全量食評。</strong>
+    熱度只顯示近 7／30 日提及次數、樣本數同原帖連結，唔出好評比例；掃唔晒全個平台，會漏，唔好當完整排名。
+    <span id="updated">載入緊更新時間…</span>
+  </div>
+</header>
+
+<main>
+  <h2>本週熱推榜</h2>
+  <p class="meta" id="heat-method"></p>
+  <div class="filters">
+    <div><label for="heat-district">按地區睇熱推</label>
+      <select id="heat-district"><option value="">全港</option></select></div>
+  </div>
+  <div id="heat-list">載入緊…</div>
+
+  <section id="detail" hidden></section>
+
+  <h2>搜尋持牌食肆</h2>
+  <div class="filters">
+    <div><label for="q">關鍵字（店名／地址）</label>
+      <input id="q" type="search" placeholder="例如：拉麵、長沙灣"></div>
+    <div><label for="district">地區（18 區）</label>
+      <select id="district"><option value="">全部地區</option></select></div>
+    <div><label for="licence">牌照類別</label>
+      <select id="licence"><option value="">全部類別</option></select></div>
+    <div><label for="cuisine">菜式</label>
+      <select id="cuisine" disabled><option>暫無查證資料</option></select></div>
+    <div><label for="price">價位</label>
+      <select id="price" disabled><option>暫無查證資料</option></select></div>
+  </div>
+  <p class="meta">菜式／價位：食環署底庫冇呢啲欄位，未逐間查證之前唔作資料，所以篩選暫時用唔到，餐廳頁會寫「未核實」。</p>
+  <p id="result-count" class="meta">載入緊餐廳底庫…</p>
+  <div id="results"></div>
+  <p><button id="more" class="secondary" hidden>顯示更多</button></p>
+</main>
+
+<footer>
+  餐廳底庫來源：食物環境衞生署 data.gov.hk「食肆牌照」數據集（繁體中文名單，每日更新）。
+  地區篩選用香港 18 區：食環署分區「油尖」同「旺角」合併做油尖旺區，餐廳頁會同時顯示原始食環署分區。
+  店名寫「沒有記錄」係食環署原記錄，唔係本站作嘅名。本站唔抄 OpenRice 資料。
+</footer>
+
+<script>
+"use strict";
+const DISTRICTS = ["中西區","灣仔","東區","南區","油尖旺","深水埗","九龍城","黃大仙","觀塘",
+  "荃灣","葵青","屯門","元朗","北區","大埔","沙田","西貢","離島"];
+const PAGE = 50;
+let restaurants = [], byLicence = new Map(), heatByLicence = new Map(), heatEntries = [];
+let infoLabels = {}, filtered = [], shown = PAGE;
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g,
+  c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const displayName = r => r.name === "沒有記錄" ? "（沒有記錄）" : r.name;
+
+function knownEngagement(entry) {
+  let sum = 0, known = false, unknown = false;
+  for (const p of entry.posts) {
+    for (const k of ["likes", "comments"]) {
+      if (p[k] === null || p[k] === undefined) unknown = true;
+      else { sum += p[k]; known = true; }
+    }
+  }
+  return {sum, known, unknown};
+}
+function latestPost(entry) {
+  return entry.posts.map(p => p.date).sort().pop() || "";
+}
+function sortHeat(entries) {
+  return [...entries].sort((a, b) =>
+    b.mentions_30d - a.mentions_30d ||
+    b.mentions_7d - a.mentions_7d ||
+    knownEngagement(b).sum - knownEngagement(a).sum ||
+    latestPost(b).localeCompare(latestPost(a)));
+}
+function heatLine(entry) {
+  if (!entry) return "近30日提及 0 帖（抽樣內未見，唔代表冇人講過）";
+  const eng = knownEngagement(entry);
+  const engText = eng.known
+    ? "已知互動量 " + eng.sum + (eng.unknown ? "（部分帖互動量未知，唔當 0）" : "")
+    : "互動量未知";
+  return "近7日 " + entry.mentions_7d + " 帖｜近30日 " + entry.mentions_30d +
+    " 帖（樣本數 " + entry.posts.length + "）｜" + engText;
+}
+function cardHtml(r, rank) {
+  const entry = heatByLicence.get(r.licence_no);
+  return '<article class="card" data-licence="' + esc(r.licence_no) + '">' +
+    '<div class="name">' + (rank ? rank + ". " : "") + esc(displayName(r)) + "</div>" +
+    '<div class="meta">' + esc(r.address) + "</div>" +
+    '<div><span class="tag">' + esc(r.district) + '</span>' +
+    '<span class="tag grey">' + esc(r.licence_type) + "</span></div>" +
+    '<div class="meta">' + esc(heatLine(entry)) + "</div></article>";
+}
+function renderHeat() {
+  const d = $("heat-district").value;
+  const list = sortHeat(heatEntries).filter(e => {
+    const r = byLicence.get(e.licence_no);
+    return r && (!d || r.district === d);
+  });
+  $("heat-list").innerHTML = list.length
+    ? list.map((e, i) => cardHtml(byLicence.get(e.licence_no), i + 1)).join("")
+    : '<p class="meta">呢區喺今次抽樣入面冇高信心配對嘅熱推餐廳。唔代表呢區冇好食嘅，只係抽樣未掃到／配唔到。</p>';
+  bindCards($("heat-list"));
+}
+function applyFilters() {
+  const q = $("q").value.trim().toLowerCase();
+  const d = $("district").value, lic = $("licence").value;
+  filtered = restaurants.filter(r =>
+    (!d || r.district === d) &&
+    (!lic || r.licence_type === lic) &&
+    (!q || r.name.toLowerCase().includes(q) || r.address.toLowerCase().includes(q)));
+  shown = PAGE;
+  renderResults();
+}
+function renderResults() {
+  const slice = filtered.slice(0, shown);
+  $("result-count").textContent = "搵到 " + filtered.length + " 間，顯示緊 " + slice.length + " 間";
+  $("results").innerHTML = slice.map(r => cardHtml(r)).join("") ||
+    '<p class="meta">冇符合嘅持牌食肆記錄。試吓放寬關鍵字或者地區。</p>';
+  $("more").hidden = shown >= filtered.length;
+  bindCards($("results"));
+}
+function bindCards(container) {
+  container.querySelectorAll(".card").forEach(card =>
+    card.addEventListener("click", () => showDetail(card.dataset.licence)));
+}
+function showDetail(licenceNo) {
+  const r = byLicence.get(licenceNo);
+  if (!r) return;
+  const entry = heatByLicence.get(licenceNo);
+  const posts = entry ? entry.posts.map(p => {
+    const eng = [];
+    if (p.likes !== null && p.likes !== undefined) eng.push("likes " + p.likes);
+    if (p.comments !== null && p.comments !== undefined) eng.push("comments " + p.comments);
+    if (!eng.length) eng.push("互動量未知");
+    return '<li>' + esc(p.date) + "｜" + esc(p.platform) + "｜" + esc(eng.join("，")) +
+      (p.label ? "｜<strong>" + esc(p.label) + "</strong>" : "") +
+      '｜<a href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">原帖連結</a></li>';
+  }).join("") : "";
+  const info = r.info_codes.length
+    ? r.info_codes.map(c => esc(infoLabels[c] || c)).join("；") : "冇附加許可記錄";
+  $("detail").innerHTML =
+    "<h2 style='margin-top:0'>" + esc(displayName(r)) + "</h2>" +
+    (r.name === "沒有記錄" ? '<p class="meta">食環署記錄入面店名寫「沒有記錄」，本站唔作名。</p>' : "") +
+    "<dl>" +
+    "<dt>地址</dt><dd>" + esc(r.address) + "</dd>" +
+    "<dt>地區（18 區）</dt><dd>" + esc(r.district) + "</dd>" +
+    "<dt>原始食環署分區</dt><dd>" + esc(r.district_raw) + "</dd>" +
+    "<dt>牌照類別</dt><dd>" + esc(r.licence_type) + "（牌照編號 " + esc(r.licence_no) +
+      "，到期日 " + esc(r.expiry) + "）</dd>" +
+    "<dt>附加許可</dt><dd>" + info + "</dd>" +
+    "<dt>菜式</dt><dd>未核實</dd>" +
+    "<dt>價位</dt><dd>未核實</dd>" +
+    "<dt>熱度（公開帖抽樣）</dt><dd>" + esc(heatLine(entry)) + "</dd>" +
+    (posts ? "<dt>原帖證據</dt><dd><ul>" + posts + "</ul></dd>" : "") +
+    "</dl>" +
+    '<p><button class="secondary" onclick="document.getElementById(\'detail\').hidden=true">關閉</button></p>';
+  $("detail").hidden = false;
+  $("detail").scrollIntoView({behavior: "smooth", block: "start"});
+}
+
+async function init() {
+  for (const d of DISTRICTS) {
+    $("district").insertAdjacentHTML("beforeend", '<option>' + esc(d) + "</option>");
+    $("heat-district").insertAdjacentHTML("beforeend", '<option>' + esc(d) + "</option>");
+  }
+  try {
+    const [restRes, heatRes] = await Promise.all([
+      fetch("data/restaurants.json"), fetch("data/heat.json")]);
+    if (!restRes.ok || !heatRes.ok) throw new Error("data fetch failed");
+    const restData = await restRes.json();
+    const heatData = await heatRes.json();
+    restaurants = restData.restaurants;
+    infoLabels = restData.info_code_labels || {};
+    byLicence = new Map(restaurants.map(r => [r.licence_no, r]));
+    heatEntries = heatData.entries;
+    heatByLicence = new Map(heatEntries.map(e => [e.licence_no, e]));
+    $("updated").textContent = "餐廳底庫生成日期：" + restData.generated_date +
+      "（" + restData.count + " 條）；熱度最後更新：" + heatData.updated_at + "。";
+    $("heat-method").textContent = heatData.sample_note + " 排序方法：" + heatData.ranking_method;
+    const types = [...new Set(restaurants.map(r => r.licence_type))].sort();
+    for (const t of types)
+      $("licence").insertAdjacentHTML("beforeend", '<option>' + esc(t) + "</option>");
+    renderHeat();
+    applyFilters();
+  } catch (err) {
+    $("heat-list").innerHTML = '<p class="meta">數據載入失敗。請用 http server 開呢頁（唔好直接開 file://），或者稍後再試。</p>';
+    $("result-count").textContent = "數據載入失敗。";
+  }
+}
+$("q").addEventListener("input", applyFilters);
+$("district").addEventListener("change", applyFilters);
+$("licence").addEventListener("change", applyFilters);
+$("heat-district").addEventListener("change", renderHeat);
+$("more").addEventListener("click", () => { shown += PAGE; renderResults(); });
+init();
+</script>
+</body>
+</html>
