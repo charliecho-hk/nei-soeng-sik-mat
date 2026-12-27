@@ -147,6 +147,7 @@
     </div>
   </div>
   <div id="heat-list">載入緊…</div>
+  <p><button id="heat-more" class="secondary" hidden>顯示更多</button></p>
 
   <section id="detail" hidden></section>
 
@@ -233,6 +234,8 @@ let restaurants = [], byLicence = new Map(), heatByLicence = new Map(), heatEntr
 let repByLicence = new Map(), repLoaded = false, repMinComments = 20, repMinPosts = 2;
 let infoLabels = {}, filtered = [], shown = PAGE, activeChip = null, activeArea = null;
 let expansionStats = null;
+let heatExpanded = false;
+const HEAT_PAGE = 5;
 /* 小區擴展：食環署地址寫法唔一致（例如白加士街唔寫佐敦、閩街寫油麻地），
    底庫冇小區欄位。暫時只加佐敦一帶街道，唔扮精確小區分類。 */
 const AREA_EXPANSIONS = {
@@ -355,9 +358,19 @@ function renderHeat() {
     const r = byLicence.get(e.licence_no);
     return r && (!d || displayDistrict(r) === d);
   });
+  const visible = heatExpanded ? list : list.slice(0, HEAT_PAGE);
   $("heat-list").innerHTML = list.length
-    ? list.map((e, i) => cardHtml(byLicence.get(e.licence_no), i + 1)).join("")
+    ? visible.map((e, i) => cardHtml(byLicence.get(e.licence_no), i + 1)).join("")
     : '<p class="meta">呢區抽樣未掃到熱推（唔代表冇好食）</p>';
+  const moreBtn = $("heat-more");
+  if (list.length > HEAT_PAGE) {
+    moreBtn.hidden = false;
+    moreBtn.textContent = heatExpanded
+      ? "收起（只顯示頭 " + HEAT_PAGE + " 間）"
+      : "顯示更多（仲有 " + (list.length - HEAT_PAGE) + " 間）";
+  } else {
+    moreBtn.hidden = true;
+  }
   bindCards($("heat-list"));
 }
 function chipCount(chip) {
@@ -569,7 +582,8 @@ $("q").addEventListener("input", applyFilters);
 $("district").addEventListener("change", applyFilters);
 $("licence").addEventListener("change", applyFilters);
 $("permit").addEventListener("change", applyFilters);
-$("heat-district").addEventListener("change", renderHeat);
+$("heat-district").addEventListener("change", () => { heatExpanded = false; renderHeat(); });
+$("heat-more").addEventListener("click", () => { heatExpanded = !heatExpanded; renderHeat(); });
 $("more").addEventListener("click", () => { shown += PAGE; renderResults(); });
 init();
 </script>
