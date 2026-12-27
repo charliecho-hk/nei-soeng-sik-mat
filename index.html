@@ -176,6 +176,8 @@
       未查證之前唔作資料，餐廳頁會寫「未核實」。
       附加許可係食環署牌照記錄（例如獲准賣壽司／刺身），唔係菜式保證。
       卡片上嘅圓角字係店名首字識別圖案，唔係餐廳相——底庫冇相片。
+      搜「佐敦」會擴展至佐敦一帶街道地址（白加士街、寶靈街、庇利金街、文英街、閩街、長樂街、吳松街、佐敦道），
+      因為食環署地址未必寫「佐敦」；呢個係擴展搜尋，唔係精確小區分類，結果會分清邊啲係擴展符合。
     </p>
   </div>
   <p id="result-count" class="meta">載入緊餐廳底庫…</p>
@@ -194,7 +196,7 @@
 "use strict";
 const DISTRICTS = ["中西區","灣仔","東區","南區","油尖旺","深水埗","九龍城","黃大仙","觀塘",
   "荃灣","葵青","屯門","元朗","北區","大埔","沙田","西貢","離島"];
-const PAGE = 50;
+const PAGE = 100;
 /* 快速搜尋 chips：店名關鍵字 + 同義詞，唔係菜式分類 */
 const CHIPS = [
   {label:"素食",       words:["素食","齋"]},
@@ -220,6 +222,14 @@ const PALETTES = [
 let restaurants = [], byLicence = new Map(), heatByLicence = new Map(), heatEntries = [];
 let repByLicence = new Map(), repLoaded = false, repMinComments = 20, repMinPosts = 2;
 let infoLabels = {}, filtered = [], shown = PAGE, activeChip = null;
+let expansionStats = null;
+/* 小區擴展：食環署地址寫法唔一致（例如白加士街唔寫佐敦、閩街寫油麻地），
+   底庫冇小區欄位。暫時只加佐敦一帶街道，唔扮精確小區分類。 */
+const AREA_EXPANSIONS = {
+  "佐敦": ["白加士街","寶靈街","庇利金街","文英街","閩街","長樂街","吳松街","佐敦道"]
+};
+/* 字形正規化：麺/麵、舗/舖互通 */
+const normalizeText = s => String(s ?? "").toLowerCase().replaceAll("麺","麵").replaceAll("舗","舖");
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g,
@@ -330,8 +340,8 @@ function renderHeat() {
 }
 function chipCount(chip) {
   return restaurants.filter(r => {
-    const name = r.name.toLowerCase();
-    return chip.words.some(w => name.includes(w.toLowerCase()));
+    const name = normalizeText(r.name);
+    return chip.words.some(w => name.includes(normalizeText(w)));
   }).length;
 }
 function renderChips() {
@@ -353,26 +363,54 @@ function renderChips() {
     activeChip = null; renderChips(); applyFilters();
   });
 }
+/* 相關度：店名完全符合 > 店名含關鍵字 > 地址含關鍵字 > 擴展街道符合 > 地區符合。
+   唔符合回傳 -1。 */
+function tokenScore(r, token) {
+  const name = normalizeText(r.name), addr = normalizeText(r.address);
+  if (name === token) return 100;
+  if (name.includes(token)) return 60;
+  if (addr.includes(token)) return 30;
+  const streets = AREA_EXPANSIONS[token];
+  if (streets && streets.some(st => addr.includes(normalizeText(st)))) return 20;
+  if (normalizeText(r.district).includes(token) ||
+      normalizeText(r.district_raw).includes(token)) return 10;
+  return -1;
+}
 function applyFilters() {
-  const tokens = $("q").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const tokens = $("q").value.trim().split(/\s+/).filter(Boolean).map(normalizeText);
   const d = $("district").value, lic = $("licence").value, permit = $("permit").value;
   const chip = activeChip !== null ? CHIPS[activeChip] : null;
-  filtered = restaurants.filter(r => {
-    if (d && r.district !== d) return false;
-    if (lic && r.licence_type !== lic) return false;
+  expansionStats = null;
+  const scored = [];
+  restaurants.forEach((r, idx) => {
+    if (d && r.district !== d) return;
+    if (lic && r.licence_type !== lic) return;
     if (permit === "karaoke") {
-      if (!r.info_codes.includes("#B") && !r.info_codes.includes("#C")) return false;
-    } else if (permit && !r.info_codes.includes(permit)) return false;
+      if (!r.info_codes.includes("#B") && !r.info_codes.includes("#C")) return;
+    } else if (permit && !r.info_codes.includes(permit)) return;
     if (chip) {
-      const name = r.name.toLowerCase();
-      if (!chip.words.some(w => name.includes(w.toLowerCase()))) return false;
+      const name = normalizeText(r.name);
+      if (!chip.words.some(w => name.includes(normalizeText(w)))) return;
     }
-    if (tokens.length) {
-      const hay = (r.name + " " + r.address + " " + r.district + " " + r.district_raw).toLowerCase();
-      if (!tokens.every(t => hay.includes(t))) return false;
+    let score = 0;
+    for (const t of tokens) {
+      const sc = tokenScore(r, t);
+      if (sc < 0) return;
+      score += sc;
     }
-    return true;
+    scored.push({r, idx, score});
   });
+  if (tokens.length) scored.sort((a, b) => b.score - a.score || a.idx - b.idx);
+  filtered = scored.map(x => x.r);
+  const expToken = tokens.find(t => AREA_EXPANSIONS[t]);
+  if (expToken) {
+    let direct = 0, expanded = 0;
+    for (const r of filtered) {
+      const sc = tokenScore(r, expToken);
+      if (sc === 20) expanded++; else direct++;
+    }
+    expansionStats = {token: expToken, direct, expanded};
+  }
   shown = PAGE;
   renderResults();
 }
@@ -382,8 +420,13 @@ function renderResults() {
     ? "（快速搜尋「" + CHIPS[activeChip].label + "」：店名含 " +
       CHIPS[activeChip].words.join("／") + "）"
     : "";
+  const expNote = expansionStats
+    ? "（「" + expansionStats.token + "」擴展至附近街道地址：其中 " + expansionStats.direct +
+      " 間店名／地址有寫「" + expansionStats.token + "」，" + expansionStats.expanded +
+      " 間係擴展街道符合；食環署地址未必寫" + expansionStats.token + "，唔係精確小區分類）"
+    : "";
   $("result-count").textContent = "搵到 " + filtered.length + " 間，顯示緊 " + slice.length +
-    " 間" + chipNote;
+    " 間" + chipNote + expNote;
   $("results").innerHTML = slice.map(r => cardHtml(r)).join("") ||
     '<p class="meta">冇符合嘅持牌食肆記錄。試吓放寬關鍵字、清除快速搜尋，或者換地區。</p>';
   $("more").hidden = shown >= filtered.length;
