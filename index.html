@@ -184,9 +184,11 @@
       附加許可係牌照記錄（例如准賣壽司／刺身），唔係菜式保證。
       搜「佐敦」擴展至白加士街、寶靈街、庇利金街、文英街、閩街、長樂街、吳松街、佐敦道，
       因為地址未必寫「佐敦」；係擴展搜尋，唔係精確小區分類，結果分清直接／擴展符合。</p>
-      <p>卡片「食物」分三層：⭐ 最多人推薦（留言 ≥3 人提過）同帖主介紹（未經留言驗證）優先；
-      其次係店名估計——由店名關鍵字推測（例如「熊拉麵」估拉麵），底庫冇菜式欄位，
-      估計未核實、可能唔準；估唔到就寫「未有資料」，唔作菜式。</p>
+      <p>卡片「食物」優先序：⭐ 最多人推薦（留言 ≥3 人提過）＞分類庫分類＞帖主介紹
+      （未經留言驗證）＞店名估計＞未有資料。分類庫由帖文／留言具體食物提及慢慢累積，
+      用固定分類表；分類要有 ≥2 個獨立來源先算「已確認」，單一來源標「初步」，
+      自家宣傳帖唔可以單獨確認。店名估計由店名關鍵字推測（例如「熊拉麵」估拉麵），
+      底庫冇菜式欄位，估計未核實、可能唔準；估唔到寫「未有資料」，唔作菜式。</p>
     </details>
     <details class="advanced"><summary>進階篩選（牌照／許可等）</summary>
       <div class="filters">
@@ -310,6 +312,7 @@ const PALETTES = [
 ];
 let restaurants = [], byLicence = new Map(), heatByLicence = new Map(), heatEntries = [];
 let repByLicence = new Map(), repLoaded = false, repMinComments = 20, repMinPosts = 2;
+let foodByLicence = new Map(), foodLoaded = false;
 let infoLabels = {}, filtered = [], shown = PAGE, activeChip = null, activeArea = null;
 let expansionStats = null;
 let heatExpanded = false;
@@ -407,7 +410,33 @@ function foodGuess(name) {
   }
   return out;
 }
-/* 食物三層：⭐留言推薦／帖主介紹（已核實來源）優先，其次店名估計，估唔到＝未有資料 */
+/* 食物優先序：⭐留言推薦 ＞ 分類庫分類（帖文/留言累積）＞ 帖主介紹 ＞ 店名估計 ＞ 未有資料 */
+function foodCategoryHtml(r) {
+  if (!foodLoaded) return "";
+  const fe = foodByLicence.get(r.licence_no);
+  if (!fe || !fe.categories || !fe.categories.length) return "";
+  const byLabel = new Map();
+  for (const c of fe.categories) {
+    const a = byLabel.get(c.label) || {label: c.label, mentions: 0, urls: new Set(),
+      nonPromoUrls: new Set(), sameEvent: false, promo: false};
+    a.mentions += c.mentions || 0;
+    for (const u of c.evidence_urls || []) {
+      a.urls.add(u);
+      if (!c.promo_note) a.nonPromoUrls.add(u);
+    }
+    if (c.promo_note) a.promo = true;
+    if (c.note && c.note.includes("同一新聞事件")) a.sameEvent = true;
+    byLabel.set(c.label, a);
+  }
+  const cats = [...byLabel.values()].sort((a, b) => b.mentions - a.mentions).slice(0, 3);
+  const parts = cats.map(a => {
+    const confirmed = !a.sameEvent && a.urls.size >= 2 && a.nonPromoUrls.size >= 1;
+    return '<span class="food-tag">' + esc(a.label) + "</span>（提及 " + a.mentions +
+      " 次，" + (confirmed ? "已確認" : "初步") + (a.promo ? "，含宣傳帖來源" : "") + "）";
+  });
+  return '<div class="food-line"><span class="food-label">食物：</span>' + parts.join("、") +
+    ' <span class="food-src">（留言／帖文累積）</span></div>';
+}
 function foodHtml(r) {
   const e = repLoaded ? repByLicence.get(r.licence_no) : null;
   const rec = e ? (e.recommended_dishes || []).filter(d => d.mentions >= 3)
@@ -418,6 +447,7 @@ function foodHtml(r) {
     html += '<div class="food-line"><span class="food-label">⭐ 最多人推薦：</span>' +
       rec.map(d => esc(d.name) + '（' + d.mentions + ' 人提）').join('、') + "</div>";
   }
+  html += foodCategoryHtml(r);
   if (author.length) {
     html += '<div class="food-line"><span class="food-label">帖主介紹：</span>' +
       author.map(d => esc(d.name)).join('、') +
@@ -612,7 +642,8 @@ function showDetail(licenceNo) {
     '<p class="meta">首字圖案，唔係餐廳相（底庫冇相）</p>' +
     "<dl>" +
     "<dt>食物選擇</dt><dd>" + foodHtml(r) +
-    '<div class="author-dish">底庫冇菜式欄位：⭐＝留言 ≥3 人提過；帖主介紹未經留言驗證；' +
+    '<div class="author-dish">底庫冇菜式欄位：⭐＝留言 ≥3 人提過；分類＝帖文／留言累積' +
+    "（≥2 個獨立來源先已確認，否則初步）；帖主介紹未經留言驗證；" +
     "店名估計可能唔準；估唔到寫未有資料，唔作菜式。</div></dd>" +
     "<dt>地址</dt><dd>" + esc(r.address) + "</dd>" +
     "<dt>地區（食環署分區）</dt><dd>" + esc(displayDistrict(r)) +
@@ -639,9 +670,10 @@ async function init() {
     $("heat-district").insertAdjacentHTML("beforeend", '<option>' + esc(d) + "</option>");
   }
   try {
-    const [restRes, heatRes, repData] = await Promise.all([
+    const [restRes, heatRes, repData, foodData] = await Promise.all([
       fetch("data/restaurants.json"), fetch("data/heat.json"),
-      fetch("data/reputation.json").then(r => r.ok ? r.json() : null).catch(() => null)]);
+      fetch("data/reputation.json").then(r => r.ok ? r.json() : null).catch(() => null),
+      fetch("data/food.json").then(r => r.ok ? r.json() : null).catch(() => null)]);
     if (!restRes.ok || !heatRes.ok) throw new Error("data fetch failed");
     const restData = await restRes.json();
     const heatData = await heatRes.json();
@@ -652,6 +684,10 @@ async function init() {
         repMinComments = repData.rules.min_relevant_comments || repMinComments;
         repMinPosts = repData.rules.min_posts_with_comments || repMinPosts;
       }
+    }
+    if (foodData && Array.isArray(foodData.entries)) {
+      foodLoaded = true;
+      foodByLicence = new Map(foodData.entries.map(e => [e.licence_no, e]));
     }
     restaurants = restData.restaurants;
     infoLabels = restData.info_code_labels || {};
