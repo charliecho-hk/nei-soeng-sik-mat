@@ -149,7 +149,7 @@
     <div class="filters">
       <div class="wide"><label for="q">關鍵字（可打店名、街名、商場、地區；空格分隔要全部中）</label>
         <input id="q" type="search" placeholder="例如：彌敦道 冰室／歌賦街／旺角 燒味"></div>
-      <div><label for="district">地區（18 區）</label>
+      <div><label for="district">地區（食環署分區；油尖旺拆油尖／旺角）</label>
         <select id="district"><option value="">全部地區</option></select></div>
       <div><label for="licence">牌照類別</label>
         <select id="licence"><option value="">全部類別</option></select></div>
@@ -168,6 +168,14 @@
         <select id="price" disabled><option>暫無查證資料</option></select></div>
     </div>
 
+    <div class="chips" id="area-chips" aria-label="小區快速搜尋（地址關鍵字）"></div>
+    <p class="honest-note">
+      上面小區掣（尖沙咀、油麻地、佐敦、旺角、大角咀、太子）係<strong>地址關鍵字</strong>搜尋，
+      只限油尖旺區記錄，<strong>唔係精確小區分類</strong>：食環署底庫冇小區欄位，
+      地址冇寫小區名嘅餐廳會漏（例如只寫街名），地址寫法亦唔一致。
+      佐敦掣會擴展至佐敦一帶街道（見下）。地區篩選跟食環署原始分區，
+      油尖旺拆做「油尖」同「旺角」。
+    </p>
     <div class="chips" id="chips" aria-label="快速搜尋（店名關鍵字）"></div>
     <p class="honest-note">
       上面啲快速掣係<strong>店名關鍵字</strong>搜尋（例如「素食」會搵店名有「素食」或「齋」嘅舖，
@@ -188,13 +196,14 @@
 <footer>
   餐廳底庫來源：食物環境衞生署 data.gov.hk「食肆牌照」數據集（繁體中文名單，每日更新），
   欄位只有店名、地址、地區、牌照類別同附加許可，冇相片、菜式、價位、評分。
-  地區篩選用香港 18 區：食環署分區「油尖」同「旺角」合併做油尖旺區，餐廳頁會同時顯示原始食環署分區。
+  地區篩選跟食環署原始分區：油尖旺區拆做「油尖」同「旺角」兩個篩選（合共即 18 區入面嘅油尖旺區），餐廳卡片同詳情頁顯示油尖／旺角。小區掣係地址關鍵字搜尋，唔係精確小區分類。
   店名寫「沒有記錄」係食環署原記錄，唔係本站作嘅名。本站唔抄 OpenRice 資料。
 </footer>
 
 <script>
 "use strict";
-const DISTRICTS = ["中西區","灣仔","東區","南區","油尖旺","深水埗","九龍城","黃大仙","觀塘",
+/* 地區篩選跟食環署原始分區：油尖旺拆油尖／旺角，其餘 17 區不變 */
+const DISTRICTS = ["中西區","灣仔","東區","南區","油尖","旺角","深水埗","九龍城","黃大仙","觀塘",
   "荃灣","葵青","屯門","元朗","北區","大埔","沙田","西貢","離島"];
 const PAGE = 100;
 /* 快速搜尋 chips：店名關鍵字 + 同義詞，唔係菜式分類 */
@@ -221,13 +230,25 @@ const PALETTES = [
 ];
 let restaurants = [], byLicence = new Map(), heatByLicence = new Map(), heatEntries = [];
 let repByLicence = new Map(), repLoaded = false, repMinComments = 20, repMinPosts = 2;
-let infoLabels = {}, filtered = [], shown = PAGE, activeChip = null;
+let infoLabels = {}, filtered = [], shown = PAGE, activeChip = null, activeArea = null;
 let expansionStats = null;
 /* 小區擴展：食環署地址寫法唔一致（例如白加士街唔寫佐敦、閩街寫油麻地），
    底庫冇小區欄位。暫時只加佐敦一帶街道，唔扮精確小區分類。 */
 const AREA_EXPANSIONS = {
   "佐敦": ["白加士街","寶靈街","庇利金街","文英街","閩街","長樂街","吳松街","佐敦道"]
 };
+/* 小區快速掣：地址關鍵字（只限油尖旺記錄），唔係精確小區分類 */
+const AREA_CHIPS = ["尖沙咀","油麻地","佐敦","旺角","大角咀","太子"];
+/* 顯示地區：油尖旺用原始分區油尖／旺角，其餘用 18 區名 */
+const displayDistrict = r => r.district === "油尖旺" ? r.district_raw : r.district;
+function areaMatch(r, area) {
+  if (r.district !== "油尖旺") return false;
+  const addr = normalizeText(r.address);
+  if (addr.includes(normalizeText(area))) return true;
+  if (area === "佐敦" && normalizeText(r.name).includes("佐敦")) return true;
+  const streets = AREA_EXPANSIONS[area];
+  return !!(streets && streets.some(st => addr.includes(normalizeText(st))));
+}
 /* 字形正規化：麺/麵、舗/舖互通 */
 const normalizeText = s => String(s ?? "").toLowerCase().replaceAll("麺","麵").replaceAll("舗","舖");
 
@@ -320,7 +341,7 @@ function cardHtml(r, rank) {
     '<div class="card-body">' +
     '<div class="name">' + esc(displayName(r)) + "</div>" +
     '<div class="addr">' + esc(r.address) + "</div>" +
-    '<div><span class="tag">' + esc(r.district) + '</span>' +
+    '<div><span class="tag">' + esc(displayDistrict(r)) + '</span>' +
     '<span class="tag grey">' + esc(r.licence_type) + "</span>" +
     permits.map(p => '<span class="tag permit">' + esc(p) + "</span>").join("") + "</div>" +
     '<div class="heat-line">' + esc(heatLine(entry)) + "</div>" +
@@ -331,7 +352,7 @@ function renderHeat() {
   const d = $("heat-district").value;
   const list = sortHeat(heatEntries).filter(e => {
     const r = byLicence.get(e.licence_no);
-    return r && (!d || r.district === d);
+    return r && (!d || displayDistrict(r) === d);
   });
   $("heat-list").innerHTML = list.length
     ? list.map((e, i) => cardHtml(byLicence.get(e.licence_no), i + 1)).join("")
@@ -363,6 +384,26 @@ function renderChips() {
     activeChip = null; renderChips(); applyFilters();
   });
 }
+function renderAreaChips() {
+  $("area-chips").innerHTML = AREA_CHIPS.map(area =>
+    '<button type="button" class="chip' + (activeArea === area ? " active" : "") +
+    '" data-area="' + esc(area) + '" aria-pressed="' + (activeArea === area) + '">' +
+    esc(area) + '<span class="count">' +
+    restaurants.filter(r => areaMatch(r, area)).length + " 間</span></button>"
+  ).join("") + (activeArea !== null
+    ? '<button type="button" class="chip chip-clear" id="area-clear">✕ 清除小區</button>' : "");
+  $("area-chips").querySelectorAll("[data-area]").forEach(btn =>
+    btn.addEventListener("click", () => {
+      const area = btn.dataset.area;
+      activeArea = activeArea === area ? null : area;
+      renderAreaChips();
+      applyFilters();
+    }));
+  const clear = $("area-clear");
+  if (clear) clear.addEventListener("click", () => {
+    activeArea = null; renderAreaChips(); applyFilters();
+  });
+}
 /* 相關度：店名完全符合 > 店名含關鍵字 > 地址含關鍵字 > 擴展街道符合 > 地區符合。
    唔符合回傳 -1。 */
 function tokenScore(r, token) {
@@ -372,8 +413,8 @@ function tokenScore(r, token) {
   if (addr.includes(token)) return 30;
   const streets = AREA_EXPANSIONS[token];
   if (streets && streets.some(st => addr.includes(normalizeText(st)))) return 20;
-  if (normalizeText(r.district).includes(token) ||
-      normalizeText(r.district_raw).includes(token)) return 10;
+  if (normalizeText(displayDistrict(r)).includes(token) ||
+      normalizeText(r.district).includes(token)) return 10;
   return -1;
 }
 function applyFilters() {
@@ -383,7 +424,8 @@ function applyFilters() {
   expansionStats = null;
   const scored = [];
   restaurants.forEach((r, idx) => {
-    if (d && r.district !== d) return;
+    if (d && displayDistrict(r) !== d) return;
+    if (activeArea && !areaMatch(r, activeArea)) return;
     if (lic && r.licence_type !== lic) return;
     if (permit === "karaoke") {
       if (!r.info_codes.includes("#B") && !r.info_codes.includes("#C")) return;
@@ -402,7 +444,8 @@ function applyFilters() {
   });
   if (tokens.length) scored.sort((a, b) => b.score - a.score || a.idx - b.idx);
   filtered = scored.map(x => x.r);
-  const expToken = tokens.find(t => AREA_EXPANSIONS[t]);
+  const expToken = tokens.find(t => AREA_EXPANSIONS[t]) ||
+    (activeArea && AREA_EXPANSIONS[activeArea] ? activeArea : null);
   if (expToken) {
     let direct = 0, expanded = 0;
     for (const r of filtered) {
@@ -426,7 +469,8 @@ function renderResults() {
       " 間係擴展街道符合；食環署地址未必寫" + expansionStats.token + "，唔係精確小區分類）"
     : "";
   $("result-count").textContent = "搵到 " + filtered.length + " 間，顯示緊 " + slice.length +
-    " 間" + chipNote + expNote;
+    " 間" + (activeArea ? "（小區「" + activeArea + "」：地址關鍵字，唔係精確小區分類）" : "") +
+    chipNote + expNote;
   $("results").innerHTML = slice.map(r => cardHtml(r)).join("") ||
     '<p class="meta">冇符合嘅持牌食肆記錄。試吓放寬關鍵字、清除快速搜尋，或者換地區。</p>';
   $("more").hidden = shown >= filtered.length;
@@ -458,8 +502,8 @@ function showDetail(licenceNo) {
     '<p class="meta">上面個字係店名首字識別圖案，唔係餐廳相；底庫冇相片。</p>' +
     "<dl>" +
     "<dt>地址</dt><dd>" + esc(r.address) + "</dd>" +
-    "<dt>地區（18 區）</dt><dd>" + esc(r.district) + "</dd>" +
-    "<dt>原始食環署分區</dt><dd>" + esc(r.district_raw) + "</dd>" +
+    "<dt>地區（食環署分區）</dt><dd>" + esc(displayDistrict(r)) +
+      (r.district === "油尖旺" ? "（18 區：油尖旺區）" : "") + "</dd>" +
     "<dt>牌照類別</dt><dd>" + esc(r.licence_type) + "（牌照編號 " + esc(r.licence_no) +
       "，到期日 " + esc(r.expiry) + "）</dd>" +
     "<dt>附加許可（食環署記錄，唔係菜式保證）</dt><dd>" + info + "</dd>" +
@@ -516,6 +560,7 @@ async function init() {
     for (const t of types)
       $("licence").insertAdjacentHTML("beforeend", '<option>' + esc(t) + "</option>");
     renderHeat();
+    renderAreaChips();
     renderChips();
     applyFilters();
   } catch (err) {
