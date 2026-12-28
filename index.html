@@ -247,6 +247,7 @@ const PALETTES = [
 let restaurants = [], byLicence = new Map(), heatByLicence = new Map(), heatEntries = [];
 let repByLicence = new Map(), repLoaded = false, repMinComments = 20, repMinPosts = 2;
 let foodByLicence = new Map(), foodLoaded = false;
+let placesByLicence = new Map();
 let infoLabels = {}, filtered = [], shown = PAGE, activeChip = null, activeArea = null;
 let expansionStats = null;
 let heatExpanded = false;
@@ -334,10 +335,22 @@ function reputationHtml(licenceNo) {
     repMinPosts + ' 帖先出比例）</div>';
 }
 /* 食物：官方／社交媒體見到就放，卡面只顯示分類同菜式，唔標來源；冇證據唔顯示，唔估 */
+const PLACES_CAT_ZH = {"Cantonese Restaurant":"粵菜／中菜","Chinese Restaurant":"粵菜／中菜",
+  "Ramen Restaurant":"拉麵","Dumpling Restaurant":"餃子","Yakiniku Restaurant":"燒肉",
+  "Thai Restaurant":"泰國菜","Sushi Restaurant":"壽司","Japanese Restaurant":"日本菜",
+  "Shanghainese Restaurant":"上海菜","Hot Pot Restaurant":"火鍋","Cafe":"cafe／咖啡",
+  "Coffee Shop":"cafe／咖啡","Noodle House":"粉麵","Dessert Shop":"甜品","Bakery":"甜品",
+  "Steakhouse":"西餐","Italian Restaurant":"西餐","Mediterranean Restaurant":"西餐",
+  "Seafood Restaurant":"海鮮","Hong Kong Restaurant":"茶餐廳","Snack Bar":"小食"};
 function foodCategoryHtml(r) {
-  if (!foodLoaded) return "";
-  const fe = foodByLicence.get(r.licence_no);
-  if (!fe || !fe.categories || !fe.categories.length) return "";
+  const fe = foodLoaded ? foodByLicence.get(r.licence_no) : null;
+  if (!fe || !fe.categories || !fe.categories.length) {
+    const pe = placesByLicence.get(r.licence_no);
+    if (!pe) return "";
+    const cats = [...new Set((pe.categories || []).map(c => PLACES_CAT_ZH[c]).filter(Boolean))].slice(0, 3);
+    return cats.length ? '<div class="food-line">' +
+      cats.map(c => '<span class="food-tag">' + esc(c) + "</span>").join("") + "</div>" : "";
+  }
   const rank = {official: 0, comment: 1, post: 2, author: 3};
   const seen = new Map();
   for (const c of fe.categories) {
@@ -543,6 +556,29 @@ function bindCards(container) {
   container.querySelectorAll(".card").forEach(card =>
     card.addEventListener("click", () => showDetail(card.dataset.licence)));
 }
+function placesDetailHtml(r) {
+  const mapsUrl = "https://www.google.com/maps/search/?api=1&query=" +
+    encodeURIComponent(displayName(r) + " " + r.address);
+  let html = '<p><a href="' + esc(mapsUrl) + '" target="_blank" rel="noopener noreferrer">Google Maps 睇</a></p>';
+  const pe = placesByLicence.get(r.licence_no);
+  if (!pe) return html;
+  const dayZh = {MONDAY:"一",TUESDAY:"二",WEDNESDAY:"三",THURSDAY:"四",FRIDAY:"五",SATURDAY:"六",SUNDAY:"日"};
+  const fmt = t => t.slice(0,2) + ":" + t.slice(2);
+  const byDay = {};
+  for (const h of pe.hours || []) (byDay[h.day_of_week] = byDay[h.day_of_week] || []).push(fmt(h.open_time) + "–" + fmt(h.close_time));
+  const hoursText = Object.keys(dayZh).filter(d => byDay[d])
+    .map(d => "星期" + dayZh[d] + " " + byDay[d].join("、")).join("；");
+  const rows = [];
+  if (hoursText) rows.push("營業時間：" + esc(hoursText));
+  if (pe.phone) rows.push("電話：" + esc(pe.phone));
+  if (pe.website) rows.push('網站：<a href="' + esc(pe.website) + '" target="_blank" rel="noopener noreferrer">' + esc(pe.website) + "</a>");
+  if (pe.price_level) rows.push("價位：" + "$".repeat(pe.price_level));
+  if (pe.rating) rows.push("Places 評分：" + pe.rating.toFixed(1) + "（" + pe.num_rating + " 個評分，第三方資料，唔係本站口碑）");
+  if (pe.offerings && pe.offerings.length) rows.push("招牌食物：" + pe.offerings.map(esc).join("、"));
+  if (rows.length) html += "<dt>餐廳資料</dt><dd>" + rows.join("<br>") +
+    '<div class="meta">Places 資料，' + esc(pe.checked_at) + " 查，可能已變</div></dd>";
+  return html;
+}
 function showDetail(licenceNo) {
   const r = byLicence.get(licenceNo);
   if (!r) return;
@@ -566,6 +602,7 @@ function showDetail(licenceNo) {
     "<dl>" +
     (foodHtml(r) ? "<dt>食物選擇</dt><dd>" + foodHtml(r) + foodEvidenceHtml(r) + "</dd>" : "") +
     "<dt>地址</dt><dd>" + esc(r.address) + "</dd>" +
+    placesDetailHtml(r) +
     "<dt>地區（食環署分區）</dt><dd>" + esc(displayDistrict(r)) +
       (r.district === "油尖旺" ? "（18 區：油尖旺區）" : "") + "</dd>" +
     "<dt>熱度（公開帖抽樣）</dt><dd>" + esc(heatLine(entry)) + "</dd>" +
@@ -590,10 +627,11 @@ async function init() {
     $("heat-district").insertAdjacentHTML("beforeend", '<option>' + esc(d) + "</option>");
   }
   try {
-    const [restRes, heatRes, repData, foodData] = await Promise.all([
+    const [restRes, heatRes, repData, foodData, placesData] = await Promise.all([
       fetch("data/restaurants.json"), fetch("data/heat.json"),
       fetch("data/reputation.json").then(r => r.ok ? r.json() : null).catch(() => null),
-      fetch("data/food.json").then(r => r.ok ? r.json() : null).catch(() => null)]);
+      fetch("data/food.json").then(r => r.ok ? r.json() : null).catch(() => null),
+      fetch("data/places.json").then(r => r.ok ? r.json() : null).catch(() => null)]);
     if (!restRes.ok || !heatRes.ok) throw new Error("data fetch failed");
     const restData = await restRes.json();
     const heatData = await heatRes.json();
@@ -609,6 +647,8 @@ async function init() {
       foodLoaded = true;
       foodByLicence = new Map(foodData.entries.map(e => [e.licence_no, e]));
     }
+    if (placesData && Array.isArray(placesData.entries))
+      placesByLicence = new Map(placesData.entries.map(e => [e.licence_no, e]));
     restaurants = restData.restaurants;
     infoLabels = restData.info_code_labels || {};
     byLicence = new Map(restaurants.map(r => [r.licence_no, r]));

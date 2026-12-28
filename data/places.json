@@ -1,0 +1,1591 @@
+{
+ "updated_at": "2026-12-29",
+ "source_note": "Places 第三方資料，2026-12-29 查；分店地址吻合先入，評分唔係本站口碑，唔含相片同評論原文",
+ "entries": [
+  {
+   "licence_no": "2263809637",
+   "name": "米青蛋包飯公司",
+   "place_id": "623232077028564",
+   "places_name": "Miching Omurice Co.",
+   "categories": [
+    "Restaurant"
+   ],
+   "hours": [
+    {
+     "close_time": "2200",
+     "day_of_week": "SUNDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "MONDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "TUESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "THURSDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "FRIDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "SATURDAY",
+     "open_time": "1200"
+    }
+   ],
+   "phone": "+852 6925 3677",
+   "website": "https://www.facebook.com/profile.php?id=61563905410282",
+   "price_level": null,
+   "rating": null,
+   "num_rating": null,
+   "offerings": [
+    "蛋包飯",
+    "封門柳",
+    "唐揚炸雞",
+    "厚切牛舌",
+    "吉列豬扒"
+   ],
+   "checked_at": "2026-12-29",
+   "source_note": "Places 第三方資料，2026-12-29 查；評分唔係本站口碑"
+  },
+  {
+   "licence_no": "2212810611",
+   "name": "甘牌燒鵝",
+   "place_id": "2210856679282905",
+   "places_name": "Kam's Roast Goose",
+   "categories": [
+    "Cantonese Restaurant",
+    "Chinese Restaurant",
+    "Restaurant",
+    "Asian Restaurant"
+   ],
+   "hours": [
+    {
+     "close_time": "2130",
+     "day_of_week": "SUNDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "MONDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "TUESDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "THURSDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "FRIDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "SATURDAY",
+     "open_time": "1130"
+    }
+   ],
+   "phone": "+852 2520 1110",
+   "website": "http://www.krg.com.hk/",
+   "price_level": 2,
+   "rating": 4.4948875255624,
+   "num_rating": 489,
+   "offerings": [
+    "Roast goose",
+    "Char siu",
+    "Crispy pork belly",
+    "Roast suckling pig",
+    "Plum sauce"
+   ],
+   "checked_at": "2026-12-29",
+   "source_note": "Places 第三方資料，2026-12-29 查；評分唔係本站口碑"
+  },
+  {
+   "licence_no": "2218815991",
+   "name": "PASTEAKO",
+   "place_id": "491919733297463",
+   "places_name": "Pasteako",
+   "categories": [
+    "Steakhouse",
+    "Italian Restaurant",
+    "Restaurant"
+   ],
+   "hours": [
+    {
+     "close_time": "2230",
+     "day_of_week": "SUNDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2230",
+     "day_of_week": "MONDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2230",
+     "day_of_week": "TUESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2230",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2230",
+     "day_of_week": "THURSDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "FRIDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "SATURDAY",
+     "open_time": "1200"
+    }
+   ],
+   "phone": "+852 2330 0129",
+   "website": "https://www.pasteako.com.hk/",
+   "price_level": 3,
+   "rating": null,
+   "num_rating": null,
+   "offerings": [
+    "Tiramisu",
+    "Ribeye steak",
+    "Striploin",
+    "T-bone steak",
+    "Dry aged steaks"
+   ],
+   "checked_at": "2026-12-29",
+   "source_note": "Places 第三方資料，2026-12-29 查；評分唔係本站口碑"
+  },
+  {
+   "licence_no": "2262817006",
+   "name": "金西南米線",
+   "place_id": "1588541775601607",
+   "places_name": "Kam Sai Nam Rice Noodle (Mong Kok)",
+   "categories": [
+    "Asian Restaurant",
+    "Restaurant",
+    "Food & Drink",
+    "Diner"
+   ],
+   "hours": [
+    {
+     "close_time": "2330",
+     "day_of_week": "SUNDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2330",
+     "day_of_week": "MONDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2330",
+     "day_of_week": "TUESDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2330",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2330",
+     "day_of_week": "THURSDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2330",
+     "day_of_week": "FRIDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2330",
+     "day_of_week": "SATURDAY",
+     "open_time": "1130"
+    }
+   ],
+   "phone": "+852 6553 1316",
+   "website": "https://linktr.ee/kamsainam.noodle",
+   "price_level": null,
+   "rating": null,
+   "num_rating": null,
+   "offerings": [
+    "酸辣米線",
+    "麻辣米線",
+    "雲南米線",
+    "肥牛",
+    "豬大腸"
+   ],
+   "checked_at": "2026-12-29",
+   "source_note": "Places 第三方資料，2026-12-29 查；評分唔係本站口碑"
+  },
+  {
+   "licence_no": "2212820700",
+   "name": "HOW to live well",
+   "place_id": "3630932027130552",
+   "places_name": "HOW to Live Well",
+   "categories": [
+    "Restaurant",
+    "Local Business",
+    "Cafe"
+   ],
+   "hours": [
+    {
+     "close_time": "2200",
+     "day_of_week": "SUNDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "MONDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "TUESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "THURSDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "FRIDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "SATURDAY",
+     "open_time": "1200"
+    }
+   ],
+   "phone": "+852 2186 7809",
+   "website": "http://www.how-dept.com/",
+   "price_level": 2,
+   "rating": null,
+   "num_rating": null,
+   "offerings": [
+    "巴斯克芝士蛋糕",
+    "Charcoal latte",
+    "Matcha lemonade",
+    "Croffle",
+    "Sangria"
+   ],
+   "checked_at": "2026-12-29",
+   "source_note": "Places 第三方資料，2026-12-29 查；評分唔係本站口碑"
+  },
+  {
+   "licence_no": "2262816650",
+   "name": "丸目背脂煮干",
+   "place_id": "1328318438327045",
+   "places_name": "Marume Ramen",
+   "categories": [
+    "Ramen Restaurant"
+   ],
+   "hours": [
+    {
+     "close_time": "1700",
+     "day_of_week": "SUNDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "SUNDAY",
+     "open_time": "1730"
+    },
+    {
+     "close_time": "1600",
+     "day_of_week": "MONDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "MONDAY",
+     "open_time": "1730"
+    },
+    {
+     "close_time": "1600",
+     "day_of_week": "TUESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "TUESDAY",
+     "open_time": "1730"
+    },
+    {
+     "close_time": "1600",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1730"
+    },
+    {
+     "close_time": "1600",
+     "day_of_week": "THURSDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "THURSDAY",
+     "open_time": "1730"
+    },
+    {
+     "close_time": "1600",
+     "day_of_week": "FRIDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "FRIDAY",
+     "open_time": "1730"
+    },
+    {
+     "close_time": "1700",
+     "day_of_week": "SATURDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "SATURDAY",
+     "open_time": "1730"
+    }
+   ],
+   "phone": "+852 2332 2929",
+   "website": "https://www.niboshi-marume.co.jp/hongkong/",
+   "price_level": null,
+   "rating": null,
+   "num_rating": null,
+   "offerings": [],
+   "checked_at": "2026-12-29",
+   "source_note": "Places 第三方資料，2026-12-29 查；評分唔係本站口碑"
+  },
+  {
+   "licence_no": "3163802324",
+   "name": "PRIMARY",
+   "place_id": "2333550814153193",
+   "places_name": "PRIMARY",
+   "categories": [
+    "Restaurant"
+   ],
+   "hours": [
+    {
+     "close_time": "1830",
+     "day_of_week": "SUNDAY",
+     "open_time": "1000"
+    },
+    {
+     "close_time": "1800",
+     "day_of_week": "MONDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "1800",
+     "day_of_week": "TUESDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "1800",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "1800",
+     "day_of_week": "THURSDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "1800",
+     "day_of_week": "FRIDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "1830",
+     "day_of_week": "SATURDAY",
+     "open_time": "1000"
+    }
+   ],
+   "phone": "+852 6662 7660",
+   "website": null,
+   "price_level": null,
+   "rating": null,
+   "num_rating": null,
+   "offerings": [],
+   "checked_at": "2026-12-29",
+   "source_note": "Places 第三方資料，2026-12-29 查；評分唔係本站口碑"
+  },
+  {
+   "licence_no": "2263806391",
+   "name": "家後",
+   "place_id": "647941007573423",
+   "places_name": "Homey Dumpling",
+   "categories": [
+    "Dumpling Restaurant"
+   ],
+   "hours": [
+    {
+     "close_time": "2100",
+     "day_of_week": "SUNDAY",
+     "open_time": "1100"
+    },
+    {
+     "close_time": "2100",
+     "day_of_week": "MONDAY",
+     "open_time": "1100"
+    },
+    {
+     "close_time": "2100",
+     "day_of_week": "TUESDAY",
+     "open_time": "1100"
+    },
+    {
+     "close_time": "2100",
+     "day_of_week": "THURSDAY",
+     "open_time": "1100"
+    },
+    {
+     "close_time": "2100",
+     "day_of_week": "FRIDAY",
+     "open_time": "1100"
+    },
+    {
+     "close_time": "2100",
+     "day_of_week": "SATURDAY",
+     "open_time": "1100"
+    }
+   ],
+   "phone": "+852 2397 8131",
+   "website": null,
+   "price_level": null,
+   "rating": null,
+   "num_rating": null,
+   "offerings": [],
+   "checked_at": "2026-12-29",
+   "source_note": "Places 第三方資料，2026-12-29 查；評分唔係本站口碑"
+  },
+  {
+   "licence_no": "2263246753",
+   "name": "合益泰小食",
+   "place_id": "418848766712873",
+   "places_name": "Hop Yik Tai",
+   "categories": [
+    "Snack Bar",
+    "Hong Kong Restaurant",
+    "Asian Restaurant"
+   ],
+   "hours": [
+    {
+     "close_time": "2030",
+     "day_of_week": "SUNDAY",
+     "open_time": "0600"
+    },
+    {
+     "close_time": "2030",
+     "day_of_week": "MONDAY",
+     "open_time": "0600"
+    },
+    {
+     "close_time": "2030",
+     "day_of_week": "TUESDAY",
+     "open_time": "0600"
+    },
+    {
+     "close_time": "2030",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "0600"
+    },
+    {
+     "close_time": "2030",
+     "day_of_week": "THURSDAY",
+     "open_time": "0600"
+    },
+    {
+     "close_time": "2030",
+     "day_of_week": "FRIDAY",
+     "open_time": "0600"
+    },
+    {
+     "close_time": "2030",
+     "day_of_week": "SATURDAY",
+     "open_time": "0600"
+    }
+   ],
+   "phone": "+852 2720 0239",
+   "website": "https://hopyiktai.shop/",
+   "price_level": null,
+   "rating": null,
+   "num_rating": null,
+   "offerings": [],
+   "checked_at": "2026-12-29",
+   "source_note": "Places 第三方資料，2026-12-29 查；評分唔係本站口碑"
+  },
+  {
+   "licence_no": "2261821491",
+   "name": "火土燒肉",
+   "place_id": "4758503404371677",
+   "places_name": "Hearth 火土燒肉",
+   "categories": [
+    "Yakiniku Restaurant",
+    "Restaurant"
+   ],
+   "hours": [
+    {
+     "close_time": "1600",
+     "day_of_week": "SUNDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "0200",
+     "day_of_week": "SUNDAY",
+     "open_time": "1700"
+    },
+    {
+     "close_time": "1600",
+     "day_of_week": "MONDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "0000",
+     "day_of_week": "MONDAY",
+     "open_time": "1700"
+    },
+    {
+     "close_time": "1600",
+     "day_of_week": "TUESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "0000",
+     "day_of_week": "TUESDAY",
+     "open_time": "1700"
+    },
+    {
+     "close_time": "1600",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "0000",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1700"
+    },
+    {
+     "close_time": "1600",
+     "day_of_week": "THURSDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "0000",
+     "day_of_week": "THURSDAY",
+     "open_time": "1700"
+    },
+    {
+     "close_time": "1600",
+     "day_of_week": "FRIDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "0200",
+     "day_of_week": "FRIDAY",
+     "open_time": "1700"
+    },
+    {
+     "close_time": "1600",
+     "day_of_week": "SATURDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "0200",
+     "day_of_week": "SATURDAY",
+     "open_time": "1700"
+    }
+   ],
+   "phone": "+852 3954 5644",
+   "website": "https://bit.ly/hearth_atum",
+   "price_level": null,
+   "rating": null,
+   "num_rating": null,
+   "offerings": [],
+   "checked_at": "2026-12-29",
+   "source_note": "Places 第三方資料，2026-12-29 查；評分唔係本站口碑"
+  },
+  {
+   "licence_no": "2294805233",
+   "name": "泰皇爺爺",
+   "place_id": "1589777556181866",
+   "places_name": "泰皇爺爺",
+   "categories": [
+    "Thai Restaurant"
+   ],
+   "hours": [
+    {
+     "close_time": "1600",
+     "day_of_week": "SUNDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "SUNDAY",
+     "open_time": "1800"
+    },
+    {
+     "close_time": "1600",
+     "day_of_week": "MONDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2230",
+     "day_of_week": "MONDAY",
+     "open_time": "1800"
+    },
+    {
+     "close_time": "1600",
+     "day_of_week": "TUESDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2230",
+     "day_of_week": "TUESDAY",
+     "open_time": "1800"
+    },
+    {
+     "close_time": "1600",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2230",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1800"
+    },
+    {
+     "close_time": "1600",
+     "day_of_week": "THURSDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2230",
+     "day_of_week": "THURSDAY",
+     "open_time": "1800"
+    },
+    {
+     "close_time": "1600",
+     "day_of_week": "FRIDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "FRIDAY",
+     "open_time": "1800"
+    },
+    {
+     "close_time": "1600",
+     "day_of_week": "SATURDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "SATURDAY",
+     "open_time": "1800"
+    }
+   ],
+   "phone": "+852 2668 8062",
+   "website": null,
+   "price_level": null,
+   "rating": null,
+   "num_rating": null,
+   "offerings": [
+    "泰式火鍋",
+    "咖喱蟹配蒜蓉包",
+    "滷水豬手飯",
+    "泰式燒雞飯",
+    "泰皇麵"
+   ],
+   "checked_at": "2026-12-29",
+   "source_note": "Places 第三方資料，2026-12-29 查；評分唔係本站口碑"
+  },
+  {
+   "licence_no": "2251809852",
+   "name": "菊月町",
+   "place_id": "769126127618352",
+   "places_name": "菊月町 Chutsuki Sushi",
+   "categories": [
+    "Sushi Restaurant",
+    "Japanese Restaurant",
+    "Restaurant",
+    "Asian Restaurant"
+   ],
+   "hours": [
+    {
+     "close_time": "1500",
+     "day_of_week": "MONDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2230",
+     "day_of_week": "MONDAY",
+     "open_time": "1830"
+    },
+    {
+     "close_time": "1500",
+     "day_of_week": "TUESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2230",
+     "day_of_week": "TUESDAY",
+     "open_time": "1830"
+    },
+    {
+     "close_time": "1500",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2230",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1830"
+    },
+    {
+     "close_time": "1500",
+     "day_of_week": "THURSDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2230",
+     "day_of_week": "THURSDAY",
+     "open_time": "1830"
+    },
+    {
+     "close_time": "1500",
+     "day_of_week": "FRIDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2230",
+     "day_of_week": "FRIDAY",
+     "open_time": "1830"
+    },
+    {
+     "close_time": "1500",
+     "day_of_week": "SATURDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2230",
+     "day_of_week": "SATURDAY",
+     "open_time": "1830"
+    }
+   ],
+   "phone": "+852 6588 5354",
+   "website": null,
+   "price_level": 2,
+   "rating": 4.9464285714286,
+   "num_rating": 56,
+   "offerings": [
+    "海膽",
+    "大拖羅",
+    "中拖羅",
+    "鐵板燒",
+    "茶碗蒸し"
+   ],
+   "checked_at": "2026-12-29",
+   "source_note": "Places 第三方資料，2026-12-29 查；評分唔係本站口碑"
+  },
+  {
+   "licence_no": "2251809940",
+   "name": "滬玥茗居",
+   "place_id": "1528595104975468",
+   "places_name": "滬玥茗居 HuYue Shanghai",
+   "categories": [
+    "Shanghainese Restaurant",
+    "Chinese Restaurant",
+    "Restaurant"
+   ],
+   "hours": [
+    {
+     "close_time": "1530",
+     "day_of_week": "SUNDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "SUNDAY",
+     "open_time": "1730"
+    },
+    {
+     "close_time": "1530",
+     "day_of_week": "MONDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "MONDAY",
+     "open_time": "1730"
+    },
+    {
+     "close_time": "1530",
+     "day_of_week": "TUESDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "TUESDAY",
+     "open_time": "1730"
+    },
+    {
+     "close_time": "1530",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1730"
+    },
+    {
+     "close_time": "1530",
+     "day_of_week": "THURSDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "THURSDAY",
+     "open_time": "1730"
+    },
+    {
+     "close_time": "1530",
+     "day_of_week": "FRIDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "FRIDAY",
+     "open_time": "1730"
+    },
+    {
+     "close_time": "1530",
+     "day_of_week": "SATURDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "SATURDAY",
+     "open_time": "1730"
+    }
+   ],
+   "phone": "+852 2891 6188",
+   "website": null,
+   "price_level": 2,
+   "rating": null,
+   "num_rating": null,
+   "offerings": [
+    "蟹粉小籠包",
+    "花膠",
+    "鮑魚",
+    "北京烤鴨",
+    "酸菜魚"
+   ],
+   "checked_at": "2026-12-29",
+   "source_note": "Places 第三方資料，2026-12-29 查；評分唔係本站口碑"
+  },
+  {
+   "licence_no": "2292804838",
+   "name": "牛大爺",
+   "place_id": "658149909000313",
+   "places_name": "牛大爺清湯腩火鍋放題",
+   "categories": [
+    "Hot Pot Restaurant",
+    "Asian Restaurant",
+    "Chinese Restaurant",
+    "Restaurant"
+   ],
+   "hours": [
+    {
+     "close_time": "2300",
+     "day_of_week": "SUNDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "MONDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "TUESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "THURSDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "FRIDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "SATURDAY",
+     "open_time": "1200"
+    }
+   ],
+   "phone": "+852 2322 6868",
+   "website": "https://www.facebook.com/share/r/1D6h88JMqt/?mibextid=wwXIfr",
+   "price_level": null,
+   "rating": null,
+   "num_rating": null,
+   "offerings": [
+    "清湯腩",
+    "吊龍",
+    "蝦滑",
+    "牛雜",
+    "肥牛"
+   ],
+   "checked_at": "2026-12-29",
+   "source_note": "Places 第三方資料，2026-12-29 查；評分唔係本站口碑"
+  },
+  {
+   "licence_no": "2263803912",
+   "name": "輝記小菜館",
+   "place_id": "1692326291701422",
+   "places_name": "輝記小菜館",
+   "categories": [
+    "Chinese Restaurant"
+   ],
+   "hours": [
+    {
+     "close_time": "2230",
+     "day_of_week": "SUNDAY",
+     "open_time": "0700"
+    },
+    {
+     "close_time": "2230",
+     "day_of_week": "MONDAY",
+     "open_time": "0700"
+    },
+    {
+     "close_time": "2230",
+     "day_of_week": "TUESDAY",
+     "open_time": "0700"
+    },
+    {
+     "close_time": "2230",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "0700"
+    },
+    {
+     "close_time": "2230",
+     "day_of_week": "THURSDAY",
+     "open_time": "0700"
+    },
+    {
+     "close_time": "2230",
+     "day_of_week": "FRIDAY",
+     "open_time": "0700"
+    },
+    {
+     "close_time": "2230",
+     "day_of_week": "SATURDAY",
+     "open_time": "0700"
+    }
+   ],
+   "phone": "+852 2366 8233",
+   "website": "http://www.facebook.com/pairpairfull328",
+   "price_level": null,
+   "rating": null,
+   "num_rating": null,
+   "offerings": [],
+   "checked_at": "2026-12-29",
+   "source_note": "Places 第三方資料，2026-12-29 查；評分唔係本站口碑"
+  },
+  {
+   "licence_no": "2292808353",
+   "name": "一鍋堂",
+   "place_id": "515518417045387",
+   "places_name": "E Pot",
+   "categories": [
+    "Hot Pot Restaurant",
+    "Restaurant",
+    "Chinese Restaurant"
+   ],
+   "hours": [
+    {
+     "close_time": "0100",
+     "day_of_week": "SUNDAY",
+     "open_time": "1100"
+    },
+    {
+     "close_time": "0100",
+     "day_of_week": "MONDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "0100",
+     "day_of_week": "TUESDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "0100",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "0100",
+     "day_of_week": "THURSDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "0100",
+     "day_of_week": "FRIDAY",
+     "open_time": "1100"
+    },
+    {
+     "close_time": "0100",
+     "day_of_week": "SATURDAY",
+     "open_time": "1100"
+    }
+   ],
+   "phone": "+852 2408 3771",
+   "website": "http://www.epot.com.hk/",
+   "price_level": 2,
+   "rating": null,
+   "num_rating": null,
+   "offerings": [],
+   "checked_at": "2026-12-29",
+   "source_note": "Places 第三方資料，2026-12-29 查；評分唔係本站口碑"
+  },
+  {
+   "licence_no": "3151801607",
+   "name": "Coffee Art",
+   "place_id": "1123399308246670",
+   "places_name": "Coffee Art",
+   "categories": [
+    "Cafe",
+    "Coffee Shop"
+   ],
+   "hours": [
+    {
+     "close_time": "2100",
+     "day_of_week": "SUNDAY",
+     "open_time": "1145"
+    },
+    {
+     "close_time": "2030",
+     "day_of_week": "MONDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2030",
+     "day_of_week": "TUESDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "THURSDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "FRIDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "SATURDAY",
+     "open_time": "1130"
+    }
+   ],
+   "phone": "+852 5403 7883",
+   "website": "https://www.facebook.com/coffeeart.kt",
+   "price_level": 2,
+   "rating": 4.5416666666667,
+   "num_rating": 48,
+   "offerings": [
+    "Pistachio cappuccino",
+    "Baileys latte",
+    "Honey latte",
+    "Matcha latte",
+    "Mocha"
+   ],
+   "checked_at": "2026-12-29",
+   "source_note": "Places 第三方資料，2026-12-29 查；評分唔係本站口碑"
+  },
+  {
+   "licence_no": "2294800797",
+   "name": "師傅仔",
+   "place_id": "458997039405727",
+   "places_name": "The Chef",
+   "categories": [
+    "Cafe",
+    "Restaurant",
+    "Asian Restaurant"
+   ],
+   "hours": [
+    {
+     "close_time": "2215",
+     "day_of_week": "SUNDAY",
+     "open_time": "0700"
+    },
+    {
+     "close_time": "2215",
+     "day_of_week": "MONDAY",
+     "open_time": "0700"
+    },
+    {
+     "close_time": "2215",
+     "day_of_week": "TUESDAY",
+     "open_time": "0700"
+    },
+    {
+     "close_time": "2215",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "0700"
+    },
+    {
+     "close_time": "2215",
+     "day_of_week": "THURSDAY",
+     "open_time": "0700"
+    },
+    {
+     "close_time": "2215",
+     "day_of_week": "FRIDAY",
+     "open_time": "0700"
+    },
+    {
+     "close_time": "2215",
+     "day_of_week": "SATURDAY",
+     "open_time": "0700"
+    }
+   ],
+   "phone": "+852 2466 8860",
+   "website": "https://www.facebook.com/TheChefYL/",
+   "price_level": null,
+   "rating": null,
+   "num_rating": null,
+   "offerings": [],
+   "checked_at": "2026-12-29",
+   "source_note": "Places 第三方資料，2026-12-29 查；評分唔係本站口碑"
+  },
+  {
+   "licence_no": "2298803721",
+   "name": "EASE CAFE & DINER",
+   "place_id": "2100264927229085",
+   "places_name": "Ease Cafe & Diner",
+   "categories": [
+    "Coffee Shop"
+   ],
+   "hours": [
+    {
+     "close_time": "2200",
+     "day_of_week": "SUNDAY",
+     "open_time": "0800"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "MONDAY",
+     "open_time": "1100"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "TUESDAY",
+     "open_time": "1100"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1100"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "THURSDAY",
+     "open_time": "1100"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "FRIDAY",
+     "open_time": "1100"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "SATURDAY",
+     "open_time": "0800"
+    }
+   ],
+   "phone": "+852 2350 1918",
+   "website": null,
+   "price_level": null,
+   "rating": null,
+   "num_rating": null,
+   "offerings": [],
+   "checked_at": "2026-12-29",
+   "source_note": "Places 第三方資料，2026-12-29 查；評分唔係本站口碑"
+  },
+  {
+   "licence_no": "3198802267",
+   "name": "三才魚旦粉麵",
+   "place_id": "1401863258406046",
+   "places_name": "Sanchoi Noodle",
+   "categories": [
+    "Noodle House"
+   ],
+   "hours": [
+    {
+     "close_time": "2330",
+     "day_of_week": "SUNDAY",
+     "open_time": "1000"
+    },
+    {
+     "close_time": "2330",
+     "day_of_week": "MONDAY",
+     "open_time": "1000"
+    },
+    {
+     "close_time": "2330",
+     "day_of_week": "TUESDAY",
+     "open_time": "1000"
+    },
+    {
+     "close_time": "2330",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1000"
+    },
+    {
+     "close_time": "2330",
+     "day_of_week": "THURSDAY",
+     "open_time": "1000"
+    },
+    {
+     "close_time": "2330",
+     "day_of_week": "FRIDAY",
+     "open_time": "1000"
+    },
+    {
+     "close_time": "2330",
+     "day_of_week": "SATURDAY",
+     "open_time": "1000"
+    }
+   ],
+   "phone": "+852 2276 0100",
+   "website": null,
+   "price_level": null,
+   "rating": null,
+   "num_rating": null,
+   "offerings": [],
+   "checked_at": "2026-12-29",
+   "source_note": "Places 第三方資料，2026-12-29 查；評分唔係本站口碑"
+  },
+  {
+   "licence_no": "2298802959",
+   "name": "BEANS The Backyard",
+   "place_id": "1321232872144297",
+   "places_name": "BEANS The Backyard",
+   "categories": [
+    "Cafe",
+    "Bakery",
+    "Food & Drink"
+   ],
+   "hours": [
+    {
+     "close_time": "2200",
+     "day_of_week": "SUNDAY",
+     "open_time": "0800"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "MONDAY",
+     "open_time": "0800"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "TUESDAY",
+     "open_time": "0800"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "0800"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "THURSDAY",
+     "open_time": "0800"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "FRIDAY",
+     "open_time": "0800"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "SATURDAY",
+     "open_time": "0800"
+    }
+   ],
+   "phone": "+852 2777 7009",
+   "website": "http://www.beansgroup.hk/",
+   "price_level": 2,
+   "rating": 3.5625,
+   "num_rating": 16,
+   "offerings": [
+    "麻糬葡撻",
+    "西京燒銀鱈魚",
+    "黑松露軟殼蟹意大利粉",
+    "西冷牛扒菠蘿包漢堡配薯蓉",
+    "牛肉漢堡"
+   ],
+   "checked_at": "2026-12-29",
+   "source_note": "Places 第三方資料，2026-12-29 查；評分唔係本站口碑"
+  },
+  {
+   "licence_no": "2298805888",
+   "name": "THE HUNTER",
+   "place_id": "1475664086208251",
+   "places_name": "The Hunter",
+   "categories": [
+    "Mediterranean Restaurant",
+    "Restaurant",
+    "Seafood Restaurant"
+   ],
+   "hours": [
+    {
+     "close_time": "2200",
+     "day_of_week": "SUNDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "MONDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "TUESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "THURSDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "FRIDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "SATURDAY",
+     "open_time": "1200"
+    }
+   ],
+   "phone": "+852 2330 0204",
+   "website": "https://www.instagram.com/thehunterhk",
+   "price_level": 2,
+   "rating": null,
+   "num_rating": null,
+   "offerings": [
+    "熟成肋眼牛排",
+    "吞拿魚他他",
+    "龍蝦濃湯",
+    "Casarecce pasta",
+    "烤八爪魚"
+   ],
+   "checked_at": "2026-12-29",
+   "source_note": "Places 第三方資料，2026-12-29 查；評分唔係本站口碑"
+  },
+  {
+   "licence_no": "2291803652",
+   "name": "SEASON CAFE",
+   "place_id": "1141328197022312",
+   "places_name": "Season Cafe",
+   "categories": [
+    "Cafe",
+    "Coffee Shop"
+   ],
+   "hours": [],
+   "phone": null,
+   "website": null,
+   "price_level": null,
+   "rating": null,
+   "num_rating": null,
+   "offerings": [],
+   "checked_at": "2026-12-29",
+   "source_note": "Places 第三方資料，2026-12-29 查；評分唔係本站口碑"
+  },
+  {
+   "licence_no": "3194803280",
+   "name": "一糖",
+   "place_id": "2004869649915437",
+   "places_name": "Idou Dessert",
+   "categories": [
+    "Dessert Shop",
+    "Asian Restaurant",
+    "Cafe"
+   ],
+   "hours": [
+    {
+     "close_time": "0030",
+     "day_of_week": "SUNDAY",
+     "open_time": "1600"
+    },
+    {
+     "close_time": "0030",
+     "day_of_week": "MONDAY",
+     "open_time": "1600"
+    },
+    {
+     "close_time": "0030",
+     "day_of_week": "TUESDAY",
+     "open_time": "1600"
+    },
+    {
+     "close_time": "0030",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1600"
+    },
+    {
+     "close_time": "0030",
+     "day_of_week": "THURSDAY",
+     "open_time": "1600"
+    },
+    {
+     "close_time": "0030",
+     "day_of_week": "FRIDAY",
+     "open_time": "1600"
+    },
+    {
+     "close_time": "0030",
+     "day_of_week": "SATURDAY",
+     "open_time": "1600"
+    }
+   ],
+   "phone": "+852 2488 6002",
+   "website": "https://www.facebook.com/idoudessert/",
+   "price_level": 2,
+   "rating": null,
+   "num_rating": null,
+   "offerings": [
+    "雪糕",
+    "窩夫",
+    "焦糖布丁",
+    "芭菲",
+    "雪花冰"
+   ],
+   "checked_at": "2026-12-29",
+   "source_note": "Places 第三方資料，2026-12-29 查；評分唔係本站口碑"
+  }
+ ],
+ "unmatched": [
+  {
+   "licence_no": "2263809576",
+   "name": "番茄師兄"
+  },
+  {
+   "licence_no": "3818820734",
+   "name": "潮粵樓"
+  },
+  {
+   "licence_no": "2298806605",
+   "name": "M SQUARE"
+  },
+  {
+   "licence_no": "2262810607",
+   "name": "小田拉麵"
+  },
+  {
+   "licence_no": "3912811896",
+   "name": "Sunlit Mood Coffee"
+  },
+  {
+   "licence_no": "2212820162",
+   "name": "王府潮汕牛肉火鍋"
+  },
+  {
+   "licence_no": "2298806100",
+   "name": "小野人"
+  },
+  {
+   "licence_no": "3898807959",
+   "name": "肉肉大米"
+  },
+  {
+   "licence_no": "2291804132",
+   "name": "迷你毛"
+  },
+  {
+   "licence_no": "3853805877",
+   "name": "海港酒家"
+  },
+  {
+   "licence_no": "2298806775",
+   "name": "四寶食堂"
+  },
+  {
+   "licence_no": "2211126823",
+   "name": "芯韻小廚"
+  },
+  {
+   "licence_no": "3192803310",
+   "name": "THE SHACK"
+  }
+ ]
+}
