@@ -2154,6 +2154,657 @@
       "licence_no": "3192803310",
       "name": "THE SHACK",
       "updated_at": "2026-12-28"
+    },
+    {
+      "categories": [
+        {
+          "evidence_urls": [
+            "https://www.threads.com/@kennis.ng.k/post/DhLp9y2mC4I"
+          ],
+          "label": "潮州菜",
+          "mentions": 1,
+          "promo_note": "自家宣傳/廣告帖來源，唔可以單獨確認分類",
+          "source": "post"
+        }
+      ],
+      "dishes": [],
+      "licence_no": "2252183643",
+      "name": "潮薈館",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "categories": [
+        {
+          "evidence_urls": [
+            "https://www.threads.com/@inmyfatbelly/post/DhK5glJoybo"
+          ],
+          "label": "泰國菜",
+          "mentions": 1,
+          "source": "author"
+        }
+      ],
+      "dishes": [
+        {
+          "evidence_urls": [
+            "https://www.threads.com/@inmyfatbelly/post/DhK5glJoybo"
+          ],
+          "mentions": 1,
+          "name": "泰式兩餸飯",
+          "source": "author"
+        }
+      ],
+      "licence_no": "2252805422",
+      "name": "泰風情正宗泰國菜館",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "categories": [
+        {
+          "evidence_urls": [
+            "https://www.threads.com/@nagi_1986_0804/post/DhDXnpDmPKL"
+          ],
+          "label": "cafe／咖啡",
+          "mentions": 1,
+          "source": "author"
+        }
+      ],
+      "dishes": [
+        {
+          "evidence_urls": [
+            "https://www.threads.com/@nagi_1986_0804/post/DhDXnpDmPKL"
+          ],
+          "mentions": 1,
+          "name": "Coconut Espresso Dirty",
+          "source": "author"
+        }
+      ],
+      "licence_no": "2252808218",
+      "name": "南角",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "categories": [
+        {
+          "evidence_urls": [
+            "https://www.threads.com/@tony20035555/post/Dg4ukTjE9ab"
+          ],
+          "label": "粵菜／中菜",
+          "mentions": 1,
+          "source": "author"
+        }
+      ],
+      "dishes": [],
+      "licence_no": "2252808023",
+      "name": "大池記大排檔",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "categories": [
+        {
+          "evidence_urls": [
+            "https://www.threads.com/@eat_withsamantha/post/DhFu84hEvce"
+          ],
+          "label": "甜品",
+          "mentions": 1,
+          "source": "author"
+        },
+        {
+          "evidence_urls": [
+            "https://www.threads.com/@eat_withsamantha/post/DhFu84hEvce"
+          ],
+          "label": "甜品",
+          "mentions": 3,
+          "source": "comment"
+        },
+        {
+          "confidence": "中",
+          "evidence_urls": [
+            "https://www.facebook.com/tmkdessert/"
+          ],
+          "label": "甜品",
+          "mentions": 1,
+          "note": "官方FB專頁自述廣府甜品老字號、馳名生磨杏仁茶；地址福佬村道47號吻合",
+          "source": "official",
+          "verified_at": "2026-12-29"
+        }
+      ],
+      "dishes": [
+        {
+          "evidence_urls": [
+            "https://www.threads.com/@eat_withsamantha/post/DhFu84hEvce"
+          ],
+          "mentions": 1,
+          "name": "芒果西米露小丸子",
+          "source": "author"
+        },
+        {
+          "evidence_urls": [
+            "https://www.threads.com/@eat_withsamantha/post/DhFu84hEvce"
+          ],
+          "mentions": 1,
+          "name": "黑芝麻布甸",
+          "source": "author"
+        },
+        {
+          "evidence_urls": [
+            "https://www.threads.com/@eat_withsamantha/post/DhFu84hEvce"
+          ],
+          "mentions": 3,
+          "name": "黑芝麻布甸",
+          "source": "comment"
+        },
+        {
+          "evidence_urls": [
+            "https://www.threads.com/@eat_withsamantha/post/DhFu84hEvce"
+          ],
+          "mentions": 1,
+          "name": "蛋白杏仁茶",
+          "source": "comment"
+        },
+        {
+          "evidence_urls": [
+            "https://www.threads.com/@eat_withsamantha/post/DhFu84hEvce"
+          ],
+          "mentions": 1,
+          "name": "蓮子蛋茶",
+          "source": "comment"
+        },
+        {
+          "evidence_urls": [
+            "https://www.threads.com/@eat_withsamantha/post/DhFu84hEvce"
+          ],
+          "mentions": 1,
+          "name": "芝麻糊",
+          "source": "comment"
+        },
+        {
+          "evidence_urls": [
+            "https://www.facebook.com/tmkdessert/"
+          ],
+          "mentions": 1,
+          "name": "生磨杏仁茶",
+          "source": "official",
+          "verified_at": "2026-12-29"
+        }
+      ],
+      "licence_no": "2252161034",
+      "name": "地茂館甜品",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "categories": [
+        {
+          "evidence_urls": [
+            "https://www.threads.com/@gi_gi_diary/post/DgmqaTtEoLz"
+          ],
+          "label": "日本菜",
+          "mentions": 1,
+          "source": "author"
+        },
+        {
+          "evidence_urls": [
+            "https://www.threads.com/@gi_gi_diary/post/DgmqaTtEoLz"
+          ],
+          "label": "cafe／咖啡",
+          "mentions": 1,
+          "source": "author"
+        }
+      ],
+      "dishes": [],
+      "licence_no": "3118812626",
+      "name": "何食今日",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "categories": [
+        {
+          "evidence_urls": [
+            "https://www.threads.com/@faychu_cafe/post/DhS6wjZDmJ-"
+          ],
+          "label": "cafe／咖啡",
+          "mentions": 1,
+          "promo_note": "自家宣傳/廣告帖來源，唔可以單獨確認分類",
+          "source": "post"
+        },
+        {
+          "evidence_urls": [
+            "https://www.threads.com/@faychu_cafe/post/DhS6wjZDmJ-"
+          ],
+          "label": "甜品",
+          "mentions": 1,
+          "promo_note": "自家宣傳/廣告帖來源，唔可以單獨確認分類",
+          "source": "post"
+        }
+      ],
+      "dishes": [
+        {
+          "evidence_urls": [
+            "https://www.threads.com/@faychu_cafe/post/DhS6wjZDmJ-"
+          ],
+          "mentions": 1,
+          "name": "Apple Crumble",
+          "promo_note": "自家宣傳/廣告帖來源，唔可以單獨確認分類",
+          "source": "post"
+        }
+      ],
+      "licence_no": "3118807125",
+      "name": "飛豬咖啡",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "categories": [
+        {
+          "evidence_urls": [
+            "https://www.instagram.com/p/DhK411kkba4/"
+          ],
+          "label": "cafe／咖啡",
+          "mentions": 1,
+          "source": "author"
+        }
+      ],
+      "dishes": [
+        {
+          "evidence_urls": [
+            "https://www.instagram.com/p/DhK411kkba4/"
+          ],
+          "mentions": 1,
+          "name": "胭脂扣配酸種麵包",
+          "source": "comment"
+        }
+      ],
+      "licence_no": "2218816152",
+      "name": "TGIF",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "categories": [
+        {
+          "evidence_urls": [
+            "https://www.instagram.com/p/DhAWIkhkrOg/"
+          ],
+          "label": "cafe／咖啡",
+          "mentions": 1,
+          "source": "author"
+        }
+      ],
+      "dishes": [],
+      "licence_no": "3118807967",
+      "name": "COCO ESPRESSO",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "categories": [
+        {
+          "evidence_urls": [
+            "https://www.instagram.com/p/DhVXkxMk2nb/"
+          ],
+          "label": "西餐",
+          "mentions": 1,
+          "source": "author"
+        }
+      ],
+      "dishes": [
+        {
+          "evidence_urls": [
+            "https://www.instagram.com/p/DhVXkxMk2nb/"
+          ],
+          "mentions": 1,
+          "name": "lobster tartlet",
+          "source": "author"
+        }
+      ],
+      "licence_no": "3118812510",
+      "name": "Rizzy",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "categories": [
+        {
+          "evidence_urls": [
+            "https://www.instagram.com/p/DhCYLpAk3_C/"
+          ],
+          "label": "川菜／麻辣",
+          "mentions": 5,
+          "source": "author"
+        }
+      ],
+      "dishes": [
+        {
+          "evidence_urls": [
+            "https://www.instagram.com/p/DhCYLpAk3_C/"
+          ],
+          "mentions": 4,
+          "name": "酸菜魚",
+          "source": "author"
+        },
+        {
+          "evidence_urls": [
+            "https://www.instagram.com/p/DhCYLpAk3_C/"
+          ],
+          "mentions": 1,
+          "name": "酸菜魚",
+          "source": "comment"
+        }
+      ],
+      "licence_no": "2252803408",
+      "name": "有口福",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "categories": [
+        {
+          "evidence_urls": [
+            "https://www.instagram.com/p/DghiVUvmkSK/"
+          ],
+          "label": "西餐",
+          "mentions": 1,
+          "source": "author"
+        }
+      ],
+      "dishes": [
+        {
+          "evidence_urls": [
+            "https://www.instagram.com/p/DghiVUvmkSK/"
+          ],
+          "mentions": 1,
+          "name": "德國脆豬手",
+          "source": "author"
+        },
+        {
+          "evidence_urls": [
+            "https://www.instagram.com/p/DghiVUvmkSK/"
+          ],
+          "mentions": 5,
+          "name": "鹹豬手",
+          "source": "comment"
+        }
+      ],
+      "licence_no": "2251805841",
+      "name": "SUPERNORMAL",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "categories": [
+        {
+          "evidence_urls": [
+            "https://www.instagram.com/p/DhQGIg0nwrr/"
+          ],
+          "label": "燒肉",
+          "mentions": 1,
+          "source": "author"
+        },
+        {
+          "evidence_urls": [
+            "https://www.instagram.com/p/DhQGIg0nwrr/"
+          ],
+          "label": "燒肉",
+          "mentions": 1,
+          "promo_note": "自家宣傳/廣告帖來源，唔可以單獨確認分類",
+          "source": "post"
+        }
+      ],
+      "dishes": [],
+      "licence_no": "2293808040",
+      "name": "燒肉時刻",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "categories": [
+        {
+          "evidence_urls": [
+            "https://www.instagram.com/reel/Dhcs9Fsuwys/"
+          ],
+          "label": "串燒／燒烤",
+          "mentions": 1,
+          "promo_note": "自家宣傳/廣告帖來源，唔可以單獨確認分類",
+          "source": "post"
+        }
+      ],
+      "dishes": [],
+      "licence_no": "2293804738",
+      "name": "留民料理",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "categories": [
+        {
+          "evidence_urls": [
+            "https://www.instagram.com/p/DhRtUFYAPXH/"
+          ],
+          "label": "火鍋",
+          "mentions": 1,
+          "source": "author"
+        },
+        {
+          "evidence_urls": [
+            "https://www.instagram.com/p/DhRtUFYAPXH/"
+          ],
+          "label": "台灣菜",
+          "mentions": 1,
+          "source": "author"
+        }
+      ],
+      "dishes": [],
+      "licence_no": "2293807029",
+      "name": "一鼎台式火鍋",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "categories": [
+        {
+          "evidence_urls": [
+            "https://www.instagram.com/reel/DhZxbhwBICW/"
+          ],
+          "label": "拉麵",
+          "mentions": 3,
+          "source": "author"
+        }
+      ],
+      "dishes": [
+        {
+          "evidence_urls": [
+            "https://www.instagram.com/reel/DhZxbhwBICW/"
+          ],
+          "mentions": 1,
+          "name": "豚骨濃湯拉麵",
+          "source": "author"
+        },
+        {
+          "evidence_urls": [
+            "https://www.instagram.com/reel/DhZxbhwBICW/"
+          ],
+          "mentions": 1,
+          "name": "蜆湯拉麵",
+          "source": "author"
+        }
+      ],
+      "licence_no": "3195801272",
+      "name": "和拉麵",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "categories": [
+        {
+          "evidence_urls": [
+            "https://www.instagram.com/p/DhB55TGTgF0/"
+          ],
+          "label": "cafe／咖啡",
+          "mentions": 1,
+          "promo_note": "自家宣傳/廣告帖來源，唔可以單獨確認分類",
+          "source": "post"
+        },
+        {
+          "evidence_urls": [
+            "https://www.instagram.com/p/DhB55TGTgF0/"
+          ],
+          "label": "日本菜",
+          "mentions": 1,
+          "promo_note": "自家宣傳/廣告帖來源，唔可以單獨確認分類",
+          "source": "post"
+        }
+      ],
+      "dishes": [
+        {
+          "evidence_urls": [
+            "https://www.instagram.com/p/DhB55TGTgF0/"
+          ],
+          "mentions": 1,
+          "name": "日式咖喱雞髀飯",
+          "promo_note": "自家宣傳/廣告帖來源，唔可以單獨確認分類",
+          "source": "post"
+        }
+      ],
+      "licence_no": "3197800723",
+      "name": "屋子咖啡",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "categories": [
+        {
+          "evidence_urls": [
+            "https://www.facebook.com/sinmamaftm/posts/pfbid026GUAY8mKdznk6tNbWmmffLrWSU4Fy22YKQbrWv38BJZmDjtwKK9TdiPnsh3hhjZtl"
+          ],
+          "label": "甜品",
+          "mentions": 1,
+          "source": "author"
+        },
+        {
+          "evidence_urls": [
+            "https://www.facebook.com/sinmamaftm/posts/pfbid026GUAY8mKdznk6tNbWmmffLrWSU4Fy22YKQbrWv38BJZmDjtwKK9TdiPnsh3hhjZtl"
+          ],
+          "label": "cafe／咖啡",
+          "mentions": 1,
+          "source": "author"
+        }
+      ],
+      "dishes": [],
+      "licence_no": "3118811942",
+      "name": "THE ICE CREAM & COOKIE CO",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "categories": [
+        {
+          "evidence_urls": [
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid02U2wD9ZfQYvu8tRVPTAvpq6QH5BqLPZT4eCtgzTa5wmVJUHerhmpiCtzejsc5RJ8Wl&id=100077113105774"
+          ],
+          "label": "土耳其／中東菜",
+          "mentions": 1,
+          "source": "author"
+        }
+      ],
+      "dishes": [
+        {
+          "evidence_urls": [
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid02U2wD9ZfQYvu8tRVPTAvpq6QH5BqLPZT4eCtgzTa5wmVJUHerhmpiCtzejsc5RJ8Wl&id=100077113105774"
+          ],
+          "mentions": 1,
+          "name": "鷹嘴豆泥配扁餅",
+          "source": "author"
+        }
+      ],
+      "licence_no": "2218815821",
+      "name": "FRANCIS WEST",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "categories": [
+        {
+          "evidence_urls": [
+            "https://www.facebook.com/ufoodfans/posts/pfbid025ioBDeyNtg2vbQGicQN8DbMo4tm5xBogRhTsBHiQ7i46UVSQXr99Rp7TApupaEjbl"
+          ],
+          "label": "法國菜",
+          "mentions": 1,
+          "promo_note": "自家宣傳/廣告帖來源，唔可以單獨確認分類",
+          "source": "post"
+        }
+      ],
+      "dishes": [],
+      "licence_no": "2218819540",
+      "name": "Babette Social Eatery",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "categories": [
+        {
+          "evidence_urls": [
+            "https://www.facebook.com/szeman.tang.92/posts/pfbid0Ccjk8sG9MrvLRdHgmhYoPByNVE19ihRXrR1kfxdV4eAGsE3GNvQ11na9gsdqVaaXl"
+          ],
+          "label": "西餐",
+          "mentions": 1,
+          "source": "author"
+        }
+      ],
+      "dishes": [
+        {
+          "evidence_urls": [
+            "https://www.facebook.com/szeman.tang.92/posts/pfbid0Ccjk8sG9MrvLRdHgmhYoPByNVE19ihRXrR1kfxdV4eAGsE3GNvQ11na9gsdqVaaXl"
+          ],
+          "mentions": 1,
+          "name": "松露意粉",
+          "source": "author"
+        }
+      ],
+      "licence_no": "2218819498",
+      "name": "Pecorino",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "categories": [
+        {
+          "evidence_urls": [
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid0aJHu8b2yXxqgscsuAuRxLuED51DTALmKipG1o9rRmUtsmuATSvzxb6cT1z8d2VdVl&id=100022161742714"
+          ],
+          "label": "茶餐廳",
+          "mentions": 1,
+          "source": "author"
+        }
+      ],
+      "dishes": [
+        {
+          "evidence_urls": [
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid0aJHu8b2yXxqgscsuAuRxLuED51DTALmKipG1o9rRmUtsmuATSvzxb6cT1z8d2VdVl&id=100022161742714"
+          ],
+          "mentions": 1,
+          "name": "芝士焗豬扒飯",
+          "source": "author"
+        },
+        {
+          "evidence_urls": [
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid0aJHu8b2yXxqgscsuAuRxLuED51DTALmKipG1o9rRmUtsmuATSvzxb6cT1z8d2VdVl&id=100022161742714"
+          ],
+          "mentions": 1,
+          "name": "沙嗲牛肉包",
+          "source": "author"
+        },
+        {
+          "evidence_urls": [
+            "https://www.facebook.com/permalink.php?story_fbid=pfbid0aJHu8b2yXxqgscsuAuRxLuED51DTALmKipG1o9rRmUtsmuATSvzxb6cT1z8d2VdVl&id=100022161742714"
+          ],
+          "mentions": 1,
+          "name": "奶茶",
+          "source": "author"
+        }
+      ],
+      "licence_no": "2252280795",
+      "name": "順興茶餐廳",
+      "updated_at": "2026-12-29"
+    },
+    {
+      "categories": [
+        {
+          "evidence_urls": [
+            "https://www.facebook.com/zhuang.xiao.bing.937794/posts/pfbid02Z4xzp9JTtUvALSXi1Z8x4AqJfGzq65JHxNtDTUxtKdeXyFUhFTGdJDwkWEe6a5pul"
+          ],
+          "label": "cafe／咖啡",
+          "mentions": 1,
+          "source": "author"
+        }
+      ],
+      "dishes": [],
+      "licence_no": "3852815640",
+      "name": "阿啡",
+      "updated_at": "2026-12-29"
     }
   ],
   "rules": {
@@ -2227,5 +2878,5 @@
     "法國菜"
   ],
   "taxonomy_note": "固定分類表，同網站店名估計字典（FOOD_RULES）對齊；唔自創無限標籤。新分類要先加落分類表同字典先可以用。",
-  "updated_at": "2026-12-28"
+  "updated_at": "2026-12-29"
 }
