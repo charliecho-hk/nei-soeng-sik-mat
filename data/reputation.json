@@ -1,1527 +1,1825 @@
 {
-  "entries": [
+ "entries": [
+  {
+   "author_dishes": [
     {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.threads.com/@thebigeatsister/post/Dgbg9euk8w2",
-          "name": "番茄沾麵"
-        },
-        {
-          "evidence_url": "https://www.threads.com/@thebigeatsister/post/Dgbg9euk8w2",
-          "name": "炸腐皮蝦卷"
-        }
-      ],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "2263809576",
-      "name": "番茄師兄",
-      "negative": 0,
-      "neutral": 0,
-      "note": "Threads 帖互動接近 0，未見留言量；author_dishes 係帖主介紹，唔係留言推薦。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-27"
+     "evidence_url": "https://www.threads.com/@thebigeatsister/post/Dgbg9euk8w2",
+     "name": "番茄沾麵"
     },
     {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.threads.com/@thebigeatsister/post/DhMzlpBE0mu",
-          "name": "蛋包飯"
-        },
-        {
-          "evidence_url": "https://www.threads.com/@thebigeatsister/post/DhMzlpBE0mu",
-          "name": "雞皮餃子"
-        }
-      ],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "2263809637",
-      "name": "米青蛋包飯公司",
-      "negative": 0,
-      "neutral": 0,
-      "note": "Threads 帖 1 like，未見留言量；author_dishes 係帖主介紹，唔係留言推薦。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-27"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 51,
-      "comments_total_known": 127,
-      "licence_no": "2212810611",
-      "name": "甘牌燒鵝",
-      "negative": 11,
-      "neutral": 2,
-      "note": "來源係明星新聞帖（IG 100毛＋FB 力報潮，哥連法路推介），留言偏差大，唔代表食客全量口碑。IG顯示115則唔登入讀到41則；FB帖顯示12則，經Charlie連接Facebook後讀到10則主留言。相關留言16則未夠20則門檻，顯示樣本不足。",
-      "positive": 3,
-      "posts_with_comments": 2,
-      "recommended_dishes": [],
-      "relevant_comments": 16,
-      "updated_at": "2026-12-27"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "3818820734",
-      "name": "潮粵樓",
-      "negative": 0,
-      "neutral": 0,
-      "note": "餐廳自家宣傳帖，0 留言；宣傳帖唔當食評，author_dishes 留空。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-27"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.facebook.com/bingying.chong/posts/pfbid0MyAynAkzuHk1DE3D8NdZSgNec8736MCepr2x8qodHsVC7qeBoabkk4HF3x1ahWmRl",
-          "name": "Smokey Baby Back Ribs"
-        },
-        {
-          "evidence_url": "https://www.facebook.com/bingying.chong/posts/pfbid0MyAynAkzuHk1DE3D8NdZSgNec8736MCepr2x8qodHsVC7qeBoabkk4HF3x1ahWmRl",
-          "name": "龍蝦海膽薄餅"
-        }
-      ],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "2298806605",
-      "name": "M SQUARE",
-      "negative": 0,
-      "neutral": 0,
-      "note": "FB 帖 0 留言；author_dishes 係帖主介紹，唔係留言推薦。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-27"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "2218815991",
-      "name": "PASTEAKO",
-      "negative": 0,
-      "neutral": 0,
-      "note": "宣傳帖（廣告與否未核實），0 留言；宣傳帖唔當食評，author_dishes 留空。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-27"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.instagram.com/reel/Dg_sfayz574/",
-          "name": "雞白湯拉麵"
-        }
-      ],
-      "comments_read": 21,
-      "comments_total_known": 21,
-      "licence_no": "2262810607",
-      "name": "小田拉麵",
-      "negative": 0,
-      "neutral": 1,
-      "note": "IG帖21則留言全讀：相關9則（好評8、中立1，排隊事實計中立）；未夠20則/2帖門檻。菜式留言提及：日本紅蟹白蝦湯拉麵4人（夠3人入頭三）、雞白湯2人（未夠）。",
-      "positive": 8,
-      "posts_with_comments": 1,
-      "recommended_dishes": [
-        {
-          "evidence_urls": [
-            "https://www.instagram.com/reel/Dg_sfayz574/"
-          ],
-          "mentions": 4,
-          "name": "日本紅蟹白蝦湯拉麵"
-        }
-      ],
-      "relevant_comments": 9,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.threads.com/@bycmedia.hk/post/DgXWyTbjd09",
-          "name": "麻辣米線"
-        }
-      ],
-      "comments_read": 4,
-      "comments_total_known": 4,
-      "licence_no": "2262817006",
-      "name": "金西南米線",
-      "negative": 4,
-      "neutral": 0,
-      "note": "Threads帖4則留言全讀，全部相關負評（難食/用餐時間催促）；未夠門檻。",
-      "positive": 0,
-      "posts_with_comments": 1,
-      "recommended_dishes": [],
-      "relevant_comments": 4,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "2212820700",
-      "name": "HOW to live well",
-      "negative": 0,
-      "neutral": 0,
-      "note": "帖未見留言量，未讀留言。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "2262816650",
-      "name": "丸目背脂煮干",
-      "negative": 0,
-      "neutral": 0,
-      "note": "餐廳自家宣傳帖，留言未讀；宣傳帖唔當食評。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "3163802324",
-      "name": "PRIMARY",
-      "negative": 0,
-      "neutral": 0,
-      "note": "帖未見留言量，未讀留言。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.instagram.com/p/Dg_TXREgV5D/",
-          "name": "燒餃子"
-        }
-      ],
-      "comments_read": 2,
-      "comments_total_known": 2,
-      "licence_no": "2263806391",
-      "name": "家後",
-      "negative": 0,
-      "neutral": 0,
-      "note": "IG帖2則留言係作者自述，剔走，相關0則。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.instagram.com/p/Dg2V7-Akgg9/",
-          "name": "腸粉"
-        }
-      ],
-      "comments_read": 2,
-      "comments_total_known": 2,
-      "licence_no": "2263246753",
-      "name": "合益泰小食",
-      "negative": 0,
-      "neutral": 0,
-      "note": "IG帖2則留言：相關好評1則（腸粉）；菜式腸粉1人提，未夠3人。",
-      "positive": 1,
-      "posts_with_comments": 1,
-      "recommended_dishes": [],
-      "relevant_comments": 1,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 3,
-      "comments_total_known": 7,
-      "licence_no": "3912811896",
-      "name": "Sunlit Mood Coffee",
-      "negative": 0,
-      "neutral": 0,
-      "note": "IG一帖3則留言全讀相關0則；另一帖4則未讀。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "2261821491",
-      "name": "火土燒肉",
-      "negative": 0,
-      "neutral": 0,
-      "note": "餐廳自家宣傳帖，留言未讀；宣傳帖唔當食評。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "2294805233",
-      "name": "泰皇爺爺",
-      "negative": 0,
-      "neutral": 0,
-      "note": "餐廳自家宣傳帖，留言未讀。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.instagram.com/reel/Dgrz47kpKi1/",
-          "name": "虎蝦鐵板燒套餐"
-        }
-      ],
-      "comments_read": 0,
-      "comments_total_known": 29,
-      "licence_no": "2251809852",
-      "name": "菊月町",
-      "negative": 0,
-      "neutral": 0,
-      "note": "IG帖顯示29則留言，連接器攞唔到帖ID，未讀，唔作數。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.instagram.com/p/Dg-IjZLk-DN/",
-          "name": "小籠包"
-        }
-      ],
-      "comments_read": 1,
-      "comments_total_known": 1,
-      "licence_no": "2251809940",
-      "name": "滬玥茗居",
-      "negative": 0,
-      "neutral": 0,
-      "note": "IG帖1則留言相關0則。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "2292804838",
-      "name": "牛大爺",
-      "negative": 0,
-      "neutral": 0,
-      "note": "餐廳自家宣傳帖，留言未讀。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "2263803912",
-      "name": "輝記小菜館",
-      "negative": 0,
-      "neutral": 0,
-      "note": "餐廳自家宣傳帖，留言未讀。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 2,
-      "comments_total_known": 2,
-      "licence_no": "2292808353",
-      "name": "一鍋堂",
-      "negative": 0,
-      "neutral": 0,
-      "note": "FB帖2則留言係生日祝福，相關0則。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "3151801607",
-      "name": "Coffee Art",
-      "negative": 0,
-      "neutral": 0,
-      "note": "帖未見留言量，未讀留言。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "2294800797",
-      "name": "師傅仔",
-      "negative": 0,
-      "neutral": 0,
-      "note": "餐廳自家宣傳帖，留言未讀。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.instagram.com/reel/Dgcf1wxyLEg/",
-          "name": "潮汕牛肉火鍋"
-        }
-      ],
-      "comments_read": 56,
-      "comments_total_known": 56,
-      "licence_no": "2212820162",
-      "name": "王府潮汕牛肉火鍋",
-      "negative": 0,
-      "neutral": 0,
-      "note": "IG帖56則留言全讀，剔走作者回覆28則及emoji/想試/提問後，相關好評15則；只來自1帖，未夠20則/2帖門檻。留言只提牛肉大路字眼，冇具體菜式夠3人。",
-      "positive": 15,
-      "posts_with_comments": 1,
-      "recommended_dishes": [],
-      "relevant_comments": 15,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "2218809318",
-      "name": "星月樓",
-      "negative": 0,
-      "neutral": 0,
-      "note": "2026-11-27 Threads舊帖（回掃2026-09-28至11-27），留言0則。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.threads.com/@kato.baby852/post/DgNDixFk5C0",
-          "name": "燒豬頸肉"
-        }
-      ],
-      "comments_read": 7,
-      "comments_total_known": 7,
-      "licence_no": "2297001726",
-      "name": "金曼谷泰國菜館",
-      "negative": 0,
-      "neutral": 0,
-      "note": "2026-11-26 Threads舊帖，宣傳味濃/疑似廣告（八折優惠）；留言多講九龍城泰菜價錢，偏差大。相關2則未夠門檻。",
-      "positive": 2,
-      "posts_with_comments": 1,
-      "recommended_dishes": [],
-      "relevant_comments": 2,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 1,
-      "comments_total_known": 2,
-      "licence_no": "2218810163",
-      "name": "陸羽茶室",
-      "negative": 0,
-      "neutral": 0,
-      "note": "2026-10-26 FB舊帖，讀1則留言與食物/價值無關。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "3118806557",
-      "name": "Brewed",
-      "negative": 0,
-      "neutral": 0,
-      "note": "2026-10-13 FB舊帖，留言0則。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "2218813223",
-      "name": "CHAS BY THE TIME",
-      "negative": 0,
-      "neutral": 0,
-      "note": "2026-10-23 FB自家活動宣傳帖，留言0則，唔當食評。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 3,
-      "comments_total_known": 3,
-      "licence_no": "2211809391",
-      "name": "台沐",
-      "negative": 0,
-      "neutral": 0,
-      "note": "舊帖2帖（IG 2026-10-07讀3則無關留言；FB 2026-11-20自家宣傳廣告0留言）。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.facebook.com/reel/1766079608030651/",
-          "name": "開心果日式梳乎厘班戟"
-        }
-      ],
-      "comments_read": 49,
-      "comments_total_known": 58,
-      "licence_no": "2252805194",
-      "name": "HEYSONUTS",
-      "negative": 0,
-      "neutral": 1,
-      "note": "舊帖3帖（IGx2+FBx1，FB自家/宣傳性質未確認），相關12則來自2帖，未夠20則門檻；菜式千層酥4人提、提拉米蘇3人提入頭三。",
-      "positive": 11,
-      "posts_with_comments": 2,
-      "recommended_dishes": [
-        {
-          "evidence_urls": [
-            "https://www.instagram.com/p/Df9_rpgD4MS/"
-          ],
-          "mentions": 4,
-          "name": "千層酥"
-        },
-        {
-          "evidence_urls": [
-            "https://www.instagram.com/p/Df9_rpgD4MS/"
-          ],
-          "mentions": 3,
-          "name": "提拉米蘇"
-        }
-      ],
-      "relevant_comments": 12,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.instagram.com/p/DfZ6ZO3FHIx/",
-          "name": "焗波士頓龍蝦"
-        }
-      ],
-      "comments_read": 1,
-      "comments_total_known": 2,
-      "licence_no": "2293805166",
-      "name": "The Platter",
-      "negative": 0,
-      "neutral": 0,
-      "note": "舊帖2帖（IG 2026-11-06、FB 2026-11-03自家宣傳），留言只問價錢，相關0則。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "3893808249",
-      "name": "回家湘",
-      "negative": 0,
-      "neutral": 0,
-      "note": "2026-10-07 FB品牌自家宣傳片，留言0則，唔當食評。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.instagram.com/p/De3Qo35E86M/",
-          "name": "Tiramisu French Toast"
-        }
-      ],
-      "comments_read": 7,
-      "comments_total_known": 7,
-      "licence_no": "3118804977",
-      "name": "KAFFEINE",
-      "negative": 0,
-      "neutral": 0,
-      "note": "舊帖IG 3帖，相關2則來自2帖，未夠門檻。",
-      "positive": 2,
-      "posts_with_comments": 2,
-      "recommended_dishes": [],
-      "relevant_comments": 2,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.instagram.com/reel/DgMG6EtJ3P2/",
-          "name": "Beef Wellington"
-        }
-      ],
-      "comments_read": 63,
-      "comments_total_known": 108,
-      "licence_no": "3118806821",
-      "name": "Aha CAFÉ & BISTRO",
-      "negative": 4,
-      "neutral": 1,
-      "note": "2026-11-26 IG宣傳性質帖，相關8則（好評7、負評1講服務差圖文不符），未夠門檻；留言有質疑宣傳，偏差要留意。 2026-12-29新增2帖宣傳性質帖（IG讀10則相關1則負評講座位迫；FB顯示65則讀20則相關3則：負評2講食唔飽/唔平/冇客，中立1計價），累計相關12則來自3帖，未夠20則門檻。",
-      "positive": 7,
-      "posts_with_comments": 3,
-      "recommended_dishes": [],
-      "relevant_comments": 12,
-      "updated_at": "2026-12-29"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.instagram.com/reel/DeEgIONSnpU/",
-          "name": "Blueberry Toast"
-        },
-        {
-          "evidence_url": "https://www.instagram.com/reel/DeEgIONSnpU/",
-          "name": "Cappuccino"
-        }
-      ],
-      "comments_read": 49,
-      "comments_total_known": 71,
-      "licence_no": "3918813690",
-      "name": "Psyche Mou",
-      "negative": 0,
-      "neutral": 0,
-      "note": "2026-10-04 IG帖顯示71則留言讀49則，幾乎全部講環境打卡，相關0則。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 16,
-      "comments_total_known": 16,
-      "licence_no": "2212823888",
-      "name": "PINTXOS",
-      "negative": 0,
-      "neutral": 1,
-      "note": "2026-11-23 IG舊帖，相關3則，未夠門檻。",
-      "positive": 2,
-      "posts_with_comments": 1,
-      "recommended_dishes": [],
-      "relevant_comments": 3,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 17,
-      "comments_total_known": 17,
-      "licence_no": "2212818518",
-      "name": "Crepe Delicious",
-      "negative": 0,
-      "neutral": 0,
-      "note": "2026-10-12 IG舊帖，相關6則好評，未夠門檻。",
-      "positive": 6,
-      "posts_with_comments": 1,
-      "recommended_dishes": [],
-      "relevant_comments": 6,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.instagram.com/p/DeacAQgk31W/",
-          "name": "炸雞撈麵"
-        }
-      ],
-      "comments_read": 19,
-      "comments_total_known": 19,
-      "licence_no": "3152802184",
-      "name": "譽麵坊",
-      "negative": 0,
-      "neutral": 1,
-      "note": "2026-10-13 IG舊帖，相關5則，未夠門檻。",
-      "positive": 4,
-      "posts_with_comments": 1,
-      "recommended_dishes": [],
-      "relevant_comments": 5,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "3152802096",
-      "name": "肥肥鮮餃子",
-      "negative": 0,
-      "neutral": 0,
-      "note": "2026-11-27 IG舊帖，留言0則。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "2263807163",
-      "name": "密密燒",
-      "negative": 0,
-      "neutral": 0,
-      "note": "2026-10-28 IG自家宣傳帖，留言0則，唔當食評。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.instagram.com/p/DeMe2mtCXB-/",
-          "name": "香煎安格斯肉眼扒"
-        }
-      ],
-      "comments_read": 13,
-      "comments_total_known": 13,
-      "licence_no": "3193802411",
-      "name": "OWENS",
-      "negative": 0,
-      "neutral": 0,
-      "note": "2026-10-07 IG舊帖（屯門分店），相關6則好評，未夠門檻。",
-      "positive": 6,
-      "posts_with_comments": 1,
-      "recommended_dishes": [],
-      "relevant_comments": 6,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.instagram.com/p/DefqzDnk0Oi/",
-          "name": "青醬意粉"
-        }
-      ],
-      "comments_read": 10,
-      "comments_total_known": 10,
-      "licence_no": "2293806965",
-      "name": "Delifrance",
-      "negative": 0,
-      "neutral": 0,
-      "note": "2026-10-15 IG舊帖（屯門分店），相關2則，未夠門檻。",
-      "positive": 2,
-      "posts_with_comments": 1,
-      "recommended_dishes": [],
-      "relevant_comments": 2,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.instagram.com/p/Dfl9xj0Etxe/",
-          "name": "迷迭香燴澳洲牛面頰"
-        }
-      ],
-      "comments_read": 3,
-      "comments_total_known": 3,
-      "licence_no": "2293803319",
-      "name": "B.O.T.H. EATERY",
-      "negative": 0,
-      "neutral": 0,
-      "note": "2026-11-11 IG舊帖，相關1則，未夠門檻。",
-      "positive": 1,
-      "posts_with_comments": 1,
-      "recommended_dishes": [],
-      "relevant_comments": 1,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.threads.com/@decem/post/DhURIDYkix9",
-          "name": "黑松露薯條"
-        },
-        {
-          "evidence_url": "https://www.threads.com/@decem/post/DhURIDYkix9",
-          "name": "澳洲黑安格斯谷飼西冷牛扒"
-        },
-        {
-          "evidence_url": "https://www.threads.com/@decem/post/DhURIDYkix9",
-          "name": "燒八爪魚青口忌廉海膽汁扁意粉"
-        },
-        {
-          "evidence_url": "https://www.threads.com/@decem/post/DhURIDYkix9",
-          "name": "意大利帕馬火腿芝麻菜薄餅"
-        }
-      ],
-      "comments_read": 1,
-      "comments_total_known": 1,
-      "licence_no": "2298803721",
-      "name": "EASE CAFE & DINER",
-      "negative": 0,
-      "neutral": 0,
-      "note": "Threads慶生帖1則留言係純emoji，剔走；相關0則，未夠門檻。author_dishes係帖主介紹。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.threads.com/@sanchoinoodle/post/Dgojh2okp1Q",
-          "name": "自家製魚旦"
-        },
-        {
-          "evidence_url": "https://www.threads.com/@sanchoinoodle/post/Dgojh2okp1Q",
-          "name": "自家製魚片"
-        },
-        {
-          "evidence_url": "https://www.threads.com/@sanchoinoodle/post/Dgojh2okp1Q",
-          "name": "炸魚皮"
-        }
-      ],
-      "comments_read": 17,
-      "comments_total_known": 18,
-      "licence_no": "3198802267",
-      "name": "三才魚旦粉麵",
-      "negative": 1,
-      "neutral": 1,
-      "note": "自家宣傳帖（Threads+FB同內容）；Threads讀17則（作者回覆/emoji/含糊剔走），相關7則：好評5、中立1、負評1（餃子有沙）；FB帖顯示1則留言連接器讀唔到。未夠20則/2帖門檻。留言菜式：魚蛋1人、牛腩河1人，未夠3人。",
-      "positive": 5,
-      "posts_with_comments": 1,
-      "recommended_dishes": [],
-      "relevant_comments": 7,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.threads.com/@cynpiano/post/DgpHmrhkgav",
-          "name": "Foil-Baked Clams with Vermicelli"
-        },
-        {
-          "evidence_url": "https://www.threads.com/@cynpiano/post/DgpHmrhkgav",
-          "name": "Black Truffle Mushroom Baked Rice"
-        },
-        {
-          "evidence_url": "https://www.threads.com/@cynpiano/post/DgpHmrhkgav",
-          "name": "Squid Skewers"
-        },
-        {
-          "evidence_url": "https://www.threads.com/@cynpiano/post/DgpHmrhkgav",
-          "name": "Stuffed Green Peppers with Cuttlefish Paste"
-        },
-        {
-          "evidence_url": "https://www.threads.com/@cynpiano/post/DgpHmrhkgav",
-          "name": "Genki Forest Fruit Tea"
-        }
-      ],
-      "comments_read": 1,
-      "comments_total_known": 1,
-      "licence_no": "2298806100",
-      "name": "小野人",
-      "negative": 0,
-      "neutral": 0,
-      "note": "Threads帖1則相關好評留言；未夠門檻。author_dishes係帖主介紹（英文原名）。",
-      "positive": 1,
-      "posts_with_comments": 1,
-      "recommended_dishes": [],
-      "relevant_comments": 1,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 1,
-      "comments_total_known": 1,
-      "licence_no": "2298802959",
-      "name": "BEANS The Backyard",
-      "negative": 0,
-      "neutral": 0,
-      "note": "IG帖1則留言係純emoji，剔走；相關0則，未夠門檻。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "3898807959",
-      "name": "肉肉大米",
-      "negative": 0,
-      "neutral": 0,
-      "note": "自家宣傳開幕帖，IG連接器讀到0則留言；未夠門檻。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "2298805888",
-      "name": "THE HUNTER",
-      "negative": 0,
-      "neutral": 0,
-      "note": "IG帖連接器讀到0則留言；未夠門檻。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 4,
-      "comments_total_known": 4,
-      "licence_no": "2291803652",
-      "name": "SEASON CAFE",
-      "negative": 0,
-      "neutral": 0,
-      "note": "IG帖4則留言全讀：相關3則全好評（1則純emoji剔走）；留言菜式鵝肝多士2人提，未夠3人入頭三。未夠20則/2帖門檻。",
-      "positive": 3,
-      "posts_with_comments": 1,
-      "recommended_dishes": [],
-      "relevant_comments": 3,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "2291804132",
-      "name": "迷你毛",
-      "negative": 0,
-      "neutral": 0,
-      "note": "自家宣傳帖，IG連接器讀到0則留言；未夠門檻。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 9,
-      "comments_total_known": 13,
-      "licence_no": "3853805877",
-      "name": "海港酒家",
-      "negative": 0,
-      "neutral": 0,
-      "note": "海港飲食集團開幕宣傳帖，帖內店名「海王漁港」竹園廣場2樓S229，牌照名海港酒家同舖位。FB顯示13則留言讀到9則主留言，多係訂枱/優惠查詢、恭賀、emoji，相關0則；未夠門檻。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0UeYcNcqi4qG6gpLvEDqHd2L7Y97tGLNVA4L88zGWayAXDQ3dn7QFrUDKFY7KBEmol&id=100084342700407",
-          "name": "東京醬油鰻魚炒飯"
-        },
-        {
-          "evidence_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0UeYcNcqi4qG6gpLvEDqHd2L7Y97tGLNVA4L88zGWayAXDQ3dn7QFrUDKFY7KBEmol&id=100084342700407",
-          "name": "魚香茄子伊麵"
-        },
-        {
-          "evidence_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0UeYcNcqi4qG6gpLvEDqHd2L7Y97tGLNVA4L88zGWayAXDQ3dn7QFrUDKFY7KBEmol&id=100084342700407",
-          "name": "鮮淮山魚肚蒸滑雞配十五穀糙飯"
-        },
-        {
-          "evidence_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0UeYcNcqi4qG6gpLvEDqHd2L7Y97tGLNVA4L88zGWayAXDQ3dn7QFrUDKFY7KBEmol&id=100084342700407",
-          "name": "芝士意式肉醬腸片鴨胸焗意粉"
-        }
-      ],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "2298806775",
-      "name": "四寶食堂",
-      "negative": 0,
-      "neutral": 0,
-      "note": "自家宣傳午餐餐單帖，FB顯示0則留言；未夠門檻。author_dishes係帖內餐單。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "2211126823",
-      "name": "芯韻小廚",
-      "negative": 0,
-      "neutral": 0,
-      "note": "自家宣傳下午茶餐單帖，FB顯示0則留言；未夠門檻。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "3194803280",
-      "name": "一糖",
-      "negative": 0,
-      "neutral": 0,
-      "note": "自家宣傳帖，FB顯示0則留言；未夠門檻。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.instagram.com/p/DgmzlpixluL/",
-          "name": "Meat-free brunch platter"
-        },
-        {
-          "evidence_url": "https://www.instagram.com/p/DgmzlpixluL/",
-          "name": "Linguine with Salami & Mushroom Bolognese"
-        },
-        {
-          "evidence_url": "https://www.instagram.com/p/DgmzlpixluL/",
-          "name": "Miso Butter White Wine Seafood Stew with Garlic Bread"
-        }
-      ],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "3192803310",
-      "name": "THE SHACK",
-      "negative": 0,
-      "neutral": 0,
-      "note": "自家宣傳帖，IG連接器讀到0則留言；未夠門檻。author_dishes係帖內餐單（英文原名）。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-28"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 1,
-      "comments_total_known": 1,
-      "licence_no": "2252183643",
-      "name": "潮薈館",
-      "negative": 0,
-      "neutral": 0,
-      "note": "Threads分享宣傳性質帖，1則留言係作者自己，相關0則；未夠門檻。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-29"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.threads.com/@inmyfatbelly/post/DhK5glJoybo",
-          "name": "泰式兩餸飯"
-        }
-      ],
-      "comments_read": 1,
-      "comments_total_known": 1,
-      "licence_no": "2252805422",
-      "name": "泰風情正宗泰國菜館",
-      "negative": 1,
-      "neutral": 0,
-      "note": "Threads帖1則相關留言屬負評（指帖主做打手、另一間好食過佢）；未夠門檻。",
-      "positive": 0,
-      "posts_with_comments": 1,
-      "recommended_dishes": [],
-      "relevant_comments": 1,
-      "updated_at": "2026-12-29"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.threads.com/@nagi_1986_0804/post/DhDXnpDmPKL",
-          "name": "Coconut Espresso Dirty"
-        }
-      ],
-      "comments_read": 1,
-      "comments_total_known": 1,
-      "licence_no": "2252808218",
-      "name": "南角",
-      "negative": 0,
-      "neutral": 0,
-      "note": "Threads帖1則留言係作者補充，相關0則；未夠門檻。author_dishes係帖主介紹。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-29"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 2,
-      "comments_total_known": 2,
-      "licence_no": "2252808023",
-      "name": "大池記大排檔",
-      "negative": 0,
-      "neutral": 0,
-      "note": "Threads帖讀2則（作者回覆＋問係咪執笠），相關0則；未夠門檻。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-29"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.threads.com/@eat_withsamantha/post/DhFu84hEvce",
-          "name": "芒果西米露小丸子"
-        },
-        {
-          "evidence_url": "https://www.threads.com/@eat_withsamantha/post/DhFu84hEvce",
-          "name": "黑芝麻布甸"
-        }
-      ],
-      "comments_read": 49,
-      "comments_total_known": 49,
-      "licence_no": "2252161034",
-      "name": "地茂館甜品",
-      "negative": 0,
-      "neutral": 0,
-      "note": "Threads帖讀49則（作者回覆12則、想試/emoji/懷舊走鬼檔等剔走），相關19則全好評，多讚價錢親民同質素；只來自1帖，未夠20則+2帖門檻，唔出比例。留言菜式：黑芝麻布甸3人入頭三；芝麻布甸、黑芝麻各1人保守唔合併。",
-      "positive": 19,
-      "posts_with_comments": 1,
-      "recommended_dishes": [
-        {
-          "evidence_urls": [
-            "https://www.threads.com/@eat_withsamantha/post/DhFu84hEvce"
-          ],
-          "mentions": 3,
-          "name": "黑芝麻布甸"
-        }
-      ],
-      "relevant_comments": 19,
-      "updated_at": "2026-12-29"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 3,
-      "comments_total_known": 3,
-      "licence_no": "3118812626",
-      "name": "何食今日",
-      "negative": 0,
-      "neutral": 0,
-      "note": "Threads帖讀3則（作者回覆1則、空泛好評1則剔走），相關1則好評；未夠門檻。",
-      "positive": 1,
-      "posts_with_comments": 1,
-      "recommended_dishes": [],
-      "relevant_comments": 1,
-      "updated_at": "2026-12-29"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.threads.com/@faychu_cafe/post/DhS6wjZDmJ-",
-          "name": "Apple Crumble"
-        }
-      ],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "3118807125",
-      "name": "飛豬咖啡",
-      "negative": 0,
-      "neutral": 0,
-      "note": "自家宣傳帖，未見留言量，未讀留言；未夠門檻。author_dishes係帖內介紹。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-29"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 50,
-      "comments_total_known": 62,
-      "licence_no": "2218816152",
-      "name": "TGIF",
-      "negative": 0,
-      "neutral": 1,
-      "note": "IG帖顯示62則留言讀50則，多係讚相片/氛圍/餐牌名剔走，相關3則（好評2、中立1）；未夠門檻。留言菜式胭脂扣配酸種麵包1人，未夠3人。",
-      "positive": 2,
-      "posts_with_comments": 1,
-      "recommended_dishes": [],
-      "relevant_comments": 3,
-      "updated_at": "2026-12-29"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "3118807967",
-      "name": "COCO ESPRESSO",
-      "negative": 0,
-      "neutral": 0,
-      "note": "IG帖未見留言量，未讀留言；未夠門檻。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-29"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.instagram.com/p/DhVXkxMk2nb/",
-          "name": "lobster tartlet"
-        }
-      ],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "3118812510",
-      "name": "Rizzy",
-      "negative": 0,
-      "neutral": 0,
-      "note": "IG帖未見留言量，未讀留言；未夠門檻。author_dishes係帖主介紹。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-29"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.instagram.com/p/DhCYLpAk3_C/",
-          "name": "酸菜魚"
-        }
-      ],
-      "comments_read": 49,
-      "comments_total_known": 49,
-      "licence_no": "2252803408",
-      "name": "有口福",
-      "negative": 0,
-      "neutral": 0,
-      "note": "5帖IG（其中1帖未見留言量未讀），4帖讀49則（作者回覆/emoji/想食等剔走），相關8則全好評；未夠20則門檻。留言菜式酸菜魚1人，未夠3人；author_dishes係帖主介紹。",
-      "positive": 8,
-      "posts_with_comments": 4,
-      "recommended_dishes": [],
-      "relevant_comments": 8,
-      "updated_at": "2026-12-29"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.instagram.com/p/DghiVUvmkSK/",
-          "name": "德國脆豬手"
-        }
-      ],
-      "comments_read": 17,
-      "comments_total_known": 17,
-      "licence_no": "2251805841",
-      "name": "SUPERNORMAL",
-      "negative": 0,
-      "neutral": 0,
-      "note": "IG帖讀17則，相關6則全好評；留言多係睇相反應，未必食過，偏差要留意。鹹豬手留言提及5人入頭三（豬腳1人保守唔合併）。未夠20則門檻。",
-      "positive": 6,
-      "posts_with_comments": 1,
-      "recommended_dishes": [
-        {
-          "evidence_urls": [
-            "https://www.instagram.com/p/DghiVUvmkSK/"
-          ],
-          "mentions": 5,
-          "name": "鹹豬手"
-        }
-      ],
-      "relevant_comments": 6,
-      "updated_at": "2026-12-29"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 51,
-      "comments_total_known": 51,
-      "licence_no": "2293808040",
-      "name": "燒肉時刻",
-      "negative": 0,
-      "neutral": 0,
-      "note": "2帖IG讀51則：食客帖相關3則全好評（讚性價比/款式）；自家宣傳帖留言多係「樣衰優惠」玩笑同作者回覆，相關0則，病毒玩笑帖偏差大。未夠門檻。",
-      "positive": 3,
-      "posts_with_comments": 1,
-      "recommended_dishes": [],
-      "relevant_comments": 3,
-      "updated_at": "2026-12-29"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "2293804738",
-      "name": "留民料理",
-      "negative": 0,
-      "neutral": 0,
-      "note": "自家宣傳帖，未見留言量，未讀留言；未夠門檻。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-29"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 1,
-      "comments_total_known": 1,
-      "licence_no": "2293807029",
-      "name": "一鼎台式火鍋",
-      "negative": 0,
-      "neutral": 0,
-      "note": "IG帖1則留言係「下次試」，相關0則；未夠門檻。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-29"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.instagram.com/reel/DhZxbhwBICW/",
-          "name": "豚骨濃湯拉麵"
-        },
-        {
-          "evidence_url": "https://www.instagram.com/reel/DhZxbhwBICW/",
-          "name": "蜆湯拉麵"
-        }
-      ],
-      "comments_read": 28,
-      "comments_total_known": 28,
-      "licence_no": "3195801272",
-      "name": "和拉麵",
-      "negative": 0,
-      "neutral": 0,
-      "note": "3帖讀28則：IG留言多係打RAMEN攞地址同作者回覆剔走，相關0則；FB相關1則好評。未夠門檻。author_dishes係帖主介紹。",
-      "positive": 1,
-      "posts_with_comments": 1,
-      "recommended_dishes": [],
-      "relevant_comments": 1,
-      "updated_at": "2026-12-29"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.instagram.com/p/DhB55TGTgF0/",
-          "name": "日式咖喱雞髀飯"
-        }
-      ],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "3197800723",
-      "name": "屋子咖啡",
-      "negative": 0,
-      "neutral": 0,
-      "note": "自家宣傳帖，未見留言量，未讀留言；未夠門檻。author_dishes係帖內介紹。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-29"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 15,
-      "licence_no": "3118811942",
-      "name": "THE ICE CREAM & COOKIE CO",
-      "negative": 0,
-      "neutral": 0,
-      "note": "FB帖搜尋顯示15則留言，連接器讀到0則，記錄差異唔扮讀咗；未夠門檻。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-29"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02U2wD9ZfQYvu8tRVPTAvpq6QH5BqLPZT4eCtgzTa5wmVJUHerhmpiCtzejsc5RJ8Wl&id=100077113105774",
-          "name": "鷹嘴豆泥配扁餅"
-        }
-      ],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "2218815821",
-      "name": "FRANCIS WEST",
-      "negative": 0,
-      "neutral": 0,
-      "note": "FB帖連接器讀到0則留言；未夠門檻。author_dishes係帖主介紹。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-29"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "2218819540",
-      "name": "Babette Social Eatery",
-      "negative": 0,
-      "neutral": 0,
-      "note": "UFood宣傳帖，FB連接器讀到0則留言；未夠門檻。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-29"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.facebook.com/szeman.tang.92/posts/pfbid0Ccjk8sG9MrvLRdHgmhYoPByNVE19ihRXrR1kfxdV4eAGsE3GNvQ11na9gsdqVaaXl",
-          "name": "松露意粉"
-        }
-      ],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "2218819498",
-      "name": "Pecorino",
-      "negative": 0,
-      "neutral": 0,
-      "note": "FB帖連接器讀到0則留言；未夠門檻。author_dishes係帖主介紹。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-29"
-    },
-    {
-      "author_dishes": [
-        {
-          "evidence_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0aJHu8b2yXxqgscsuAuRxLuED51DTALmKipG1o9rRmUtsmuATSvzxb6cT1z8d2VdVl&id=100022161742714",
-          "name": "芝士焗豬扒飯"
-        },
-        {
-          "evidence_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0aJHu8b2yXxqgscsuAuRxLuED51DTALmKipG1o9rRmUtsmuATSvzxb6cT1z8d2VdVl&id=100022161742714",
-          "name": "沙嗲牛肉包"
-        },
-        {
-          "evidence_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0aJHu8b2yXxqgscsuAuRxLuED51DTALmKipG1o9rRmUtsmuATSvzxb6cT1z8d2VdVl&id=100022161742714",
-          "name": "奶茶"
-        }
-      ],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "2252280795",
-      "name": "順興茶餐廳",
-      "negative": 0,
-      "neutral": 0,
-      "note": "FB帖連接器讀到0則留言；未夠門檻。author_dishes係帖主介紹。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-29"
-    },
-    {
-      "author_dishes": [],
-      "comments_read": 0,
-      "comments_total_known": 0,
-      "licence_no": "3852815640",
-      "name": "阿啡",
-      "negative": 0,
-      "neutral": 0,
-      "note": "FB帖連接器讀到0則留言；未夠門檻。",
-      "positive": 0,
-      "posts_with_comments": 0,
-      "recommended_dishes": [],
-      "relevant_comments": 0,
-      "updated_at": "2026-12-29"
+     "evidence_url": "https://www.threads.com/@thebigeatsister/post/Dgbg9euk8w2",
+     "name": "炸腐皮蝦卷"
     }
-  ],
-  "rules": {
-    "accumulation": "每日掃描掃到新帖時順手讀公開留言（唔登入讀到幾多計幾多，讀唔到標明），用帖 URL 去重，累積入對應 licence_no 嘅 entry；分店配對唔肯定嘅帖唔入任何一間分店。平台限流就停，唔密掃、唔繞過登入。",
-    "dish_rule": "菜式至少 3 人喺留言提過，先入「最多人推薦菜式」頭三（連提及人數同原帖證據）；未夠顯示「未夠數據」。帖主介紹菜式（author_dishes）同留言推薦菜式（recommended_dishes）分開記錄、分開標明，唔溝埋。",
-    "display_rule": "相關留言 >= 20 則而且來自 >= 2 帖，先顯示好評／中立／負評比例同樣本數；未夠門檻顯示「留言口碑：樣本不足（相關留言 X 則，來自 Y 帖）」，唔出比例扮評分。",
-    "min_posts_with_comments": 2,
-    "min_relevant_comments": 20,
-    "no_star_rating": true,
-    "relevant_comments_only": "只計講食物、服務、排隊、價錢價值嘅留言；純 emoji、tag 朋友、問地址、作者自己回覆、廣告留言、含糊到判斷唔可靠嘅留言全部剔走，唔計入 relevant_comments。"
+   ],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "2263809576",
+   "name": "番茄師兄",
+   "negative": 0,
+   "neutral": 0,
+   "note": "Threads 帖互動接近 0，未見留言量；author_dishes 係帖主介紹，唔係留言推薦。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-27"
   },
-  "sample_note": "基於公開帖留言抽樣，唔係全量食評。2026-12-28起FB/IG/Threads帳戶已連接，用連接器讀公開帖留言原文；作者回覆、emoji、tag朋友、問地址、廣告、含糊留言剔走。明星/新聞帖留言偏差大，note標明。未夠相關20則+2帖顯示樣本不足；菜式>=3人提先入頭三。",
-  "updated_at": "2026-12-29"
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.threads.com/@thebigeatsister/post/DhMzlpBE0mu",
+     "name": "蛋包飯"
+    },
+    {
+     "evidence_url": "https://www.threads.com/@thebigeatsister/post/DhMzlpBE0mu",
+     "name": "雞皮餃子"
+    }
+   ],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "2263809637",
+   "name": "米青蛋包飯公司",
+   "negative": 0,
+   "neutral": 0,
+   "note": "Threads 帖 1 like，未見留言量；author_dishes 係帖主介紹，唔係留言推薦。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-27"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 51,
+   "comments_total_known": 127,
+   "licence_no": "2212810611",
+   "name": "甘牌燒鵝",
+   "negative": 11,
+   "neutral": 2,
+   "note": "來源係明星新聞帖（IG 100毛＋FB 力報潮，哥連法路推介），留言偏差大，唔代表食客全量口碑。IG顯示115則唔登入讀到41則；FB帖顯示12則，經Charlie連接Facebook後讀到10則主留言。相關留言16則未夠20則門檻，顯示樣本不足。",
+   "positive": 3,
+   "posts_with_comments": 2,
+   "recommended_dishes": [],
+   "relevant_comments": 16,
+   "updated_at": "2026-12-27"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "3818820734",
+   "name": "潮粵樓",
+   "negative": 0,
+   "neutral": 0,
+   "note": "餐廳自家宣傳帖，0 留言；宣傳帖唔當食評，author_dishes 留空。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-27"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.facebook.com/bingying.chong/posts/pfbid0MyAynAkzuHk1DE3D8NdZSgNec8736MCepr2x8qodHsVC7qeBoabkk4HF3x1ahWmRl",
+     "name": "Smokey Baby Back Ribs"
+    },
+    {
+     "evidence_url": "https://www.facebook.com/bingying.chong/posts/pfbid0MyAynAkzuHk1DE3D8NdZSgNec8736MCepr2x8qodHsVC7qeBoabkk4HF3x1ahWmRl",
+     "name": "龍蝦海膽薄餅"
+    }
+   ],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "2298806605",
+   "name": "M SQUARE",
+   "negative": 0,
+   "neutral": 0,
+   "note": "FB 帖 0 留言；author_dishes 係帖主介紹，唔係留言推薦。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-27"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "2218815991",
+   "name": "PASTEAKO",
+   "negative": 0,
+   "neutral": 0,
+   "note": "宣傳帖（廣告與否未核實），0 留言；宣傳帖唔當食評，author_dishes 留空。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-27"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.instagram.com/reel/Dg_sfayz574/",
+     "name": "雞白湯拉麵"
+    }
+   ],
+   "comments_read": 21,
+   "comments_total_known": 21,
+   "licence_no": "2262810607",
+   "name": "小田拉麵",
+   "negative": 0,
+   "neutral": 1,
+   "note": "IG帖21則留言全讀：相關9則（好評8、中立1，排隊事實計中立）；未夠20則/2帖門檻。菜式留言提及：日本紅蟹白蝦湯拉麵4人（夠3人入頭三）、雞白湯2人（未夠）。",
+   "positive": 8,
+   "posts_with_comments": 1,
+   "recommended_dishes": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/Dg_sfayz574/"
+     ],
+     "mentions": 4,
+     "name": "日本紅蟹白蝦湯拉麵"
+    }
+   ],
+   "relevant_comments": 9,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.threads.com/@bycmedia.hk/post/DgXWyTbjd09",
+     "name": "麻辣米線"
+    }
+   ],
+   "comments_read": 4,
+   "comments_total_known": 4,
+   "licence_no": "2262817006",
+   "name": "金西南米線",
+   "negative": 4,
+   "neutral": 0,
+   "note": "Threads帖4則留言全讀，全部相關負評（難食/用餐時間催促）；未夠門檻。 2026-12-30新增自家宣傳IG帖，留言讀0則，相關0；累計仍未夠門檻。",
+   "positive": 0,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 4,
+   "updated_at": "2026-12-30"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "2212820700",
+   "name": "HOW to live well",
+   "negative": 0,
+   "neutral": 0,
+   "note": "帖未見留言量，未讀留言。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "2262816650",
+   "name": "丸目背脂煮干",
+   "negative": 0,
+   "neutral": 0,
+   "note": "餐廳自家宣傳帖，留言未讀；宣傳帖唔當食評。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "3163802324",
+   "name": "PRIMARY",
+   "negative": 0,
+   "neutral": 0,
+   "note": "帖未見留言量，未讀留言。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.instagram.com/p/Dg_TXREgV5D/",
+     "name": "燒餃子"
+    }
+   ],
+   "comments_read": 2,
+   "comments_total_known": 2,
+   "licence_no": "2263806391",
+   "name": "家後",
+   "negative": 0,
+   "neutral": 0,
+   "note": "IG帖2則留言係作者自述，剔走，相關0則。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.instagram.com/p/Dg2V7-Akgg9/",
+     "name": "腸粉"
+    }
+   ],
+   "comments_read": 2,
+   "comments_total_known": 2,
+   "licence_no": "2263246753",
+   "name": "合益泰小食",
+   "negative": 0,
+   "neutral": 0,
+   "note": "IG帖2則留言：相關好評1則（腸粉）；菜式腸粉1人提，未夠3人。",
+   "positive": 1,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 1,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 3,
+   "comments_total_known": 7,
+   "licence_no": "3912811896",
+   "name": "Sunlit Mood Coffee",
+   "negative": 0,
+   "neutral": 0,
+   "note": "IG一帖3則留言全讀相關0則；另一帖4則未讀。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 20,
+   "comments_total_known": 630,
+   "licence_no": "2261821491",
+   "name": "火土燒肉",
+   "negative": 0,
+   "neutral": 0,
+   "note": "餐廳自家宣傳帖，留言未讀；宣傳帖唔當食評。 2026-12-30新增新假期IG宣傳帖（讀0則）同FB宣傳帖（讀20則全係Pm/燒肉攞資料，相關0）；宣傳帖唔當食評，未夠門檻。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-30"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "2294805233",
+   "name": "泰皇爺爺",
+   "negative": 0,
+   "neutral": 0,
+   "note": "餐廳自家宣傳帖，留言未讀。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.instagram.com/reel/Dgrz47kpKi1/",
+     "name": "虎蝦鐵板燒套餐"
+    }
+   ],
+   "comments_read": 0,
+   "comments_total_known": 29,
+   "licence_no": "2251809852",
+   "name": "菊月町",
+   "negative": 0,
+   "neutral": 0,
+   "note": "IG帖顯示29則留言，連接器攞唔到帖ID，未讀，唔作數。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.instagram.com/p/Dg-IjZLk-DN/",
+     "name": "小籠包"
+    }
+   ],
+   "comments_read": 1,
+   "comments_total_known": 1,
+   "licence_no": "2251809940",
+   "name": "滬玥茗居",
+   "negative": 0,
+   "neutral": 0,
+   "note": "IG帖1則留言相關0則。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "2292804838",
+   "name": "牛大爺",
+   "negative": 0,
+   "neutral": 0,
+   "note": "餐廳自家宣傳帖，留言未讀。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "2263803912",
+   "name": "輝記小菜館",
+   "negative": 0,
+   "neutral": 0,
+   "note": "餐廳自家宣傳帖，留言未讀。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 2,
+   "comments_total_known": 2,
+   "licence_no": "2292808353",
+   "name": "一鍋堂",
+   "negative": 0,
+   "neutral": 0,
+   "note": "FB帖2則留言係生日祝福，相關0則。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "3151801607",
+   "name": "Coffee Art",
+   "negative": 0,
+   "neutral": 0,
+   "note": "帖未見留言量，未讀留言。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "2294800797",
+   "name": "師傅仔",
+   "negative": 0,
+   "neutral": 0,
+   "note": "餐廳自家宣傳帖，留言未讀。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.instagram.com/reel/Dgcf1wxyLEg/",
+     "name": "潮汕牛肉火鍋"
+    }
+   ],
+   "comments_read": 56,
+   "comments_total_known": 56,
+   "licence_no": "2212820162",
+   "name": "王府潮汕牛肉火鍋",
+   "negative": 0,
+   "neutral": 0,
+   "note": "IG帖56則留言全讀，剔走作者回覆28則及emoji/想試/提問後，相關好評15則；只來自1帖，未夠20則/2帖門檻。留言只提牛肉大路字眼，冇具體菜式夠3人。",
+   "positive": 15,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 15,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "2218809318",
+   "name": "星月樓",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-11-27 Threads舊帖（回掃2026-09-28至11-27），留言0則。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.threads.com/@kato.baby852/post/DgNDixFk5C0",
+     "name": "燒豬頸肉"
+    }
+   ],
+   "comments_read": 7,
+   "comments_total_known": 7,
+   "licence_no": "2297001726",
+   "name": "金曼谷泰國菜館",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-11-26 Threads舊帖，宣傳味濃/疑似廣告（八折優惠）；留言多講九龍城泰菜價錢，偏差大。相關2則未夠門檻。",
+   "positive": 2,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 2,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 1,
+   "comments_total_known": 2,
+   "licence_no": "2218810163",
+   "name": "陸羽茶室",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-10-26 FB舊帖，讀1則留言與食物/價值無關。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "3118806557",
+   "name": "Brewed",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-10-13 FB舊帖，留言0則。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "2218813223",
+   "name": "CHAS BY THE TIME",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-10-23 FB自家活動宣傳帖，留言0則，唔當食評。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 3,
+   "comments_total_known": 3,
+   "licence_no": "2211809391",
+   "name": "台沐",
+   "negative": 0,
+   "neutral": 0,
+   "note": "舊帖2帖（IG 2026-10-07讀3則無關留言；FB 2026-11-20自家宣傳廣告0留言）。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.facebook.com/reel/1766079608030651/",
+     "name": "開心果日式梳乎厘班戟"
+    }
+   ],
+   "comments_read": 49,
+   "comments_total_known": 58,
+   "licence_no": "2252805194",
+   "name": "HEYSONUTS",
+   "negative": 0,
+   "neutral": 1,
+   "note": "舊帖3帖（IGx2+FBx1，FB自家/宣傳性質未確認），相關12則來自2帖，未夠20則門檻；菜式千層酥4人提、提拉米蘇3人提入頭三。",
+   "positive": 11,
+   "posts_with_comments": 2,
+   "recommended_dishes": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/Df9_rpgD4MS/"
+     ],
+     "mentions": 4,
+     "name": "千層酥"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/Df9_rpgD4MS/"
+     ],
+     "mentions": 3,
+     "name": "提拉米蘇"
+    }
+   ],
+   "relevant_comments": 12,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.instagram.com/p/DfZ6ZO3FHIx/",
+     "name": "焗波士頓龍蝦"
+    }
+   ],
+   "comments_read": 1,
+   "comments_total_known": 2,
+   "licence_no": "2293805166",
+   "name": "The Platter",
+   "negative": 0,
+   "neutral": 0,
+   "note": "舊帖2帖（IG 2026-11-06、FB 2026-11-03自家宣傳），留言只問價錢，相關0則。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "3893808249",
+   "name": "回家湘",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-10-07 FB品牌自家宣傳片，留言0則，唔當食評。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.instagram.com/p/De3Qo35E86M/",
+     "name": "Tiramisu French Toast"
+    }
+   ],
+   "comments_read": 7,
+   "comments_total_known": 7,
+   "licence_no": "3118804977",
+   "name": "KAFFEINE",
+   "negative": 0,
+   "neutral": 0,
+   "note": "舊帖IG 3帖，相關2則來自2帖，未夠門檻。",
+   "positive": 2,
+   "posts_with_comments": 2,
+   "recommended_dishes": [],
+   "relevant_comments": 2,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.instagram.com/reel/DgMG6EtJ3P2/",
+     "name": "Beef Wellington"
+    }
+   ],
+   "comments_read": 63,
+   "comments_total_known": 108,
+   "licence_no": "3118806821",
+   "name": "Aha CAFÉ & BISTRO",
+   "negative": 4,
+   "neutral": 1,
+   "note": "2026-11-26 IG宣傳性質帖，相關8則（好評7、負評1講服務差圖文不符），未夠門檻；留言有質疑宣傳，偏差要留意。 2026-12-29新增2帖宣傳性質帖（IG讀10則相關1則負評講座位迫；FB顯示65則讀20則相關3則：負評2講食唔飽/唔平/冇客，中立1計價），累計相關12則來自3帖，未夠20則門檻。",
+   "positive": 7,
+   "posts_with_comments": 3,
+   "recommended_dishes": [],
+   "relevant_comments": 12,
+   "updated_at": "2026-12-29"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.instagram.com/reel/DeEgIONSnpU/",
+     "name": "Blueberry Toast"
+    },
+    {
+     "evidence_url": "https://www.instagram.com/reel/DeEgIONSnpU/",
+     "name": "Cappuccino"
+    }
+   ],
+   "comments_read": 49,
+   "comments_total_known": 71,
+   "licence_no": "3918813690",
+   "name": "Psyche Mou",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-10-04 IG帖顯示71則留言讀49則，幾乎全部講環境打卡，相關0則。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 16,
+   "comments_total_known": 16,
+   "licence_no": "2212823888",
+   "name": "PINTXOS",
+   "negative": 0,
+   "neutral": 1,
+   "note": "2026-11-23 IG舊帖，相關3則，未夠門檻。",
+   "positive": 2,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 3,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 17,
+   "comments_total_known": 17,
+   "licence_no": "2212818518",
+   "name": "Crepe Delicious",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-10-12 IG舊帖，相關6則好評，未夠門檻。",
+   "positive": 6,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 6,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.instagram.com/p/DeacAQgk31W/",
+     "name": "炸雞撈麵"
+    }
+   ],
+   "comments_read": 19,
+   "comments_total_known": 19,
+   "licence_no": "3152802184",
+   "name": "譽麵坊",
+   "negative": 0,
+   "neutral": 1,
+   "note": "2026-10-13 IG舊帖，相關5則，未夠門檻。",
+   "positive": 4,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 5,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "3152802096",
+   "name": "肥肥鮮餃子",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-11-27 IG舊帖，留言0則。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "2263807163",
+   "name": "密密燒",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-10-28 IG自家宣傳帖，留言0則，唔當食評。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.instagram.com/p/DeMe2mtCXB-/",
+     "name": "香煎安格斯肉眼扒"
+    }
+   ],
+   "comments_read": 13,
+   "comments_total_known": 13,
+   "licence_no": "3193802411",
+   "name": "OWENS",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-10-07 IG舊帖（屯門分店），相關6則好評，未夠門檻。",
+   "positive": 6,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 6,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.instagram.com/p/DefqzDnk0Oi/",
+     "name": "青醬意粉"
+    }
+   ],
+   "comments_read": 10,
+   "comments_total_known": 10,
+   "licence_no": "2293806965",
+   "name": "Delifrance",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-10-15 IG舊帖（屯門分店），相關2則，未夠門檻。",
+   "positive": 2,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 2,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.instagram.com/p/Dfl9xj0Etxe/",
+     "name": "迷迭香燴澳洲牛面頰"
+    }
+   ],
+   "comments_read": 3,
+   "comments_total_known": 3,
+   "licence_no": "2293803319",
+   "name": "B.O.T.H. EATERY",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-11-11 IG舊帖，相關1則，未夠門檻。",
+   "positive": 1,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 1,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.threads.com/@decem/post/DhURIDYkix9",
+     "name": "黑松露薯條"
+    },
+    {
+     "evidence_url": "https://www.threads.com/@decem/post/DhURIDYkix9",
+     "name": "澳洲黑安格斯谷飼西冷牛扒"
+    },
+    {
+     "evidence_url": "https://www.threads.com/@decem/post/DhURIDYkix9",
+     "name": "燒八爪魚青口忌廉海膽汁扁意粉"
+    },
+    {
+     "evidence_url": "https://www.threads.com/@decem/post/DhURIDYkix9",
+     "name": "意大利帕馬火腿芝麻菜薄餅"
+    }
+   ],
+   "comments_read": 1,
+   "comments_total_known": 1,
+   "licence_no": "2298803721",
+   "name": "EASE CAFE & DINER",
+   "negative": 0,
+   "neutral": 0,
+   "note": "Threads慶生帖1則留言係純emoji，剔走；相關0則，未夠門檻。author_dishes係帖主介紹。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.threads.com/@sanchoinoodle/post/Dgojh2okp1Q",
+     "name": "自家製魚旦"
+    },
+    {
+     "evidence_url": "https://www.threads.com/@sanchoinoodle/post/Dgojh2okp1Q",
+     "name": "自家製魚片"
+    },
+    {
+     "evidence_url": "https://www.threads.com/@sanchoinoodle/post/Dgojh2okp1Q",
+     "name": "炸魚皮"
+    }
+   ],
+   "comments_read": 17,
+   "comments_total_known": 18,
+   "licence_no": "3198802267",
+   "name": "三才魚旦粉麵",
+   "negative": 1,
+   "neutral": 1,
+   "note": "自家宣傳帖（Threads+FB同內容）；Threads讀17則（作者回覆/emoji/含糊剔走），相關7則：好評5、中立1、負評1（餃子有沙）；FB帖顯示1則留言連接器讀唔到。未夠20則/2帖門檻。留言菜式：魚蛋1人、牛腩河1人，未夠3人。",
+   "positive": 5,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 7,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.threads.com/@cynpiano/post/DgpHmrhkgav",
+     "name": "Foil-Baked Clams with Vermicelli"
+    },
+    {
+     "evidence_url": "https://www.threads.com/@cynpiano/post/DgpHmrhkgav",
+     "name": "Black Truffle Mushroom Baked Rice"
+    },
+    {
+     "evidence_url": "https://www.threads.com/@cynpiano/post/DgpHmrhkgav",
+     "name": "Squid Skewers"
+    },
+    {
+     "evidence_url": "https://www.threads.com/@cynpiano/post/DgpHmrhkgav",
+     "name": "Stuffed Green Peppers with Cuttlefish Paste"
+    },
+    {
+     "evidence_url": "https://www.threads.com/@cynpiano/post/DgpHmrhkgav",
+     "name": "Genki Forest Fruit Tea"
+    }
+   ],
+   "comments_read": 1,
+   "comments_total_known": 1,
+   "licence_no": "2298806100",
+   "name": "小野人",
+   "negative": 0,
+   "neutral": 0,
+   "note": "Threads帖1則相關好評留言；未夠門檻。author_dishes係帖主介紹（英文原名）。",
+   "positive": 1,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 1,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 1,
+   "comments_total_known": 1,
+   "licence_no": "2298802959",
+   "name": "BEANS The Backyard",
+   "negative": 0,
+   "neutral": 0,
+   "note": "IG帖1則留言係純emoji，剔走；相關0則，未夠門檻。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "3898807959",
+   "name": "肉肉大米",
+   "negative": 0,
+   "neutral": 0,
+   "note": "自家宣傳開幕帖，IG連接器讀到0則留言；未夠門檻。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "2298805888",
+   "name": "THE HUNTER",
+   "negative": 0,
+   "neutral": 0,
+   "note": "IG帖連接器讀到0則留言；未夠門檻。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 4,
+   "comments_total_known": 4,
+   "licence_no": "2291803652",
+   "name": "SEASON CAFE",
+   "negative": 0,
+   "neutral": 0,
+   "note": "IG帖4則留言全讀：相關3則全好評（1則純emoji剔走）；留言菜式鵝肝多士2人提，未夠3人入頭三。未夠20則/2帖門檻。",
+   "positive": 3,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 3,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "2291804132",
+   "name": "迷你毛",
+   "negative": 0,
+   "neutral": 0,
+   "note": "自家宣傳帖，IG連接器讀到0則留言；未夠門檻。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 9,
+   "comments_total_known": 13,
+   "licence_no": "3853805877",
+   "name": "海港酒家",
+   "negative": 0,
+   "neutral": 0,
+   "note": "海港飲食集團開幕宣傳帖，帖內店名「海王漁港」竹園廣場2樓S229，牌照名海港酒家同舖位。FB顯示13則留言讀到9則主留言，多係訂枱/優惠查詢、恭賀、emoji，相關0則；未夠門檻。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0UeYcNcqi4qG6gpLvEDqHd2L7Y97tGLNVA4L88zGWayAXDQ3dn7QFrUDKFY7KBEmol&id=100084342700407",
+     "name": "東京醬油鰻魚炒飯"
+    },
+    {
+     "evidence_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0UeYcNcqi4qG6gpLvEDqHd2L7Y97tGLNVA4L88zGWayAXDQ3dn7QFrUDKFY7KBEmol&id=100084342700407",
+     "name": "魚香茄子伊麵"
+    },
+    {
+     "evidence_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0UeYcNcqi4qG6gpLvEDqHd2L7Y97tGLNVA4L88zGWayAXDQ3dn7QFrUDKFY7KBEmol&id=100084342700407",
+     "name": "鮮淮山魚肚蒸滑雞配十五穀糙飯"
+    },
+    {
+     "evidence_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0UeYcNcqi4qG6gpLvEDqHd2L7Y97tGLNVA4L88zGWayAXDQ3dn7QFrUDKFY7KBEmol&id=100084342700407",
+     "name": "芝士意式肉醬腸片鴨胸焗意粉"
+    }
+   ],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "2298806775",
+   "name": "四寶食堂",
+   "negative": 0,
+   "neutral": 0,
+   "note": "自家宣傳午餐餐單帖，FB顯示0則留言；未夠門檻。author_dishes係帖內餐單。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "2211126823",
+   "name": "芯韻小廚",
+   "negative": 0,
+   "neutral": 0,
+   "note": "自家宣傳下午茶餐單帖，FB顯示0則留言；未夠門檻。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "3194803280",
+   "name": "一糖",
+   "negative": 0,
+   "neutral": 0,
+   "note": "自家宣傳帖，FB顯示0則留言；未夠門檻。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.instagram.com/p/DgmzlpixluL/",
+     "name": "Meat-free brunch platter"
+    },
+    {
+     "evidence_url": "https://www.instagram.com/p/DgmzlpixluL/",
+     "name": "Linguine with Salami & Mushroom Bolognese"
+    },
+    {
+     "evidence_url": "https://www.instagram.com/p/DgmzlpixluL/",
+     "name": "Miso Butter White Wine Seafood Stew with Garlic Bread"
+    }
+   ],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "3192803310",
+   "name": "THE SHACK",
+   "negative": 0,
+   "neutral": 0,
+   "note": "自家宣傳帖，IG連接器讀到0則留言；未夠門檻。author_dishes係帖內餐單（英文原名）。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-28"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 1,
+   "comments_total_known": 1,
+   "licence_no": "2252183643",
+   "name": "潮薈館",
+   "negative": 0,
+   "neutral": 0,
+   "note": "Threads分享宣傳性質帖，1則留言係作者自己，相關0則；未夠門檻。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-29"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.threads.com/@inmyfatbelly/post/DhK5glJoybo",
+     "name": "泰式兩餸飯"
+    }
+   ],
+   "comments_read": 1,
+   "comments_total_known": 1,
+   "licence_no": "2252805422",
+   "name": "泰風情正宗泰國菜館",
+   "negative": 1,
+   "neutral": 0,
+   "note": "Threads帖1則相關留言屬負評（指帖主做打手、另一間好食過佢）；未夠門檻。",
+   "positive": 0,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 1,
+   "updated_at": "2026-12-29"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.threads.com/@nagi_1986_0804/post/DhDXnpDmPKL",
+     "name": "Coconut Espresso Dirty"
+    }
+   ],
+   "comments_read": 1,
+   "comments_total_known": 1,
+   "licence_no": "2252808218",
+   "name": "南角",
+   "negative": 0,
+   "neutral": 0,
+   "note": "Threads帖1則留言係作者補充，相關0則；未夠門檻。author_dishes係帖主介紹。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-29"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 2,
+   "comments_total_known": 2,
+   "licence_no": "2252808023",
+   "name": "大池記大排檔",
+   "negative": 0,
+   "neutral": 0,
+   "note": "Threads帖讀2則（作者回覆＋問係咪執笠），相關0則；未夠門檻。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-29"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.threads.com/@eat_withsamantha/post/DhFu84hEvce",
+     "name": "芒果西米露小丸子"
+    },
+    {
+     "evidence_url": "https://www.threads.com/@eat_withsamantha/post/DhFu84hEvce",
+     "name": "黑芝麻布甸"
+    }
+   ],
+   "comments_read": 49,
+   "comments_total_known": 49,
+   "licence_no": "2252161034",
+   "name": "地茂館甜品",
+   "negative": 0,
+   "neutral": 0,
+   "note": "Threads帖讀49則（作者回覆12則、想試/emoji/懷舊走鬼檔等剔走），相關19則全好評，多讚價錢親民同質素；只來自1帖，未夠20則+2帖門檻，唔出比例。留言菜式：黑芝麻布甸3人入頭三；芝麻布甸、黑芝麻各1人保守唔合併。",
+   "positive": 19,
+   "posts_with_comments": 1,
+   "recommended_dishes": [
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@eat_withsamantha/post/DhFu84hEvce"
+     ],
+     "mentions": 3,
+     "name": "黑芝麻布甸"
+    }
+   ],
+   "relevant_comments": 19,
+   "updated_at": "2026-12-29"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 3,
+   "comments_total_known": 3,
+   "licence_no": "3118812626",
+   "name": "何食今日",
+   "negative": 0,
+   "neutral": 0,
+   "note": "Threads帖讀3則（作者回覆1則、空泛好評1則剔走），相關1則好評；未夠門檻。",
+   "positive": 1,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 1,
+   "updated_at": "2026-12-29"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.threads.com/@faychu_cafe/post/DhS6wjZDmJ-",
+     "name": "Apple Crumble"
+    }
+   ],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "3118807125",
+   "name": "飛豬咖啡",
+   "negative": 0,
+   "neutral": 0,
+   "note": "自家宣傳帖，未見留言量，未讀留言；未夠門檻。author_dishes係帖內介紹。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-29"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 52,
+   "comments_total_known": 62,
+   "licence_no": "2218816152",
+   "name": "TGIF",
+   "negative": 0,
+   "neutral": 1,
+   "note": "IG帖顯示62則留言讀50則，多係讚相片/氛圍/餐牌名剔走，相關3則（好評2、中立1）；未夠門檻。留言菜式胭脂扣配酸種麵包1人，未夠3人。 2026-12-30新增IG帖讀2則相關1則好評（蕎麥麵清新），作者回覆剔走；累計相關4則2帖，未夠門檻。",
+   "positive": 3,
+   "posts_with_comments": 2,
+   "recommended_dishes": [],
+   "relevant_comments": 4,
+   "updated_at": "2026-12-30"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "3118807967",
+   "name": "COCO ESPRESSO",
+   "negative": 0,
+   "neutral": 0,
+   "note": "IG帖未見留言量，未讀留言；未夠門檻。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-29"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.instagram.com/p/DhVXkxMk2nb/",
+     "name": "lobster tartlet"
+    }
+   ],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "3118812510",
+   "name": "Rizzy",
+   "negative": 0,
+   "neutral": 0,
+   "note": "IG帖未見留言量，未讀留言；未夠門檻。author_dishes係帖主介紹。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-29"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.instagram.com/p/DhCYLpAk3_C/",
+     "name": "酸菜魚"
+    }
+   ],
+   "comments_read": 49,
+   "comments_total_known": 49,
+   "licence_no": "2252803408",
+   "name": "有口福",
+   "negative": 0,
+   "neutral": 0,
+   "note": "5帖IG（其中1帖未見留言量未讀），4帖讀49則（作者回覆/emoji/想食等剔走），相關8則全好評；未夠20則門檻。留言菜式酸菜魚1人，未夠3人；author_dishes係帖主介紹。",
+   "positive": 8,
+   "posts_with_comments": 4,
+   "recommended_dishes": [],
+   "relevant_comments": 8,
+   "updated_at": "2026-12-29"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.instagram.com/p/DghiVUvmkSK/",
+     "name": "德國脆豬手"
+    }
+   ],
+   "comments_read": 17,
+   "comments_total_known": 17,
+   "licence_no": "2251805841",
+   "name": "SUPERNORMAL",
+   "negative": 0,
+   "neutral": 0,
+   "note": "IG帖讀17則，相關6則全好評；留言多係睇相反應，未必食過，偏差要留意。鹹豬手留言提及5人入頭三（豬腳1人保守唔合併）。未夠20則門檻。",
+   "positive": 6,
+   "posts_with_comments": 1,
+   "recommended_dishes": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/DghiVUvmkSK/"
+     ],
+     "mentions": 5,
+     "name": "鹹豬手"
+    }
+   ],
+   "relevant_comments": 6,
+   "updated_at": "2026-12-29"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 51,
+   "comments_total_known": 51,
+   "licence_no": "2293808040",
+   "name": "燒肉時刻",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2帖IG讀51則：食客帖相關3則全好評（讚性價比/款式）；自家宣傳帖留言多係「樣衰優惠」玩笑同作者回覆，相關0則，病毒玩笑帖偏差大。未夠門檻。",
+   "positive": 3,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 3,
+   "updated_at": "2026-12-29"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "2293804738",
+   "name": "留民料理",
+   "negative": 0,
+   "neutral": 0,
+   "note": "自家宣傳帖，未見留言量，未讀留言；未夠門檻。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-29"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 1,
+   "comments_total_known": 1,
+   "licence_no": "2293807029",
+   "name": "一鼎台式火鍋",
+   "negative": 0,
+   "neutral": 0,
+   "note": "IG帖1則留言係「下次試」，相關0則；未夠門檻。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-29"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.instagram.com/reel/DhZxbhwBICW/",
+     "name": "豚骨濃湯拉麵"
+    },
+    {
+     "evidence_url": "https://www.instagram.com/reel/DhZxbhwBICW/",
+     "name": "蜆湯拉麵"
+    }
+   ],
+   "comments_read": 28,
+   "comments_total_known": 28,
+   "licence_no": "3195801272",
+   "name": "和拉麵",
+   "negative": 0,
+   "neutral": 0,
+   "note": "3帖讀28則：IG留言多係打RAMEN攞地址同作者回覆剔走，相關0則；FB相關1則好評。未夠門檻。author_dishes係帖主介紹。",
+   "positive": 1,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 1,
+   "updated_at": "2026-12-29"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.instagram.com/p/DhB55TGTgF0/",
+     "name": "日式咖喱雞髀飯"
+    }
+   ],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "3197800723",
+   "name": "屋子咖啡",
+   "negative": 0,
+   "neutral": 0,
+   "note": "自家宣傳帖，未見留言量，未讀留言；未夠門檻。author_dishes係帖內介紹。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-29"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 15,
+   "licence_no": "3118811942",
+   "name": "THE ICE CREAM & COOKIE CO",
+   "negative": 0,
+   "neutral": 0,
+   "note": "FB帖搜尋顯示15則留言，連接器讀到0則，記錄差異唔扮讀咗；未夠門檻。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-29"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02U2wD9ZfQYvu8tRVPTAvpq6QH5BqLPZT4eCtgzTa5wmVJUHerhmpiCtzejsc5RJ8Wl&id=100077113105774",
+     "name": "鷹嘴豆泥配扁餅"
+    }
+   ],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "2218815821",
+   "name": "FRANCIS WEST",
+   "negative": 0,
+   "neutral": 0,
+   "note": "FB帖連接器讀到0則留言；未夠門檻。author_dishes係帖主介紹。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-29"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "2218819540",
+   "name": "Babette Social Eatery",
+   "negative": 0,
+   "neutral": 0,
+   "note": "UFood宣傳帖，FB連接器讀到0則留言；未夠門檻。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-29"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.facebook.com/szeman.tang.92/posts/pfbid0Ccjk8sG9MrvLRdHgmhYoPByNVE19ihRXrR1kfxdV4eAGsE3GNvQ11na9gsdqVaaXl",
+     "name": "松露意粉"
+    }
+   ],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "2218819498",
+   "name": "Pecorino",
+   "negative": 0,
+   "neutral": 0,
+   "note": "FB帖連接器讀到0則留言；未夠門檻。author_dishes係帖主介紹。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-29"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0aJHu8b2yXxqgscsuAuRxLuED51DTALmKipG1o9rRmUtsmuATSvzxb6cT1z8d2VdVl&id=100022161742714",
+     "name": "芝士焗豬扒飯"
+    },
+    {
+     "evidence_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0aJHu8b2yXxqgscsuAuRxLuED51DTALmKipG1o9rRmUtsmuATSvzxb6cT1z8d2VdVl&id=100022161742714",
+     "name": "沙嗲牛肉包"
+    },
+    {
+     "evidence_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0aJHu8b2yXxqgscsuAuRxLuED51DTALmKipG1o9rRmUtsmuATSvzxb6cT1z8d2VdVl&id=100022161742714",
+     "name": "奶茶"
+    }
+   ],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "2252280795",
+   "name": "順興茶餐廳",
+   "negative": 0,
+   "neutral": 0,
+   "note": "FB帖連接器讀到0則留言；未夠門檻。author_dishes係帖主介紹。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-29"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "3852815640",
+   "name": "阿啡",
+   "negative": 0,
+   "neutral": 0,
+   "note": "FB帖連接器讀到0則留言；未夠門檻。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-29"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 9,
+   "comments_total_known": 12,
+   "licence_no": "2262818197",
+   "name": "老馮茶居",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-12-30新增IG+FB帖（同一作者跨平台宣傳性質帖），讀留言相關1則好評，其餘問營業時間/價錢剔走；未夠門檻。",
+   "positive": 1,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 1,
+   "updated_at": "2026-12-30"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 9,
+   "comments_total_known": 9,
+   "licence_no": "2262818717",
+   "name": "壹首點心",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-12-30新增IG帖，讀9則相關4則全好評（抵食/精緻），想試/吸引剔走；未夠門檻。",
+   "positive": 4,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 4,
+   "updated_at": "2026-12-30"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.instagram.com/reel/DhSX7MSC0fc/",
+     "name": "藍莓鵝肝梳乎厘"
+    },
+    {
+     "evidence_url": "https://www.instagram.com/reel/DhSX7MSC0fc/",
+     "name": "宇治抹茶雪葩"
+    },
+    {
+     "evidence_url": "https://www.instagram.com/reel/DhSX7MSC0fc/",
+     "name": "五花腩韓式辣扁意粉"
+    }
+   ],
+   "comments_read": 50,
+   "comments_total_known": 67,
+   "licence_no": "2262817529",
+   "name": "HeSheEat",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-12-30新增IG帖（主持人POKI出鏡，留言偏差可能較大），讀50則作者回覆多，相關7則全好評；未夠門檻。",
+   "positive": 7,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 7,
+   "updated_at": "2026-12-30"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 22,
+   "comments_total_known": 22,
+   "licence_no": "2262815806",
+   "name": "點心到•大排檔",
+   "negative": 0,
+   "neutral": 1,
+   "note": "2026-12-30新增IG帖，讀22則相關9則（好評8、中立1），想試/emoji剔走；未夠門檻。留言菜式燒賣、蜆蚧鯪魚球、黑金奶皇包各1人，未夠3人。",
+   "positive": 8,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 9,
+   "updated_at": "2026-12-30"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.instagram.com/p/Dg0C44vEZ2s/",
+     "name": "法式栗子窩夫配抹茶雪糕"
+    }
+   ],
+   "comments_read": 24,
+   "comments_total_known": 25,
+   "licence_no": "2262814654",
+   "name": "Good Day",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-12-30新增IG帖，讀24則相關5則全好評；窩夫留言提及連想試共4人但屬泛稱、具體栗子窩夫未夠3人，保守唔入頭三；未夠門檻。",
+   "positive": 5,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 5,
+   "updated_at": "2026-12-30"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 16,
+   "comments_total_known": 16,
+   "licence_no": "3962807579",
+   "name": "港御甜品",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-12-30新增IG+FB帖，IG讀16則相關2則好評，FB讀0則；未夠門檻。",
+   "positive": 2,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 2,
+   "updated_at": "2026-12-30"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "2261200951",
+   "name": "八木橋",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-12-30新增自家IG帖+FB宣傳帖，留言讀0則；未夠門檻。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-30"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.instagram.com/reel/DhAO8nhSJZm/",
+     "name": "全港最平牛舌"
+    }
+   ],
+   "comments_read": 53,
+   "comments_total_known": 53,
+   "licence_no": "2261820276",
+   "name": "驚安燒肉商店",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-12-30新增3帖IG（其中1帖留言標明品牌合作），共讀53則相關4則全好評（抵食/回訪），作者回覆同「燒肉」攞資料留言剔走；未夠門檻。留言菜式牛舌、雞肉山各1人。",
+   "positive": 4,
+   "posts_with_comments": 2,
+   "recommended_dishes": [],
+   "relevant_comments": 4,
+   "updated_at": "2026-12-30"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "3198801653",
+   "name": "Kachimushi",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-12-30新增IG帖，留言讀0則；未夠門檻。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-30"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 50,
+   "comments_total_known": 50,
+   "licence_no": "2262810102",
+   "name": "Owens Cafe",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-12-30新增太子店IG帖，讀50則相關14則全好評（好食/軟殼蟹大隻/焗生蠔正），好豐富/吸引等含糊剔走；只來自1帖，未夠20則+2帖門檻。留言菜式焗生蠔、燒蠔保守唔合併各1人，軟殼蟹屬食材泛稱唔入頭三。",
+   "positive": 14,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 14,
+   "updated_at": "2026-12-30"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "3163803196",
+   "name": "I'm Thirsty",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-12-30新增自家宣傳IG帖，留言讀0則；未夠門檻。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-30"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "2294808694",
+   "name": "Chef's Stage Kitchen",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-12-30新增Threads餐牌帖，留言讀0則；未夠門檻。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-30"
+  },
+  {
+   "author_dishes": [
+    {
+     "evidence_url": "https://www.instagram.com/reel/DhKLuG5I930/",
+     "name": "炭烤龍蝦"
+    }
+   ],
+   "comments_read": 11,
+   "comments_total_known": 17,
+   "licence_no": "2294003217",
+   "name": "野川拉麵之深燒食堂",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-12-30新增IG帖，讀11則相關5則全好評；未夠門檻。留言菜式和牛拉麵1人。",
+   "positive": 5,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 5,
+   "updated_at": "2026-12-30"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 2,
+   "comments_total_known": 2,
+   "licence_no": "2294810211",
+   "name": "簡聚",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-12-30新增IG帖，讀2則相關1則好評；未夠門檻。",
+   "positive": 1,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 1,
+   "updated_at": "2026-12-30"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 7,
+   "comments_total_known": 14,
+   "licence_no": "2294805561",
+   "name": "九丁目日本料理",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-12-30新增IG帖，讀7則相關4則全好評；未夠門檻。留言菜式芝麻雞翅1人。",
+   "positive": 4,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 4,
+   "updated_at": "2026-12-30"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 1,
+   "comments_total_known": 1,
+   "licence_no": "2294806865",
+   "name": "千杯串居酒屋",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-12-30新增IG帖，讀1則係餃子好吸引，屬反應留言剔走，相關0；未夠門檻。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-30"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 20,
+   "comments_total_known": 65,
+   "licence_no": "3894812346",
+   "name": "金鳳大餐廳",
+   "negative": 15,
+   "neutral": 0,
+   "note": "2026-12-30新增元朗形點店FB宣傳帖，讀20則相關15則全負評（食物質素/服務/價錢；部分留言講品牌或其他分店，偏差要留意），其餘剔走；只來自1帖，未夠20則+2帖門檻，唔出比例。",
+   "positive": 0,
+   "posts_with_comments": 1,
+   "recommended_dishes": [],
+   "relevant_comments": 15,
+   "updated_at": "2026-12-30"
+  },
+  {
+   "author_dishes": [],
+   "comments_read": 0,
+   "comments_total_known": 0,
+   "licence_no": "2294807691",
+   "name": "PHI Coffee & Pancake (9)",
+   "negative": 0,
+   "neutral": 0,
+   "note": "2026-12-30新增FB宣傳帖，留言讀0則；未夠門檻。",
+   "positive": 0,
+   "posts_with_comments": 0,
+   "recommended_dishes": [],
+   "relevant_comments": 0,
+   "updated_at": "2026-12-30"
+  }
+ ],
+ "rules": {
+  "accumulation": "每日掃描掃到新帖時順手讀公開留言（唔登入讀到幾多計幾多，讀唔到標明），用帖 URL 去重，累積入對應 licence_no 嘅 entry；分店配對唔肯定嘅帖唔入任何一間分店。平台限流就停，唔密掃、唔繞過登入。",
+  "dish_rule": "菜式至少 3 人喺留言提過，先入「最多人推薦菜式」頭三（連提及人數同原帖證據）；未夠顯示「未夠數據」。帖主介紹菜式（author_dishes）同留言推薦菜式（recommended_dishes）分開記錄、分開標明，唔溝埋。",
+  "display_rule": "相關留言 >= 20 則而且來自 >= 2 帖，先顯示好評／中立／負評比例同樣本數；未夠門檻顯示「留言口碑：樣本不足（相關留言 X 則，來自 Y 帖）」，唔出比例扮評分。",
+  "min_posts_with_comments": 2,
+  "min_relevant_comments": 20,
+  "no_star_rating": true,
+  "relevant_comments_only": "只計講食物、服務、排隊、價錢價值嘅留言；純 emoji、tag 朋友、問地址、作者自己回覆、廣告留言、含糊到判斷唔可靠嘅留言全部剔走，唔計入 relevant_comments。"
+ },
+ "sample_note": "基於公開帖留言抽樣，唔係全量食評。2026-12-28起FB/IG/Threads帳戶已連接，用連接器讀公開帖留言原文；作者回覆、emoji、tag朋友、問地址、廣告、含糊留言剔走。明星/新聞帖留言偏差大，note標明。未夠相關20則+2帖顯示樣本不足；菜式>=3人提先入頭三。",
+ "updated_at": "2026-12-30"
 }
