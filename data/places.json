@@ -3238,9 +3238,477 @@
    "rating": null,
    "source_note": "Places 第三方資料，2026-12-30 查；評分唔係本站口碑",
    "website": "https://www.instagram.com/kachimushihk/"
+  },
+  {
+   "categories": [
+    "Cafe"
+   ],
+   "checked_at": "2026-12-31",
+   "hours": [
+    {
+     "close_time": "2000",
+     "day_of_week": "SUNDAY",
+     "open_time": "1000"
+    },
+    {
+     "close_time": "2000",
+     "day_of_week": "MONDAY",
+     "open_time": "0800"
+    },
+    {
+     "close_time": "2000",
+     "day_of_week": "TUESDAY",
+     "open_time": "0800"
+    },
+    {
+     "close_time": "2000",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "0800"
+    },
+    {
+     "close_time": "2000",
+     "day_of_week": "THURSDAY",
+     "open_time": "0800"
+    },
+    {
+     "close_time": "2000",
+     "day_of_week": "FRIDAY",
+     "open_time": "0800"
+    },
+    {
+     "close_time": "2000",
+     "day_of_week": "SATURDAY",
+     "open_time": "1000"
+    }
+   ],
+   "licence_no": "3163803196",
+   "name": "I'm Thirsty",
+   "num_rating": null,
+   "offerings": [],
+   "phone": "+852 6770 8012",
+   "place_id": "1055000799654417",
+   "places_name": "I’M Thirsty 渴喝",
+   "price_level": null,
+   "rating": null,
+   "source_note": "Places 第三方資料，2026-12-31 查；評分唔係本站口碑",
+   "website": null
+  },
+  {
+   "categories": [
+    "Cafe",
+    "Coffee Shop"
+   ],
+   "checked_at": "2026-12-31",
+   "hours": [
+    {
+     "close_time": "2200",
+     "day_of_week": "SUNDAY",
+     "open_time": "0930"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "MONDAY",
+     "open_time": "0930"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "TUESDAY",
+     "open_time": "0930"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "0930"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "THURSDAY",
+     "open_time": "0930"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "FRIDAY",
+     "open_time": "0930"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "SATURDAY",
+     "open_time": "0930"
+    }
+   ],
+   "licence_no": "2294807691",
+   "name": "PHI Coffee & Pancake (9)",
+   "num_rating": null,
+   "offerings": [
+    "梳芙厘班戟",
+    "海鮮意粉",
+    "意大利飯",
+    "漢堡",
+    "冬陰功"
+   ],
+   "phone": "+852 2608 0133",
+   "place_id": "3609655649324292",
+   "places_name": "PHI Coffee & Pancake (Yuen Long)",
+   "price_level": null,
+   "rating": null,
+   "source_note": "Places 第三方資料，2026-12-31 查；評分唔係本站口碑",
+   "website": "https://www.instagram.com/phi.coffee.pancake"
+  },
+  {
+   "categories": [
+    "Ramen Restaurant",
+    "Japanese Restaurant",
+    "Asian Restaurant",
+    "Restaurant"
+   ],
+   "checked_at": "2026-12-31",
+   "hours": [
+    {
+     "close_time": "2130",
+     "day_of_week": "SUNDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "MONDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "TUESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "THURSDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "FRIDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "SATURDAY",
+     "open_time": "1200"
+    }
+   ],
+   "licence_no": "3112805181",
+   "name": "富山麵家",
+   "num_rating": 358,
+   "offerings": [
+    "醬油拉麵",
+    "味噌拉麵",
+    "冷麵",
+    "叉燒",
+    "溏心蛋"
+   ],
+   "phone": "+852 5646 4503",
+   "place_id": "986465980210160",
+   "places_name": "Ramen Iroha",
+   "price_level": 2,
+   "rating": 3.8659217877095,
+   "source_note": "Places 第三方資料，2026-12-31 查；評分唔係本站口碑",
+   "website": "https://www.facebook.com/490686107661167"
+  },
+  {
+   "categories": [
+    "Cafe",
+    "Coffee Shop",
+    "Bistro",
+    "Restaurant"
+   ],
+   "checked_at": "2026-12-31",
+   "hours": [
+    {
+     "close_time": "1730",
+     "day_of_week": "MONDAY",
+     "open_time": "0830"
+    },
+    {
+     "close_time": "1730",
+     "day_of_week": "TUESDAY",
+     "open_time": "0830"
+    },
+    {
+     "close_time": "1730",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "0830"
+    },
+    {
+     "close_time": "1730",
+     "day_of_week": "THURSDAY",
+     "open_time": "0830"
+    },
+    {
+     "close_time": "1730",
+     "day_of_week": "FRIDAY",
+     "open_time": "0830"
+    },
+    {
+     "close_time": "1730",
+     "day_of_week": "SATURDAY",
+     "open_time": "0830"
+    }
+   ],
+   "licence_no": "3151803339",
+   "name": "Bischofia by MOod",
+   "num_rating": null,
+   "offerings": [
+    "雞胸",
+    "意粉",
+    "燕麥奶",
+    "三文魚",
+    "意大利飯"
+   ],
+   "phone": "+852 3188 3812",
+   "place_id": "1561668527695792",
+   "places_name": "Bischofia by Mood",
+   "price_level": 2,
+   "rating": null,
+   "source_note": "Places 第三方資料，2026-12-31 查；評分唔係本站口碑",
+   "website": "http://www.moodcatering.com/"
+  },
+  {
+   "categories": [
+    "Bar & Grill",
+    "Restaurant",
+    "Diner"
+   ],
+   "checked_at": "2026-12-31",
+   "hours": [
+    {
+     "close_time": "2200",
+     "day_of_week": "SUNDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "MONDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "TUESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "THURSDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "FRIDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "SATURDAY",
+     "open_time": "1200"
+    }
+   ],
+   "licence_no": "2251803766",
+   "name": "THE FLAME",
+   "num_rating": null,
+   "offerings": [
+    "肉眼扒",
+    "西冷",
+    "澳洲和牛",
+    "生蠔",
+    "芝士蛋糕"
+   ],
+   "phone": "+852 9232 9838",
+   "place_id": "1400148043811234",
+   "places_name": "The Flame Bar & Restaurant",
+   "price_level": 2,
+   "rating": null,
+   "source_note": "Places 第三方資料，2026-12-31 查；評分唔係本站口碑",
+   "website": "https://www.instagram.com/theflamebar.hk"
+  },
+  {
+   "categories": [
+    "Chinese Restaurant"
+   ],
+   "checked_at": "2026-12-31",
+   "hours": [
+    {
+     "close_time": "2130",
+     "day_of_week": "SUNDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "MONDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "TUESDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "THURSDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "FRIDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "SATURDAY",
+     "open_time": "1130"
+    }
+   ],
+   "licence_no": "3192802496",
+   "name": "民豐餃子·甜品",
+   "num_rating": null,
+   "offerings": [],
+   "phone": "+852 6013 6320",
+   "place_id": "1621876939549348",
+   "places_name": "民豐餃子甜品",
+   "price_level": null,
+   "rating": null,
+   "source_note": "Places 第三方資料，2026-12-31 查；評分唔係本站口碑",
+   "website": null
+  },
+  {
+   "categories": [
+    "Restaurant"
+   ],
+   "checked_at": "2026-12-31",
+   "hours": [
+    {
+     "close_time": "2300",
+     "day_of_week": "SUNDAY",
+     "open_time": "0500"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "MONDAY",
+     "open_time": "0500"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "TUESDAY",
+     "open_time": "0500"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "0500"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "THURSDAY",
+     "open_time": "0500"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "FRIDAY",
+     "open_time": "0500"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "SATURDAY",
+     "open_time": "0500"
+    }
+   ],
+   "licence_no": "2292804148",
+   "name": "新宏利粥麵",
+   "num_rating": null,
+   "offerings": [],
+   "phone": "+852 3018 9366",
+   "place_id": "1088261433403546",
+   "places_name": "新宏利粥麵 (路德圍店)",
+   "price_level": null,
+   "rating": null,
+   "source_note": "Places 第三方資料，2026-12-31 查；評分唔係本站口碑",
+   "website": null
+  },
+  {
+   "categories": [
+    "Ramen Restaurant",
+    "Restaurant",
+    "Japanese Restaurant"
+   ],
+   "checked_at": "2026-12-31",
+   "hours": [
+    {
+     "close_time": "2200",
+     "day_of_week": "SUNDAY",
+     "open_time": "1100"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "MONDAY",
+     "open_time": "1100"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "TUESDAY",
+     "open_time": "1100"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1100"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "THURSDAY",
+     "open_time": "1100"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "FRIDAY",
+     "open_time": "1100"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "SATURDAY",
+     "open_time": "1100"
+    }
+   ],
+   "licence_no": "2212822247",
+   "name": "一幻拉麵",
+   "num_rating": null,
+   "offerings": [
+    "味噌蝦湯拉麵",
+    "辛辣味噌蝦湯拉麵",
+    "鹽味蝦湯拉麵",
+    "醬油蝦湯拉麵",
+    "北海道牛乳牡蠣蝦湯拉麵"
+   ],
+   "phone": "+852 2789 3799",
+   "place_id": "470428516132012",
+   "places_name": "Ebisoba Ichigen",
+   "price_level": 2,
+   "rating": null,
+   "source_note": "Places 第三方資料，2026-12-31 查；評分唔係本站口碑",
+   "website": "http://www.ebisoba.com.hk/"
   }
  ],
- "source_note": "Places 第三方資料，2026-12-30 查；分店地址吻合先入，評分唔係本站口碑，唔含相片同評論原文",
+ "source_note": "Places 第三方資料，2026-12-31 查；分店地址吻合先入，評分唔係本站口碑，唔含相片同評論原文",
  "unmatched": [
   {
    "licence_no": "2263809576",
@@ -3333,7 +3801,35 @@
   {
    "licence_no": "2261200951",
    "name": "八木橋"
+  },
+  {
+   "licence_no": "2294808694",
+   "name": "Chef's Stage Kitchen"
+  },
+  {
+   "licence_no": "2212810824",
+   "name": "麵屋日和"
+  },
+  {
+   "licence_no": "3112810600",
+   "name": "達濠仔地道潮汕美食"
+  },
+  {
+   "licence_no": "2251810014",
+   "name": "TABLESPOON"
+  },
+  {
+   "licence_no": "2263806027",
+   "name": "新香園"
+  },
+  {
+   "licence_no": "2263806230",
+   "name": "泰亞萊海南雞專門店(深水埗店)"
+  },
+  {
+   "licence_no": "2263809318",
+   "name": "銀杏冰室"
   }
  ],
- "updated_at": "2026-12-30"
+ "updated_at": "2026-12-31"
 }

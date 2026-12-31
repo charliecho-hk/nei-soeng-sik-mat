@@ -2,8 +2,8 @@
  "entries": [
   {
    "licence_no": "2263809576",
-   "mentions_30d": 1,
-   "mentions_7d": 0,
+   "mentions_30d": 2,
+   "mentions_7d": 1,
    "name": "番茄師兄",
    "posts": [
     {
@@ -13,6 +13,14 @@
      "likes": null,
      "platform": "Threads",
      "url": "https://www.threads.com/@thebigeatsister/post/Dgbg9euk8w2"
+    },
+    {
+     "comments": 1,
+     "date": "2026-12-26",
+     "label": null,
+     "likes": 2,
+     "platform": "Threads",
+     "url": "https://www.threads.com/@minazzzhaha/post/DhabG5boxUr"
     }
    ]
   },
@@ -29,22 +37,6 @@
      "likes": 1,
      "platform": "Threads",
      "url": "https://www.threads.com/@thebigeatsister/post/DhMzlpBE0mu"
-    }
-   ]
-  },
-  {
-   "licence_no": "2212810611",
-   "mentions_30d": 1,
-   "mentions_7d": 0,
-   "name": "甘牌燒鵝",
-   "posts": [
-    {
-     "comments": 120,
-     "date": "2026-11-30",
-     "label": null,
-     "likes": 20000,
-     "platform": "Instagram",
-     "url": "https://www.instagram.com/p/DgXZDa8kmqB/"
     }
    ]
   },
@@ -130,18 +122,10 @@
   },
   {
    "licence_no": "2262817006",
-   "mentions_30d": 2,
-   "mentions_7d": 1,
+   "mentions_30d": 1,
+   "mentions_7d": 0,
    "name": "金西南米線",
    "posts": [
-    {
-     "comments": 4,
-     "date": "2026-11-30",
-     "label": null,
-     "likes": 110,
-     "platform": "Threads",
-     "url": "https://www.threads.com/@bycmedia.hk/post/DgXWyTbjd09"
-    },
     {
      "comments": null,
      "date": "2026-12-24",
@@ -149,22 +133,6 @@
      "likes": 5,
      "platform": "Instagram",
      "url": "https://www.instagram.com/p/DhUUs25lAZP/"
-    }
-   ]
-  },
-  {
-   "licence_no": "2212820700",
-   "mentions_30d": 1,
-   "mentions_7d": 0,
-   "name": "HOW to live well",
-   "posts": [
-    {
-     "comments": null,
-     "date": "2026-11-30",
-     "label": null,
-     "likes": null,
-     "platform": "Threads",
-     "url": "https://www.threads.com/@thebigeatsister/post/DgXayZEkx0c"
     }
    ]
   },
@@ -202,10 +170,18 @@
   },
   {
    "licence_no": "3163802324",
-   "mentions_30d": 1,
-   "mentions_7d": 0,
+   "mentions_30d": 3,
+   "mentions_7d": 1,
    "name": "PRIMARY",
    "posts": [
+    {
+     "comments": 8,
+     "date": "2026-12-01",
+     "label": null,
+     "likes": 170,
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/p/DgZ4FxcEli2/"
+    },
     {
      "comments": null,
      "date": "2026-12-15",
@@ -213,6 +189,14 @@
      "likes": 11,
      "platform": "Instagram",
      "url": "https://www.instagram.com/reel/Dg96zZ4z0Ms/"
+    },
+    {
+     "comments": null,
+     "date": "2026-12-30",
+     "label": null,
+     "likes": null,
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/reel/DhkCU0HvK8r/"
     }
    ]
   },
@@ -249,25 +233,9 @@
    ]
   },
   {
-   "licence_no": "3912811896",
-   "mentions_30d": 1,
-   "mentions_7d": 0,
-   "name": "Sunlit Mood Coffee",
-   "posts": [
-    {
-     "comments": 3,
-     "date": "2026-11-30",
-     "label": null,
-     "likes": 160,
-     "platform": "Instagram",
-     "url": "https://www.instagram.com/reel/DgWH0T7yCdD/"
-    }
-   ]
-  },
-  {
    "licence_no": "2261821491",
    "mentions_30d": 7,
-   "mentions_7d": 1,
+   "mentions_7d": 0,
    "name": "火土燒肉",
    "posts": [
     {
@@ -378,8 +346,8 @@
   },
   {
    "licence_no": "2292804838",
-   "mentions_30d": 2,
-   "mentions_7d": 0,
+   "mentions_30d": 4,
+   "mentions_7d": 1,
    "name": "牛大爺",
    "posts": [
     {
@@ -397,6 +365,22 @@
      "likes": 22,
      "platform": "Instagram",
      "url": "https://www.instagram.com/reel/DhH5goqRf1W/"
+    },
+    {
+     "comments": null,
+     "date": "2026-12-22",
+     "label": "餐廳自家宣傳",
+     "likes": 11,
+     "platform": "Facebook",
+     "url": "https://www.facebook.com/reel/1219333373860752/"
+    },
+    {
+     "comments": null,
+     "date": "2026-12-26",
+     "label": "餐廳自家宣傳",
+     "likes": 23,
+     "platform": "Facebook",
+     "url": "https://www.facebook.com/reel/1957456955216197/"
     }
    ]
   },
@@ -491,7 +475,7 @@
   {
    "licence_no": "2298803721",
    "mentions_30d": 1,
-   "mentions_7d": 1,
+   "mentions_7d": 0,
    "name": "EASE CAFE & DINER",
    "posts": [
     {
@@ -883,7 +867,7 @@
   {
    "licence_no": "3118812510",
    "mentions_30d": 1,
-   "mentions_7d": 1,
+   "mentions_7d": 0,
    "name": "Rizzy",
    "posts": [
     {
@@ -1161,30 +1145,6 @@
    ]
   },
   {
-   "licence_no": "2262818197",
-   "mentions_30d": 2,
-   "mentions_7d": 0,
-   "name": "老馮茶居",
-   "posts": [
-    {
-     "comments": 12,
-     "date": "2026-11-30",
-     "label": "宣傳帖（廣告與否未核實）",
-     "likes": 1500,
-     "platform": "Instagram",
-     "url": "https://www.instagram.com/reel/DgXF65dT2Vx/"
-    },
-    {
-     "comments": null,
-     "date": "2026-11-30",
-     "label": "宣傳帖（廣告與否未核實）",
-     "likes": 14,
-     "platform": "Facebook",
-     "url": "https://www.facebook.com/reel/29939379282324115/"
-    }
-   ]
-  },
-  {
    "licence_no": "2262818717",
    "mentions_30d": 1,
    "mentions_7d": 0,
@@ -1250,18 +1210,10 @@
   },
   {
    "licence_no": "3962807579",
-   "mentions_30d": 2,
+   "mentions_30d": 1,
    "mentions_7d": 1,
    "name": "港御甜品",
    "posts": [
-    {
-     "comments": null,
-     "date": "2026-11-30",
-     "label": null,
-     "likes": null,
-     "platform": "Facebook",
-     "url": "https://www.facebook.com/reel/1899825681010965/"
-    },
     {
      "comments": 12,
      "date": "2026-12-28",
@@ -1487,13 +1439,493 @@
      "url": "https://www.facebook.com/mgv.hk.lifestyle/posts/pfbid0MnUTBRYzUjiPNyFYJeyPkcGd1XueFL9hMMUupPervqhtgReyBfiZxHWT1swpKaSTl"
     }
    ]
+  },
+  {
+   "licence_no": "2212810824",
+   "mentions_30d": 1,
+   "mentions_7d": 1,
+   "name": "麵屋日和",
+   "posts": [
+    {
+     "comments": null,
+     "date": "2026-12-29",
+     "label": null,
+     "likes": null,
+     "platform": "Threads",
+     "url": "https://www.threads.com/@emoly0226/post/DhiSeblADQy"
+    }
+   ]
+  },
+  {
+   "licence_no": "3112810600",
+   "mentions_30d": 1,
+   "mentions_7d": 0,
+   "name": "達濠仔地道潮汕美食",
+   "posts": [
+    {
+     "comments": 7,
+     "date": "2026-12-23",
+     "label": null,
+     "likes": 49,
+     "platform": "Threads",
+     "url": "https://www.threads.com/@agirlovesharing_/post/DhRi3lHkyt6"
+    }
+   ]
+  },
+  {
+   "licence_no": "3112805181",
+   "mentions_30d": 3,
+   "mentions_7d": 0,
+   "name": "富山麵家",
+   "posts": [
+    {
+     "comments": 1,
+     "date": "2026-12-02",
+     "label": null,
+     "likes": 57,
+     "platform": "Facebook",
+     "url": "https://www.facebook.com/dolphin.bluesky/posts/pfbid02F3pgmCegMatxGyv5Ktn9HJRG4KF5umbf2v6jm6XumpUoCY6sqi7BKGfv31ADCagJl"
+    },
+    {
+     "comments": null,
+     "date": "2026-12-02",
+     "label": "宣傳帖（廣告與否未核實）",
+     "likes": 2,
+     "platform": "Facebook",
+     "url": "https://www.facebook.com/reel/1727765422390316/"
+    },
+    {
+     "comments": null,
+     "date": "2026-12-22",
+     "label": "宣傳帖（廣告與否未核實）",
+     "likes": 8,
+     "platform": "Threads",
+     "url": "https://www.threads.com/@foodie_cyril/post/DhQTOhQIw9R"
+    }
+   ]
+  },
+  {
+   "licence_no": "2251810014",
+   "mentions_30d": 3,
+   "mentions_7d": 1,
+   "name": "TABLESPOON",
+   "posts": [
+    {
+     "comments": 2,
+     "date": "2026-12-11",
+     "label": "宣傳帖（廣告與否未核實）",
+     "likes": 47,
+     "platform": "Threads",
+     "url": "https://www.threads.com/@k_p0k1/post/DgzmIXOjkDu"
+    },
+    {
+     "comments": 42,
+     "date": "2026-12-11",
+     "label": "宣傳帖（廣告與否未核實）",
+     "likes": 480,
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/reel/DgzhI8IRNVQ/"
+    },
+    {
+     "comments": 5,
+     "date": "2026-12-29",
+     "label": null,
+     "likes": 200,
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/reel/DhheBydzikK/"
+    }
+   ]
+  },
+  {
+   "licence_no": "3151803339",
+   "mentions_30d": 1,
+   "mentions_7d": 0,
+   "name": "Bischofia by MOod",
+   "posts": [
+    {
+     "comments": 2,
+     "date": "2026-12-23",
+     "label": "餐廳自家宣傳",
+     "likes": 14,
+     "platform": "Threads",
+     "url": "https://www.threads.com/@bischofiabymood/post/DhS3B3DEthK"
+    }
+   ]
+  },
+  {
+   "licence_no": "2251803766",
+   "mentions_30d": 1,
+   "mentions_7d": 0,
+   "name": "THE FLAME",
+   "posts": [
+    {
+     "comments": 4,
+     "date": "2026-12-02",
+     "label": "餐廳自家宣傳",
+     "likes": 26,
+     "platform": "Threads",
+     "url": "https://www.threads.com/@theflamebar.hk/post/DgbzxpgkQPn"
+    }
+   ]
+  },
+  {
+   "licence_no": "2263806027",
+   "mentions_30d": 1,
+   "mentions_7d": 0,
+   "name": "新香園",
+   "posts": [
+    {
+     "comments": 7,
+     "date": "2026-12-11",
+     "label": null,
+     "likes": 10,
+     "platform": "Threads",
+     "url": "https://www.threads.com/@yukkam.chau/post/DgzVUfRn_G5"
+    }
+   ]
+  },
+  {
+   "licence_no": "2263806230",
+   "mentions_30d": 1,
+   "mentions_7d": 0,
+   "name": "泰亞萊海南雞專門店(深水埗店)",
+   "posts": [
+    {
+     "comments": 1,
+     "date": "2026-12-19",
+     "label": null,
+     "likes": 2,
+     "platform": "Threads",
+     "url": "https://www.threads.com/@liu.chaoren/post/DhIeXekAUIk"
+    }
+   ]
+  },
+  {
+   "licence_no": "2263809318",
+   "mentions_30d": 1,
+   "mentions_7d": 0,
+   "name": "銀杏冰室",
+   "posts": [
+    {
+     "comments": null,
+     "date": "2026-12-14",
+     "label": null,
+     "likes": 5,
+     "platform": "Threads",
+     "url": "https://www.threads.com/@the_letter_220/post/Dg6bj1JmvGF"
+    }
+   ]
+  },
+  {
+   "licence_no": "3192802496",
+   "mentions_30d": 1,
+   "mentions_7d": 0,
+   "name": "民豐餃子·甜品",
+   "posts": [
+    {
+     "comments": 1,
+     "date": "2026-12-15",
+     "label": "宣傳帖（廣告與否未核實）",
+     "likes": 33,
+     "platform": "Threads",
+     "url": "https://www.threads.com/@ah7ng/post/Dg9Ua5yH3VZ"
+    }
+   ]
+  },
+  {
+   "licence_no": "2292804148",
+   "mentions_30d": 1,
+   "mentions_7d": 1,
+   "name": "新宏利粥麵",
+   "posts": [
+    {
+     "comments": null,
+     "date": "2026-12-30",
+     "label": null,
+     "likes": null,
+     "platform": "Threads",
+     "url": "https://www.threads.com/@kwaifong8/post/DhkoBNBDGNg"
+    }
+   ]
+  },
+  {
+   "licence_no": "2212822247",
+   "mentions_30d": 1,
+   "mentions_7d": 0,
+   "name": "一幻拉麵",
+   "posts": [
+    {
+     "comments": 2,
+     "date": "2026-12-15",
+     "label": "宣傳帖（廣告與否未核實）",
+     "likes": 32,
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/reel/Dg9niCayNj_/"
+    }
+   ]
+  },
+  {
+   "licence_no": "3112807716",
+   "mentions_30d": 1,
+   "mentions_7d": 1,
+   "name": "THE OLD BOOK STORE",
+   "posts": [
+    {
+     "comments": null,
+     "date": "2026-12-30",
+     "label": null,
+     "likes": null,
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/p/DhlDbk2mRDm/"
+    }
+   ]
+  },
+  {
+   "licence_no": "2212816512",
+   "mentions_30d": 1,
+   "mentions_7d": 1,
+   "name": "CASAMIGOS",
+   "posts": [
+    {
+     "comments": null,
+     "date": "2026-12-30",
+     "label": null,
+     "likes": null,
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/p/DhfIgd3jMhl/"
+    }
+   ]
+  },
+  {
+   "licence_no": "3851811599",
+   "mentions_30d": 1,
+   "mentions_7d": 1,
+   "name": "麵処一絆",
+   "posts": [
+    {
+     "comments": null,
+     "date": "2026-12-29",
+     "label": null,
+     "likes": 1,
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/reel/DhiMwqlTetg/"
+    }
+   ]
+  },
+  {
+   "licence_no": "2263802937",
+   "mentions_30d": 1,
+   "mentions_7d": 0,
+   "name": "漢發麵家",
+   "posts": [
+    {
+     "comments": 11,
+     "date": "2026-12-09",
+     "label": null,
+     "likes": 170,
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/reel/DgubDSpBi7S/"
+    }
+   ]
+  },
+  {
+   "licence_no": "2292808751",
+   "mentions_30d": 1,
+   "mentions_7d": 0,
+   "name": "共度一燒",
+   "posts": [
+    {
+     "comments": 69,
+     "date": "2026-12-21",
+     "label": "宣傳帖（廣告與否未核實）",
+     "likes": 290,
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/reel/DhNXB57ip26/"
+    }
+   ]
+  },
+  {
+   "licence_no": "2292810244",
+   "mentions_30d": 1,
+   "mentions_7d": 0,
+   "name": "醉潮館2",
+   "posts": [
+    {
+     "comments": 5,
+     "date": "2026-12-20",
+     "label": "宣傳帖（廣告與否未核實）",
+     "likes": 390,
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/reel/DhK6Cb-zSqE/"
+    }
+   ]
+  },
+  {
+   "licence_no": "2292807651",
+   "mentions_30d": 1,
+   "mentions_7d": 0,
+   "name": "燒烤堂",
+   "posts": [
+    {
+     "comments": 2,
+     "date": "2026-12-05",
+     "label": "宣傳帖（廣告與否未核實）",
+     "likes": 390,
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/reel/DgjgyOMz70k/"
+    }
+   ]
+  },
+  {
+   "licence_no": "2292800757",
+   "mentions_30d": 1,
+   "mentions_7d": 1,
+   "name": "扒王之王",
+   "posts": [
+    {
+     "comments": null,
+     "date": "2026-12-25",
+     "label": null,
+     "likes": 390,
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/p/DhW39iqnwLc/"
+    }
+   ]
+  },
+  {
+   "licence_no": "2251809010",
+   "mentions_30d": 1,
+   "mentions_7d": 1,
+   "name": "PHI Coffee & Pancake (7)",
+   "posts": [
+    {
+     "comments": null,
+     "date": "2026-12-30",
+     "label": null,
+     "likes": null,
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/p/DhkNc4Iozo6/"
+    }
+   ]
+  },
+  {
+   "licence_no": "2292804306",
+   "mentions_30d": 1,
+   "mentions_7d": 0,
+   "name": "燒皇燒烤專門店",
+   "posts": [
+    {
+     "comments": 3,
+     "date": "2026-12-08",
+     "label": "宣傳帖（廣告與否未核實）",
+     "likes": 110,
+     "platform": "Facebook",
+     "url": "https://www.facebook.com/reel/2914854468885298/"
+    }
+   ]
+  },
+  {
+   "licence_no": "2292809967",
+   "mentions_30d": 1,
+   "mentions_7d": 0,
+   "name": "新宏利粥麵",
+   "posts": [
+    {
+     "comments": null,
+     "date": "2026-12-22",
+     "label": null,
+     "likes": null,
+     "platform": "Facebook",
+     "url": "https://www.facebook.com/eatliveplay.tsuenwan/posts/pfbid02rtyZuhveV76eGpx4KM7jLjEqR8RBewbuJtLQqKLswYBJfAKEfTkevBC9QoHtiToDl"
+    }
+   ]
+  },
+  {
+   "licence_no": "2212813188",
+   "mentions_30d": 1,
+   "mentions_7d": 0,
+   "name": "Sushi N",
+   "posts": [
+    {
+     "comments": null,
+     "date": "2026-12-05",
+     "label": null,
+     "likes": null,
+     "platform": "Facebook",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0axBCDZf41b2CC6DLm3rgtg8xEzWjPdw4wJ8aHv81eFCkADrCGjmBDZyUTcgRs1rbl&id=100088461645654"
+    }
+   ]
+  },
+  {
+   "licence_no": "3851811359",
+   "mentions_30d": 1,
+   "mentions_7d": 0,
+   "name": "XOXO MIKA",
+   "posts": [
+    {
+     "comments": null,
+     "date": "2026-12-08",
+     "label": null,
+     "likes": 2,
+     "platform": "Facebook",
+     "url": "https://www.facebook.com/ka.s.wu.3/posts/pfbid02EbcewCzURZHsELGFt8Vt1PEy2tCuDZGANCD46AgExrXbhMmTznvJcEB6PURMCayXl"
+    }
+   ]
+  },
+  {
+   "licence_no": "2251805683",
+   "mentions_30d": 1,
+   "mentions_7d": 0,
+   "name": "COZI DELI",
+   "posts": [
+    {
+     "comments": null,
+     "date": "2026-12-11",
+     "label": null,
+     "likes": null,
+     "platform": "Facebook",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0yz9U7SomdfQD54T1T6FRu33ZpgzcpfykSz38gw84bgMNKK6HZfQdWjX2D84Dhiuml&id=61597632380497"
+    }
+   ]
+  },
+  {
+   "licence_no": "2251810069",
+   "mentions_30d": 1,
+   "mentions_7d": 0,
+   "name": "FOODHALL BY MOON THAI",
+   "posts": [
+    {
+     "comments": null,
+     "date": "2026-12-11",
+     "label": "餐廳自家宣傳",
+     "likes": 1,
+     "platform": "Facebook",
+     "url": "https://www.facebook.com/foodhallbymoonthai/posts/pfbid02T85m6J3hJ7nwoPr2RTaopXXHYvu27ECSzQr91BeLoChPpbR4BRcXqfEFKDfESvhHl"
+    }
+   ]
+  },
+  {
+   "licence_no": "3892810814",
+   "mentions_30d": 1,
+   "mentions_7d": 1,
+   "name": "米香館",
+   "posts": [
+    {
+     "comments": null,
+     "date": "2026-12-30",
+     "label": null,
+     "likes": 1,
+     "platform": "Facebook",
+     "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0PafqPBHJTDE8VrgVyWKCL1n5WDVwX6QJWzFWS5wkvPHcU2LsoMZfLxGTTMe6a98fl&id=61574195341022"
+    }
+   ]
   }
  ],
  "ranking_method": "排序依次按：近30日提及次數、近7日提及次數、已知互動量（likes+comments，只計查到嘅數）、最近帖日期。互動量未知嘅帖顯示「未知」，唔當 0；排序時未知互動唔加分，所以排名可能低估嗰啲帖。熱度本身唔出好評比例，唔扮精確分數；留言口碑另按門檻（相關留言>=20則且>=2帖）喺 reputation.json 顯示，未夠顯示樣本不足。",
- "sample_note": "基於公開帖抽樣，唔係全量食評。2026-12-27試掃6查詢去重55帖；2026-12-28回掃近30日189帖（Threads48、IG75、FB66）；2026-12-28每日掃描12查詢（每平台4，黃大仙/將軍澳/葵芳/天水圍輪換）返回87帖，新增高信心配對14帖13間；2026-12-29每日掃描12查詢（每平台4，上環/九龍城/屯門/大埔輪換）返回83帖，新增高信心配對32帖24間。只列高信心配對到指定牌照記錄嘅餐廳；廣告/自家宣傳帖有標明。掃唔晒全個平台，會漏。2026-12-30每日掃描12查詢（每平台4，旺角點心/尖沙咀燒肉/沙田cafe/元朗宵夜輪換）返回92帖，新增高信心配對27帖18間新餐廳（另3間已有熱推加帖）。",
- "updated_at": "2026-12-30",
+ "sample_note": "基於公開帖抽樣，唔係全量食評。2026-12-27試掃6查詢去重55帖；2026-12-28回掃近30日189帖（Threads48、IG75、FB66）；2026-12-28每日掃描12查詢（每平台4，黃大仙/將軍澳/葵芳/天水圍輪換）返回87帖，新增高信心配對14帖13間；2026-12-29每日掃描12查詢（每平台4，上環/九龍城/屯門/大埔輪換）返回83帖，新增高信心配對32帖24間。只列高信心配對到指定牌照記錄嘅餐廳；廣告/自家宣傳帖有標明。掃唔晒全個平台，會漏。2026-12-30每日掃描12查詢（每平台4，旺角點心/尖沙咀燒肉/沙田cafe/元朗宵夜輪換）返回92帖，新增高信心配對27帖18間新餐廳（另3間已有熱推加帖）。2026-12-31每日掃描12查詢（每平台4，銅鑼灣拉麵/深水埗茶餐廳/觀塘一人食/荃灣宵夜輪換）返回111帖（頭10計：Threads33、IG40、FB38），新增高信心配對37帖28間新餐廳（另3間已有熱推加帖），過期移出7帖。",
+ "updated_at": "2026-12-31",
  "windows": {
-  "last_30_days_from": "2026-11-30",
-  "last_7_days_from": "2026-12-24"
+  "last_30_days_from": "2026-12-01",
+  "last_7_days_from": "2026-12-25"
  }
 }
