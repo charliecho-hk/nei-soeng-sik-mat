@@ -1529,6 +1529,25 @@
      "mentions": 1,
      "source": "official",
      "verified_at": "2026-12-28"
+    },
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@pickforyouhk/post/DhM1OK5jMKB",
+      "https://www.instagram.com/p/DhNJHyxiAMY/"
+     ],
+     "label": "台灣菜",
+     "mentions": 2,
+     "promo_note": "其中1帖係餐廳自家宣傳，唔單獨確認",
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/DhNJHyxiAMY/"
+     ],
+     "label": "火鍋",
+     "mentions": 1,
+     "promo_note": "餐廳自家宣傳帖，唔單獨確認",
+     "source": "post"
     }
    ],
    "dishes": [
@@ -1558,11 +1577,19 @@
      "name": "台灣牛肉麵",
      "source": "official",
      "verified_at": "2026-12-28"
+    },
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@pickforyouhk/post/DhM1OK5jMKB"
+     ],
+     "mentions": 1,
+     "name": "滿腹牛肉套餐",
+     "source": "author"
     }
    ],
    "licence_no": "2211809391",
    "name": "台沐",
-   "updated_at": "2026-12-28"
+   "updated_at": "2027-01-01"
   },
   {
    "categories": [
@@ -1666,6 +1693,38 @@
      "label": "Pizza",
      "mentions": 1,
      "source": "author"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/DhMrXAnEy44/"
+     ],
+     "label": "cafe／咖啡",
+     "mentions": 1,
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/DhMrXAnEy44/"
+     ],
+     "label": "西餐",
+     "mentions": 1,
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/DhMrXAnEy44/"
+     ],
+     "label": "漢堡",
+     "mentions": 1,
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/DhMrXAnEy44/"
+     ],
+     "label": "甜品",
+     "mentions": 1,
+     "source": "post"
     }
    ],
    "dishes": [
@@ -1700,11 +1759,35 @@
      "mentions": 1,
      "name": "意大利帕馬火腿芝麻菜薄餅",
      "source": "author"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/DhMrXAnEy44/"
+     ],
+     "mentions": 1,
+     "name": "溫泉蛋卡邦尼意粉",
+     "source": "author"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/DhMrXAnEy44/"
+     ],
+     "mentions": 1,
+     "name": "牛肉漢堡包",
+     "source": "author"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/DhMrXAnEy44/"
+     ],
+     "mentions": 1,
+     "name": "巴斯克蛋糕",
+     "source": "author"
     }
    ],
    "licence_no": "2298803721",
    "name": "EASE CAFE & DINER",
-   "updated_at": "2026-12-28"
+   "updated_at": "2027-01-01"
   },
   {
    "categories": [
@@ -3992,6 +4075,542 @@
    "licence_no": "2251810069",
    "name": "FOODHALL BY MOON THAI",
    "updated_at": "2026-12-31"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@food__liv__chiikawa/post/Dgua8FcEoRR"
+     ],
+     "label": "茶餐廳",
+     "mentions": 1,
+     "source": "post"
+    }
+   ],
+   "dishes": [
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@food__liv__chiikawa/post/Dgua8FcEoRR"
+     ],
+     "mentions": 1,
+     "name": "炸雞髀薯條",
+     "source": "author"
+    },
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@food__liv__chiikawa/post/Dgua8FcEoRR"
+     ],
+     "mentions": 1,
+     "name": "沙爹牛肉西多士",
+     "source": "author"
+    }
+   ],
+   "licence_no": "2218800791",
+   "name": "新可樂",
+   "updated_at": "2027-01-01"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@winkietong_pastrychef/post/DgkDpGmks2c"
+     ],
+     "label": "西餐",
+     "mentions": 1,
+     "source": "post"
+    }
+   ],
+   "dishes": [
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@winkietong_pastrychef/post/DgkDpGmks2c"
+     ],
+     "mentions": 1,
+     "name": "Dry Aged Black Angus Picanha",
+     "source": "author"
+    }
+   ],
+   "licence_no": "2218815742",
+   "name": "Picanhas’",
+   "updated_at": "2027-01-01"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@instagourmethk/post/DhN0IFfk4K6"
+     ],
+     "label": "點心",
+     "mentions": 1,
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@instagourmethk/post/DhN0IFfk4K6"
+     ],
+     "label": "燒味",
+     "mentions": 1,
+     "source": "post"
+    }
+   ],
+   "dishes": [],
+   "licence_no": "3811812068",
+   "name": "楊門小點",
+   "updated_at": "2027-01-01"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@agnes_storytelling/post/DhcImdlG_1G",
+      "https://www.facebook.com/cfqlai/posts/pfbid03648rwx1jvzLYQ3JKSA746vdgmPmC8W9NLQu1uWorYfqXSf9byqYLGhMa3Besab7ul"
+     ],
+     "label": "點心",
+     "mentions": 2,
+     "source": "post"
+    }
+   ],
+   "dishes": [
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@agnes_storytelling/post/DhcImdlG_1G",
+      "https://www.facebook.com/cfqlai/posts/pfbid03648rwx1jvzLYQ3JKSA746vdgmPmC8W9NLQu1uWorYfqXSf9byqYLGhMa3Besab7ul"
+     ],
+     "mentions": 2,
+     "name": "合桃叉燒酥",
+     "source": "comment"
+    },
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@agnes_storytelling/post/DhcImdlG_1G",
+      "https://www.facebook.com/cfqlai/posts/pfbid03648rwx1jvzLYQ3JKSA746vdgmPmC8W9NLQu1uWorYfqXSf9byqYLGhMa3Besab7ul"
+     ],
+     "mentions": 1,
+     "name": "灌湯餃",
+     "source": "author"
+    }
+   ],
+   "licence_no": "2211801713",
+   "name": "鳳城",
+   "updated_at": "2027-01-01"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@t.a.k.a.life/post/DhUS1YnmcdL"
+     ],
+     "label": "冰室",
+     "mentions": 1,
+     "source": "post"
+    }
+   ],
+   "dishes": [],
+   "licence_no": "2211807988",
+   "name": "半島冰室",
+   "updated_at": "2027-01-01"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/Dguu0--Jc56/"
+     ],
+     "label": "西餐",
+     "mentions": 1,
+     "promo_note": "宣傳性質帖",
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/Dguu0--Jc56/"
+     ],
+     "label": "海鮮",
+     "mentions": 1,
+     "promo_note": "宣傳性質帖",
+     "source": "post"
+    }
+   ],
+   "dishes": [],
+   "licence_no": "3818820929",
+   "name": "Chopsticks Club",
+   "updated_at": "2027-01-01"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/DhILb-1N0E4/"
+     ],
+     "label": "西餐",
+     "mentions": 1,
+     "promo_note": "宣傳性質帖",
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/DhILb-1N0E4/"
+     ],
+     "label": "日本菜",
+     "mentions": 1,
+     "promo_note": "宣傳性質帖",
+     "source": "post"
+    }
+   ],
+   "dishes": [],
+   "licence_no": "2218812433",
+   "name": "ARBOR",
+   "updated_at": "2027-01-01"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/DgsTifDEfaU/",
+      "https://www.facebook.com/sinmamaftm/posts/pfbid02R17RBcwGGjQHn74iGWNMus4NUYV95HRKHMw3iurJqMwpLZYM6tRnwUD5bYfXbbSml"
+     ],
+     "label": "西餐",
+     "mentions": 2,
+     "promo_note": "同一作者跨平台兩帖，唔算兩個獨立來源",
+     "source": "post"
+    }
+   ],
+   "dishes": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/DgsTifDEfaU/",
+      "https://www.facebook.com/sinmamaftm/posts/pfbid02R17RBcwGGjQHn74iGWNMus4NUYV95HRKHMw3iurJqMwpLZYM6tRnwUD5bYfXbbSml"
+     ],
+     "mentions": 1,
+     "name": "安格斯牛肉千層麵",
+     "source": "author"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/DgsTifDEfaU/"
+     ],
+     "mentions": 1,
+     "name": "Signature Tiramisu",
+     "source": "comment"
+    }
+   ],
+   "licence_no": "2218804605",
+   "name": "ABBRACCIO",
+   "updated_at": "2027-01-01"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/DgrXgBosrZ7/",
+      "https://www.instagram.com/reel/DhjwURMyz9l/",
+      "https://www.instagram.com/p/DgrZpxZEYrf/"
+     ],
+     "label": "日本菜",
+     "mentions": 3,
+     "promo_note": "其中1帖係宣傳性質帖，另2帖非宣傳",
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/DhjwURMyz9l/"
+     ],
+     "label": "串燒／燒烤",
+     "mentions": 1,
+     "source": "post"
+    }
+   ],
+   "dishes": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/DgrXgBosrZ7/"
+     ],
+     "mentions": 1,
+     "name": "三文魚籽親子丼",
+     "source": "author"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/DgrZpxZEYrf/"
+     ],
+     "mentions": 1,
+     "name": "濃蝦汁赤蝦意大利飯",
+     "source": "author"
+    }
+   ],
+   "licence_no": "2211810252",
+   "name": "KAGA IZAKAYA",
+   "updated_at": "2027-01-01"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/DhUvxTXRpc4/"
+     ],
+     "label": "燒味",
+     "mentions": 1,
+     "promo_note": "宣傳性質帖",
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/DhUvxTXRpc4/"
+     ],
+     "label": "冰室",
+     "mentions": 1,
+     "promo_note": "宣傳性質帖",
+     "source": "post"
+    }
+   ],
+   "dishes": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/DhUvxTXRpc4/"
+     ],
+     "mentions": 1,
+     "name": "燒鵝髀飯",
+     "source": "author"
+    }
+   ],
+   "licence_no": "2211805195",
+   "name": "棋子燒鵝冰室",
+   "updated_at": "2027-01-01"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/Dgki1Riz3d8/",
+      "https://www.facebook.com/reel/1619101460260895/"
+     ],
+     "label": "茶餐廳",
+     "mentions": 2,
+     "promo_note": "同一作者跨平台兩帖，唔算兩個獨立來源",
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/Dgki1Riz3d8/",
+      "https://www.facebook.com/reel/1619101460260895/"
+     ],
+     "label": "煲仔飯",
+     "mentions": 2,
+     "promo_note": "同一作者跨平台兩帖，唔算兩個獨立來源",
+     "source": "post"
+    }
+   ],
+   "dishes": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/Dgki1Riz3d8/",
+      "https://www.facebook.com/reel/1619101460260895/"
+     ],
+     "mentions": 1,
+     "name": "白鱔煲仔飯",
+     "source": "author"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/Dgki1Riz3d8/",
+      "https://www.facebook.com/reel/1619101460260895/"
+     ],
+     "mentions": 1,
+     "name": "粟米斑腩煲",
+     "source": "author"
+    }
+   ],
+   "licence_no": "2211063449",
+   "name": "樂德",
+   "updated_at": "2027-01-01"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/DhPvIgBBMm1/"
+     ],
+     "label": "米線",
+     "mentions": 1,
+     "promo_note": "宣傳性質帖",
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/DhPvIgBBMm1/"
+     ],
+     "label": "火鍋",
+     "mentions": 1,
+     "promo_note": "宣傳性質帖",
+     "source": "post"
+    }
+   ],
+   "dishes": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/DhPvIgBBMm1/"
+     ],
+     "mentions": 1,
+     "name": "招牌豬骨米湯米線",
+     "source": "author"
+    }
+   ],
+   "licence_no": "3811812086",
+   "name": "米籽",
+   "updated_at": "2027-01-01"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/DhF7H6gy6oM/"
+     ],
+     "label": "西餐",
+     "mentions": 1,
+     "source": "post"
+    }
+   ],
+   "dishes": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/DhF7H6gy6oM/"
+     ],
+     "mentions": 1,
+     "name": "雪梨甜品",
+     "source": "author"
+    }
+   ],
+   "licence_no": "2298806988",
+   "name": "Bistro La Baie",
+   "updated_at": "2027-01-01"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/Dgw7DJgOqLa/"
+     ],
+     "label": "日本菜",
+     "mentions": 1,
+     "promo_note": "宣傳性質帖",
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/Dgw7DJgOqLa/"
+     ],
+     "label": "壽司",
+     "mentions": 1,
+     "promo_note": "宣傳性質帖",
+     "source": "post"
+    }
+   ],
+   "dishes": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/Dgw7DJgOqLa/"
+     ],
+     "mentions": 1,
+     "name": "權八料理長會席料理",
+     "source": "author"
+    }
+   ],
+   "licence_no": "2261822175",
+   "name": "權八",
+   "updated_at": "2027-01-01"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.facebook.com/euniceppp/posts/pfbid02pqvnWrqBvx8eotUFbXaX5W6Ti1F34QLQEDAsGa9cDXXW5Do4952aCFCZT8SKn1Efl"
+     ],
+     "label": "西班牙菜",
+     "mentions": 1,
+     "source": "post"
+    }
+   ],
+   "dishes": [
+    {
+     "evidence_urls": [
+      "https://www.facebook.com/euniceppp/posts/pfbid02pqvnWrqBvx8eotUFbXaX5W6Ti1F34QLQEDAsGa9cDXXW5Do4952aCFCZT8SKn1Efl"
+     ],
+     "mentions": 1,
+     "name": "香脆小椰菜炒西班牙紅椒香腸",
+     "source": "author"
+    }
+   ],
+   "licence_no": "2218816277",
+   "name": "EL CERDO",
+   "updated_at": "2027-01-01"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.facebook.com/reel/1723763059337321/"
+     ],
+     "label": "粵菜／中菜",
+     "mentions": 1,
+     "source": "post"
+    }
+   ],
+   "dishes": [],
+   "licence_no": "2218820164",
+   "name": "中環飯店",
+   "updated_at": "2027-01-01"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.facebook.com/ufoodfans/posts/pfbid02hvbSdaef39RXaUDuFCkXBd2vPvdutLXGXsiwkfDorgUoo9wZsWYvy7SWXy36GEiPl"
+     ],
+     "label": "日本菜",
+     "mentions": 1,
+     "promo_note": "宣傳性質帖",
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.facebook.com/ufoodfans/posts/pfbid02hvbSdaef39RXaUDuFCkXBd2vPvdutLXGXsiwkfDorgUoo9wZsWYvy7SWXy36GEiPl"
+     ],
+     "label": "壽司",
+     "mentions": 1,
+     "promo_note": "宣傳性質帖",
+     "source": "post"
+    }
+   ],
+   "dishes": [
+    {
+     "evidence_urls": [
+      "https://www.facebook.com/ufoodfans/posts/pfbid02hvbSdaef39RXaUDuFCkXBd2vPvdutLXGXsiwkfDorgUoo9wZsWYvy7SWXy36GEiPl"
+     ],
+     "mentions": 1,
+     "name": "江戶前Omakase",
+     "source": "author"
+    }
+   ],
+   "licence_no": "2218820571",
+   "name": "金木犀",
+   "updated_at": "2027-01-01"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.facebook.com/hongkongracingpost/posts/pfbid02LWKESEnrHrHgjdbeoiLM2zEvsu6tKnCjL6JzRVkMQwYqdkAFDF7JXF7u8NJBxgyjl"
+     ],
+     "label": "西餐",
+     "mentions": 1,
+     "promo_note": "宣傳性質帖",
+     "source": "post"
+    }
+   ],
+   "dishes": [],
+   "licence_no": "2218817252",
+   "name": "Tic Tac Room",
+   "updated_at": "2027-01-01"
   }
  ],
  "rules": {
@@ -4065,5 +4684,5 @@
   "法國菜"
  ],
  "taxonomy_note": "固定分類表，同網站店名估計字典（FOOD_RULES）對齊；唔自創無限標籤。新分類要先加落分類表同字典先可以用。",
- "updated_at": "2026-12-31"
+ "updated_at": "2027-01-01"
 }
