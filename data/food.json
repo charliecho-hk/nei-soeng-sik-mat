@@ -4611,6 +4611,512 @@
    "licence_no": "2218817252",
    "name": "Tic Tac Room",
    "updated_at": "2027-01-01"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@tt_foodielife/post/DhqL1yTnavj"
+     ],
+     "label": "粵菜／中菜",
+     "mentions": 1,
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@tt_foodielife/post/DhqL1yTnavj"
+     ],
+     "label": "川菜／麻辣",
+     "mentions": 1,
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@tt_foodielife/post/DhqL1yTnavj"
+     ],
+     "label": "潮州菜",
+     "mentions": 1,
+     "source": "post"
+    }
+   ],
+   "dishes": [
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@tt_foodielife/post/DhqL1yTnavj"
+     ],
+     "mentions": 1,
+     "name": "金牌紅花酸菜桂花魚",
+     "source": "author"
+    },
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@tt_foodielife/post/DhqL1yTnavj"
+     ],
+     "mentions": 1,
+     "name": "茶燻樟茶鴨",
+     "source": "author"
+    }
+   ],
+   "licence_no": "2212819201",
+   "name": "紅花匯",
+   "updated_at": "2027-01-02"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@pig.findeat/post/DhRtnOMEVYd"
+     ],
+     "label": "日本菜",
+     "mentions": 1,
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@pig.findeat/post/DhRtnOMEVYd"
+     ],
+     "label": "壽司",
+     "mentions": 1,
+     "source": "post"
+    }
+   ],
+   "dishes": [
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@pig.findeat/post/DhRtnOMEVYd"
+     ],
+     "mentions": 1,
+     "name": "刺身海鮮丼定食",
+     "source": "author"
+    },
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@pig.findeat/post/DhRtnOMEVYd"
+     ],
+     "mentions": 1,
+     "name": "和風炸雞",
+     "source": "author"
+    }
+   ],
+   "licence_no": "2297805270",
+   "name": "木子",
+   "updated_at": "2027-01-02"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@mrgohk/post/DhUEobbjxvv"
+     ],
+     "label": "西餐",
+     "mentions": 1,
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@mrgohk/post/DhUEobbjxvv"
+     ],
+     "label": "飯餐",
+     "mentions": 1,
+     "source": "post"
+    }
+   ],
+   "dishes": [
+    {
+     "evidence_urls": [
+      "https://www.threads.com/@mrgohk/post/DhUEobbjxvv"
+     ],
+     "mentions": 1,
+     "name": "肉醬多利亞",
+     "source": "author"
+    }
+   ],
+   "licence_no": "2212824979",
+   "name": "薩莉亞意式餐廳",
+   "updated_at": "2027-01-02"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.facebook.com/permalink.php?story_fbid=pfbid06YXNiPFTNxiJMQ3rogzZKCGbeC6PXHhPQhEymuK4gK8jMqpDBUUPYpyZcKGJBDGfl&id=100092871332865"
+     ],
+     "label": "cafe／咖啡",
+     "mentions": 1,
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.facebook.com/permalink.php?story_fbid=pfbid06YXNiPFTNxiJMQ3rogzZKCGbeC6PXHhPQhEymuK4gK8jMqpDBUUPYpyZcKGJBDGfl&id=100092871332865"
+     ],
+     "label": "甜品",
+     "mentions": 1,
+     "source": "post"
+    }
+   ],
+   "dishes": [
+    {
+     "evidence_urls": [
+      "https://www.facebook.com/permalink.php?story_fbid=pfbid06YXNiPFTNxiJMQ3rogzZKCGbeC6PXHhPQhEymuK4gK8jMqpDBUUPYpyZcKGJBDGfl&id=100092871332865"
+     ],
+     "mentions": 1,
+     "name": "英式早餐",
+     "source": "author"
+    },
+    {
+     "evidence_urls": [
+      "https://www.facebook.com/permalink.php?story_fbid=pfbid06YXNiPFTNxiJMQ3rogzZKCGbeC6PXHhPQhEymuK4gK8jMqpDBUUPYpyZcKGJBDGfl&id=100092871332865"
+     ],
+     "mentions": 1,
+     "name": "抹茶牛油香蕉蛋糕",
+     "source": "author"
+    }
+   ],
+   "licence_no": "3152804533",
+   "name": "Three By One",
+   "updated_at": "2027-01-02"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.facebook.com/GetReadyHongKong/posts/pfbid02Ro6Rzzzh2ivsCSvNFGM75NKYCN7sGPgc2FLKGd6njkgpZ4wmPyFwvxTHNPfYwqd8l"
+     ],
+     "label": "cafe／咖啡",
+     "mentions": 1,
+     "promo_note": "宣傳性質帖",
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.facebook.com/GetReadyHongKong/posts/pfbid02Ro6Rzzzh2ivsCSvNFGM75NKYCN7sGPgc2FLKGd6njkgpZ4wmPyFwvxTHNPfYwqd8l"
+     ],
+     "label": "Pizza",
+     "mentions": 1,
+     "promo_note": "宣傳性質帖",
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.facebook.com/GetReadyHongKong/posts/pfbid02Ro6Rzzzh2ivsCSvNFGM75NKYCN7sGPgc2FLKGd6njkgpZ4wmPyFwvxTHNPfYwqd8l"
+     ],
+     "label": "麵包糕餅",
+     "mentions": 1,
+     "promo_note": "宣傳性質帖",
+     "source": "post"
+    }
+   ],
+   "dishes": [
+    {
+     "evidence_urls": [
+      "https://www.facebook.com/GetReadyHongKong/posts/pfbid02Ro6Rzzzh2ivsCSvNFGM75NKYCN7sGPgc2FLKGd6njkgpZ4wmPyFwvxTHNPfYwqd8l"
+     ],
+     "mentions": 1,
+     "name": "自家製薄餅",
+     "source": "author"
+    }
+   ],
+   "licence_no": "3117801403",
+   "name": "Island Table Limited",
+   "updated_at": "2027-01-02"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.facebook.com/ufoodfans/posts/pfbid03K7z8K3VpNkFYPYh8Bn362fK1HjDDt4M3bhv5GMiooBNQzLQz55vjufgL6uwJ6V5l"
+     ],
+     "label": "Pizza",
+     "mentions": 1,
+     "promo_note": "宣傳性質帖",
+     "source": "post"
+    }
+   ],
+   "dishes": [],
+   "licence_no": "2212823657",
+   "name": "LITTLE NAPOLI",
+   "updated_at": "2027-01-02"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/DhZ4bOlCKgM/",
+      "https://www.instagram.com/reel/DhZ4cHVBEoj/"
+     ],
+     "label": "粵菜／中菜",
+     "mentions": 2,
+     "promo_note": "餐廳自家宣傳帖，唔單獨確認",
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/DhZ4bOlCKgM/",
+      "https://www.instagram.com/reel/DhZ4cHVBEoj/"
+     ],
+     "label": "海鮮",
+     "mentions": 2,
+     "promo_note": "餐廳自家宣傳帖，唔單獨確認",
+     "source": "post"
+    }
+   ],
+   "dishes": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/DhZ4bOlCKgM/",
+      "https://www.instagram.com/reel/DhZ4cHVBEoj/"
+     ],
+     "mentions": 2,
+     "name": "蜜汁叉燒",
+     "source": "author"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/DhZ4bOlCKgM/",
+      "https://www.instagram.com/reel/DhZ4cHVBEoj/"
+     ],
+     "mentions": 2,
+     "name": "瑤柱蛋白炒飯",
+     "source": "author"
+    }
+   ],
+   "licence_no": "2296803718",
+   "name": "漁港小廚",
+   "updated_at": "2027-01-02"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/DhC2BTwRv_d/"
+     ],
+     "label": "泰國菜",
+     "mentions": 1,
+     "promo_note": "餐廳自家宣傳帖，唔單獨確認",
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/DhC2BTwRv_d/"
+     ],
+     "label": "海南雞",
+     "mentions": 1,
+     "promo_note": "餐廳自家宣傳帖，唔單獨確認",
+     "source": "post"
+    }
+   ],
+   "dishes": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/DhC2BTwRv_d/"
+     ],
+     "mentions": 1,
+     "name": "招牌海南雞",
+     "source": "author"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/DhC2BTwRv_d/"
+     ],
+     "mentions": 1,
+     "name": "酸辣明壚魚",
+     "source": "author"
+    }
+   ],
+   "licence_no": "2252803462",
+   "name": "泰叻泰越美食海南雞飯",
+   "updated_at": "2027-01-02"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/DhmaNMOEo8k/"
+     ],
+     "label": "茶餐廳",
+     "mentions": 1,
+     "source": "post"
+    }
+   ],
+   "dishes": [],
+   "licence_no": "3193000547",
+   "name": "潤廚美食",
+   "updated_at": "2027-01-02"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/DhWrsQwtVpS/",
+      "https://www.instagram.com/reel/Dg8smmPSlz4/"
+     ],
+     "label": "西餐",
+     "mentions": 2,
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/Dg8smmPSlz4/"
+     ],
+     "label": "漢堡",
+     "mentions": 1,
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/DhWrsQwtVpS/"
+     ],
+     "label": "越南菜",
+     "mentions": 1,
+     "source": "post"
+    }
+   ],
+   "dishes": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/Dg8smmPSlz4/"
+     ],
+     "mentions": 1,
+     "name": "和牛漢堡",
+     "source": "author"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/reel/DhWrsQwtVpS/"
+     ],
+     "mentions": 1,
+     "name": "BÁNH MÌ",
+     "source": "author"
+    }
+   ],
+   "licence_no": "3112806546",
+   "name": "SAM's KITCHEN & BAR",
+   "updated_at": "2027-01-02"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/DgjUUO8DSFe/"
+     ],
+     "label": "西班牙菜",
+     "mentions": 1,
+     "promo_note": "宣傳性質帖",
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/DgjUUO8DSFe/"
+     ],
+     "label": "海鮮",
+     "mentions": 1,
+     "promo_note": "宣傳性質帖",
+     "source": "post"
+    }
+   ],
+   "dishes": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/DgjUUO8DSFe/"
+     ],
+     "mentions": 1,
+     "name": "西班牙龍蝦飯",
+     "source": "author"
+    }
+   ],
+   "licence_no": "3812825393",
+   "name": "LOLA MARIA",
+   "updated_at": "2027-01-02"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/Dg9s90mn-tA/"
+     ],
+     "label": "西餐",
+     "mentions": 1,
+     "source": "post"
+    }
+   ],
+   "dishes": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/Dg9s90mn-tA/"
+     ],
+     "mentions": 1,
+     "name": "香煎章魚鬚",
+     "source": "author"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/Dg9s90mn-tA/"
+     ],
+     "mentions": 1,
+     "name": "冬蔭公大蝦意粉",
+     "source": "author"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/Dg9s90mn-tA/"
+     ],
+     "mentions": 1,
+     "name": "千層脆窩夫油封鴨脾",
+     "source": "author"
+    }
+   ],
+   "licence_no": "2212807675",
+   "name": "Flagship",
+   "updated_at": "2027-01-02"
+  },
+  {
+   "categories": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/DghLM8KkUGa/"
+     ],
+     "label": "法國菜",
+     "mentions": 1,
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/DghLM8KkUGa/"
+     ],
+     "label": "西餐",
+     "mentions": 1,
+     "source": "post"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/DghLM8KkUGa/"
+     ],
+     "label": "海鮮",
+     "mentions": 1,
+     "source": "post"
+    }
+   ],
+   "dishes": [
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/DghLM8KkUGa/"
+     ],
+     "mentions": 1,
+     "name": "法式芝士焗龍蝦",
+     "source": "author"
+    },
+    {
+     "evidence_urls": [
+      "https://www.instagram.com/p/DghLM8KkUGa/"
+     ],
+     "mentions": 1,
+     "name": "阿根廷牛柳",
+     "source": "author"
+    }
+   ],
+   "licence_no": "2212820524",
+   "name": "TANGRAM",
+   "updated_at": "2027-01-02"
   }
  ],
  "rules": {
@@ -4684,5 +5190,5 @@
   "法國菜"
  ],
  "taxonomy_note": "固定分類表，同網站店名估計字典（FOOD_RULES）對齊；唔自創無限標籤。新分類要先加落分類表同字典先可以用。",
- "updated_at": "2027-01-01"
+ "updated_at": "2027-01-02"
 }

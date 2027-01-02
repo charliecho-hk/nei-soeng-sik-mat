@@ -4510,9 +4510,666 @@
    "rating": null,
    "source_note": "Places 第三方資料，2027-01-01 查；評分唔係本站口碑",
    "website": "https://www.foodhall.com.hk/"
+  },
+  {
+   "categories": [
+    "Steakhouse"
+   ],
+   "checked_at": "2027-01-02",
+   "hours": [
+    {
+     "close_time": "2200",
+     "day_of_week": "SUNDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "MONDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "TUESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "THURSDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "FRIDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "SATURDAY",
+     "open_time": "1200"
+    }
+   ],
+   "licence_no": "2218815742",
+   "name": "Picanhas’",
+   "num_rating": null,
+   "offerings": [],
+   "phone": "+852 5348 0985",
+   "place_id": "1484686336640322",
+   "places_name": "Picanhas‘",
+   "price_level": null,
+   "rating": null,
+   "source_note": "Places 第三方資料，2027-01-02 查；評分唔係本站口碑",
+   "website": "https://picanhashk.com/"
+  },
+  {
+   "categories": [
+    "Cafe",
+    "Asian Restaurant",
+    "Restaurant"
+   ],
+   "checked_at": "2027-01-02",
+   "hours": [
+    {
+     "close_time": "1600",
+     "day_of_week": "MONDAY",
+     "open_time": "1100"
+    },
+    {
+     "close_time": "2045",
+     "day_of_week": "MONDAY",
+     "open_time": "1800"
+    },
+    {
+     "close_time": "1600",
+     "day_of_week": "TUESDAY",
+     "open_time": "1100"
+    },
+    {
+     "close_time": "2045",
+     "day_of_week": "TUESDAY",
+     "open_time": "1800"
+    },
+    {
+     "close_time": "1600",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1100"
+    },
+    {
+     "close_time": "2045",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1800"
+    },
+    {
+     "close_time": "1600",
+     "day_of_week": "THURSDAY",
+     "open_time": "1100"
+    },
+    {
+     "close_time": "2045",
+     "day_of_week": "THURSDAY",
+     "open_time": "1800"
+    },
+    {
+     "close_time": "1600",
+     "day_of_week": "FRIDAY",
+     "open_time": "1100"
+    },
+    {
+     "close_time": "2045",
+     "day_of_week": "FRIDAY",
+     "open_time": "1800"
+    },
+    {
+     "close_time": "1600",
+     "day_of_week": "SATURDAY",
+     "open_time": "1100"
+    },
+    {
+     "close_time": "2045",
+     "day_of_week": "SATURDAY",
+     "open_time": "1800"
+    }
+   ],
+   "licence_no": "2211807988",
+   "name": "半島冰室",
+   "num_rating": 186,
+   "offerings": [
+    "港式奶茶",
+    "西多士",
+    "乾炒牛河",
+    "湯米線",
+    "蜜汁叉燒"
+   ],
+   "phone": "+852 3618 7718",
+   "place_id": "1240035756566338",
+   "places_name": "半島冰室",
+   "price_level": 2,
+   "rating": 4.2795698924731,
+   "source_note": "Places 第三方資料，2027-01-02 查；評分唔係本站口碑",
+   "website": "https://www.facebook.com/profile.php?id=61565424776579"
+  },
+  {
+   "categories": [
+    "French Restaurant",
+    "Restaurant",
+    "Japanese Restaurant"
+   ],
+   "checked_at": "2027-01-02",
+   "hours": [
+    {
+     "close_time": "1430",
+     "day_of_week": "SUNDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "0000",
+     "day_of_week": "SUNDAY",
+     "open_time": "1830"
+    },
+    {
+     "close_time": "1430",
+     "day_of_week": "MONDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "0000",
+     "day_of_week": "MONDAY",
+     "open_time": "1830"
+    },
+    {
+     "close_time": "1430",
+     "day_of_week": "TUESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "0000",
+     "day_of_week": "TUESDAY",
+     "open_time": "1830"
+    },
+    {
+     "close_time": "1430",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "0000",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1830"
+    },
+    {
+     "close_time": "1430",
+     "day_of_week": "THURSDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "0000",
+     "day_of_week": "THURSDAY",
+     "open_time": "1830"
+    },
+    {
+     "close_time": "1430",
+     "day_of_week": "FRIDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "0000",
+     "day_of_week": "FRIDAY",
+     "open_time": "1830"
+    },
+    {
+     "close_time": "1430",
+     "day_of_week": "SATURDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "0000",
+     "day_of_week": "SATURDAY",
+     "open_time": "1830"
+    }
+   ],
+   "licence_no": "2218812433",
+   "name": "ARBOR",
+   "num_rating": null,
+   "offerings": [
+    "乳鴿",
+    "酸種麵包",
+    "瑪德蓮",
+    "Murray cod",
+    "吞拿魚"
+   ],
+   "phone": "+852 3185 8388",
+   "place_id": "1096939757894372",
+   "places_name": "Arbor",
+   "price_level": 3,
+   "rating": null,
+   "source_note": "Places 第三方資料，2027-01-02 查；評分唔係本站口碑",
+   "website": "http://arbor-hk.com/"
+  },
+  {
+   "categories": [
+    "Italian Restaurant",
+    "Restaurant",
+    "Food & Drink"
+   ],
+   "checked_at": "2027-01-02",
+   "hours": [
+    {
+     "close_time": "1500",
+     "day_of_week": "SUNDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "SUNDAY",
+     "open_time": "1800"
+    },
+    {
+     "close_time": "1500",
+     "day_of_week": "MONDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "MONDAY",
+     "open_time": "1800"
+    },
+    {
+     "close_time": "1500",
+     "day_of_week": "TUESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "TUESDAY",
+     "open_time": "1800"
+    },
+    {
+     "close_time": "1500",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1800"
+    },
+    {
+     "close_time": "1500",
+     "day_of_week": "THURSDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "THURSDAY",
+     "open_time": "1800"
+    },
+    {
+     "close_time": "1500",
+     "day_of_week": "FRIDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "FRIDAY",
+     "open_time": "1800"
+    },
+    {
+     "close_time": "1500",
+     "day_of_week": "SATURDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2300",
+     "day_of_week": "SATURDAY",
+     "open_time": "1800"
+    }
+   ],
+   "licence_no": "2218804605",
+   "name": "ABBRACCIO",
+   "num_rating": null,
+   "offerings": [],
+   "phone": "+852 2633 3878",
+   "place_id": "671061971678430",
+   "places_name": "Abbraccio",
+   "price_level": null,
+   "rating": null,
+   "source_note": "Places 第三方資料，2027-01-02 查；評分唔係本站口碑",
+   "website": "https://abbraccio.com.hk/"
+  },
+  {
+   "categories": [
+    "French Restaurant",
+    "Bistro",
+    "Modern European Restaurant",
+    "Restaurant"
+   ],
+   "checked_at": "2027-01-02",
+   "hours": [
+    {
+     "close_time": "2200",
+     "day_of_week": "SUNDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "MONDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "TUESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "THURSDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "FRIDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "SATURDAY",
+     "open_time": "1130"
+    }
+   ],
+   "licence_no": "2298806988",
+   "name": "Bistro La Baie",
+   "num_rating": null,
+   "offerings": [],
+   "phone": "+852 2360 0631",
+   "place_id": "1337123614128348",
+   "places_name": "Bistro La Baie",
+   "price_level": null,
+   "rating": null,
+   "source_note": "Places 第三方資料，2027-01-02 查；評分唔係本站口碑",
+   "website": "https://www.bistrolabaie.com.hk/"
+  },
+  {
+   "categories": [
+    "Japanese Restaurant",
+    "Restaurant",
+    "Diner"
+   ],
+   "checked_at": "2027-01-02",
+   "hours": [
+    {
+     "close_time": "1500",
+     "day_of_week": "SUNDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "0000",
+     "day_of_week": "SUNDAY",
+     "open_time": "1800"
+    },
+    {
+     "close_time": "1430",
+     "day_of_week": "MONDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "0000",
+     "day_of_week": "MONDAY",
+     "open_time": "1800"
+    },
+    {
+     "close_time": "1430",
+     "day_of_week": "TUESDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "0000",
+     "day_of_week": "TUESDAY",
+     "open_time": "1800"
+    },
+    {
+     "close_time": "1430",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "0000",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1800"
+    },
+    {
+     "close_time": "1430",
+     "day_of_week": "THURSDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "0000",
+     "day_of_week": "THURSDAY",
+     "open_time": "1800"
+    },
+    {
+     "close_time": "1430",
+     "day_of_week": "FRIDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "0000",
+     "day_of_week": "FRIDAY",
+     "open_time": "1800"
+    },
+    {
+     "close_time": "1500",
+     "day_of_week": "SATURDAY",
+     "open_time": "1130"
+    },
+    {
+     "close_time": "0000",
+     "day_of_week": "SATURDAY",
+     "open_time": "1800"
+    }
+   ],
+   "licence_no": "2261822175",
+   "name": "權八",
+   "num_rating": null,
+   "offerings": [
+    "宮崎a5和牛壽喜燒",
+    "牡蠣時雨煮鵝肝最中餅",
+    "松葉蟹餅",
+    "炭燒帝王蟹配海膽",
+    "鮟鱇唐揚"
+   ],
+   "phone": "+852 2727 1957",
+   "place_id": "698590918718370",
+   "places_name": "權八",
+   "price_level": 3,
+   "rating": null,
+   "source_note": "Places 第三方資料，2027-01-02 查；評分唔係本站口碑",
+   "website": "https://www.gonpachi.com.hk/"
+  },
+  {
+   "categories": [
+    "Tapas Bar & Restaurant",
+    "Spanish Restaurant",
+    "Restaurant"
+   ],
+   "checked_at": "2027-01-02",
+   "hours": [
+    {
+     "close_time": "2200",
+     "day_of_week": "SUNDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "MONDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "TUESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "THURSDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "FRIDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2200",
+     "day_of_week": "SATURDAY",
+     "open_time": "1200"
+    }
+   ],
+   "licence_no": "2218816277",
+   "name": "EL CERDO",
+   "num_rating": null,
+   "offerings": [
+    "Ham croquettes",
+    "Seafood paella",
+    "Spanish tortilla",
+    "Pan con tomate",
+    "Fideuà"
+   ],
+   "phone": "+852 2832 9222",
+   "place_id": "808662800141286",
+   "places_name": "El Cerdo",
+   "price_level": 2,
+   "rating": null,
+   "source_note": "Places 第三方資料，2027-01-02 查；評分唔係本站口碑",
+   "website": "https://www.hkelcerdo.com/"
+  },
+  {
+   "categories": [
+    "Restaurant",
+    "American Restaurant"
+   ],
+   "checked_at": "2027-01-02",
+   "hours": [
+    {
+     "close_time": "2130",
+     "day_of_week": "SUNDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "MONDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "TUESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "THURSDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "FRIDAY",
+     "open_time": "1200"
+    },
+    {
+     "close_time": "2130",
+     "day_of_week": "SATURDAY",
+     "open_time": "1200"
+    }
+   ],
+   "licence_no": "2218817252",
+   "name": "Tic Tac Room",
+   "num_rating": null,
+   "offerings": [],
+   "phone": "+852 3568 2598",
+   "place_id": "508493547704678",
+   "places_name": "Tic Tac Room by sensory ZERO",
+   "price_level": null,
+   "rating": null,
+   "source_note": "Places 第三方資料，2027-01-02 查；評分唔係本站口碑",
+   "website": "http://www.sensoryzero.coffee/"
+  },
+  {
+   "categories": [
+    "Grocery Store",
+    "Cafe",
+    "Convenience Store"
+   ],
+   "checked_at": "2027-01-02",
+   "hours": [
+    {
+     "close_time": "1730",
+     "day_of_week": "SUNDAY",
+     "open_time": "0930"
+    },
+    {
+     "close_time": "1700",
+     "day_of_week": "MONDAY",
+     "open_time": "1000"
+    },
+    {
+     "close_time": "1700",
+     "day_of_week": "WEDNESDAY",
+     "open_time": "1000"
+    },
+    {
+     "close_time": "1700",
+     "day_of_week": "THURSDAY",
+     "open_time": "1000"
+    },
+    {
+     "close_time": "1700",
+     "day_of_week": "FRIDAY",
+     "open_time": "1000"
+    },
+    {
+     "close_time": "1730",
+     "day_of_week": "SATURDAY",
+     "open_time": "0930"
+    }
+   ],
+   "licence_no": "3117801403",
+   "name": "Island Table Limited",
+   "num_rating": null,
+   "offerings": [
+    "Homemade lemonade",
+    "Apple crumble cheesecake",
+    "Crème brûlée cheesecake",
+    "Banana bread",
+    "Sausage rolls"
+   ],
+   "phone": "+852 6465 5991",
+   "place_id": "1502822863490629",
+   "places_name": "Island Table Grocer Cafe",
+   "price_level": 2,
+   "rating": null,
+   "source_note": "Places 第三方資料，2027-01-02 查；評分唔係本站口碑",
+   "website": "https://instagram.com/islandtable.pengchau"
   }
  ],
- "source_note": "Places 第三方資料，2027-01-01 查；分店地址吻合先入，評分唔係本站口碑，唔含相片同評論原文",
+ "source_note": "Places 第三方資料，2027-01-02 查；分店地址吻合先入，評分唔係本站口碑，唔含相片同評論原文",
  "unmatched": [
   {
    "licence_no": "2263809576",
@@ -4641,7 +5298,71 @@
   {
    "licence_no": "3851811359",
    "name": "XOXO MIKA"
+  },
+  {
+   "licence_no": "3892810814",
+   "name": "米香館"
+  },
+  {
+   "licence_no": "2218800791",
+   "name": "新可樂"
+  },
+  {
+   "licence_no": "3811812068",
+   "name": "楊門小點"
+  },
+  {
+   "licence_no": "2211801713",
+   "name": "鳳城"
+  },
+  {
+   "licence_no": "2211809391",
+   "name": "台沐"
+  },
+  {
+   "licence_no": "3818820929",
+   "name": "Chopsticks Club"
+  },
+  {
+   "licence_no": "2211810252",
+   "name": "KAGA IZAKAYA"
+  },
+  {
+   "licence_no": "2211805195",
+   "name": "棋子燒鵝冰室"
+  },
+  {
+   "licence_no": "2211063449",
+   "name": "樂德"
+  },
+  {
+   "licence_no": "3811812086",
+   "name": "米籽"
+  },
+  {
+   "licence_no": "2218820164",
+   "name": "中環飯店"
+  },
+  {
+   "licence_no": "2218820571",
+   "name": "金木犀"
+  },
+  {
+   "licence_no": "2212819201",
+   "name": "紅花匯"
+  },
+  {
+   "licence_no": "2297805270",
+   "name": "木子"
+  },
+  {
+   "licence_no": "2212824979",
+   "name": "薩莉亞意式餐廳"
+  },
+  {
+   "licence_no": "3152804533",
+   "name": "Three By One"
   }
  ],
- "updated_at": "2027-01-01"
+ "updated_at": "2027-01-02"
 }
